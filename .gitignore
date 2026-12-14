@@ -25,3 +25,10 @@ exports/
 
 # Locally expanded art and audio are tracked in asset-pack/.
 /assets/
+
+# Restricted third-party source assets: local use only; never force-add
+/assets/modern_interiors/
+/local-licensed-assets/
+/asset-pack-local/
+# Ignore new archive parts by default; existing tracked parts require separate cleanup.
+/asset-pack/assets.tar.xz.*
