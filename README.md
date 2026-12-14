@@ -10,15 +10,16 @@ Original artwork, sprites, character designs, clothing, hairstyles, music, audio
 
 Third-party code and assets, including materials in `addons/`, `assets/` and `asset-pack/`, retain their respective licenses and copyright notices. This repository's MIT license does not grant additional rights to third-party material or permission to redistribute restricted assets. See [asset licensing](ASSET_LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md) for details.
 
-## First launch
+## First launch (source-only checkout)
 
-**Asset redistribution notice:** The legacy split asset pack has not yet been cleared for public redistribution. Do not redistribute it pending review and replacement. Developers must obtain Modern Interiors separately from [LimeZu](https://limezu.itch.io/moderninteriors) under its own terms; use `python tools/install_local_modern_interiors.py /path/to/licensed-pack.zip` to install the required atlases locally. The existing installation steps below are for an authorized local copy, not permission to share the legacy asset pack.
+The public repository does not ship the legacy split asset archive. It was withheld because its third-party redistribution rights have not been verified. This checkout is not a standalone playable build until the required art and audio have been installed locally.
 
-1. Clone the repository or download and extract the entire GitHub ZIP. On Windows, use a short path such as `C:\Games\Dubyuchi`.
-2. Close Godot and install the art and audio once. On Windows, double-click **Install-assets.cmd**. On macOS or Linux, run `sh Install-assets.sh` in the project folder.
-3. In Godot 4.7, import **project.godot**. Allow time for the first import of roughly 49,000 images. Press F5 to play.
+1. Clone this repository. On Windows, use a short path such as `C:\Games\Dubyuchi`.
+2. If you already have an authorized full local Dubyuchi project, copy its locally authorized `assets/` directory into the checkout without overwriting newer files. Never publish restricted assets or an archive containing them.
+3. Obtain Modern Interiors separately from [LimeZu](https://limezu.itch.io/moderninteriors) under its own terms. Install the required atlases with `python tools/install_local_modern_interiors.py /path/to/licensed-pack.zip`.
+4. Once all required local assets are available, import `project.godot` into Godot 4.7 and press F5.
 
-The installer combines the 17 files in [asset-pack](asset-pack), checks their SHA-256 digest, and extracts the assets locally. It leaves existing files in place. If you already have a modified assets folder, use a fresh checkout for this version.
+There is currently no cleared replacement for the legacy full asset pack. The public source remains available for development and review. The owner's complete private project is unaffected.
 
 ## Project files
 
@@ -29,4 +30,4 @@ The installer combines the 17 files in [asset-pack](asset-pack), checks their SH
 
 This v33 update includes the Merfolk wardrobe, the [sitting Baby](SITTING_BABY_INTEGRATION.md) and the [crawling Baby](BABY_CRAWLING.md). Choose **New Life → Baby Movement Test** to try crawling in the Bedroom. Move with WASD or the arrow keys and press Space to switch between sitting and crawling.
 
-The new files in `assets/` work alongside the original v30 asset pack. The packed assets are a snapshot. Only explicitly approved, redistributable original art may be force-added; never force-add licensed third-party atlases or archives containing them. Do not distribute the legacy pack pending review.
+Only explicitly approved, redistributable original art may be force-added. Never force-add licensed third-party atlases or archive files containing them.
