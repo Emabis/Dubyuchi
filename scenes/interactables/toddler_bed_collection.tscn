@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://scenes/interactables/toddler_bed_v3.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/interactables/toddler_bed_collection.gd" id="2"]
+[node name="ToddlerBedCollection" instance=ExtResource("1")]
+script = ExtResource("2")
+blanket_look_id = "plain_mint"

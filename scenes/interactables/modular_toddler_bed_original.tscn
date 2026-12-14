@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/interactables/bed_interactable.tscn" id="1_base"]
+
+[node name="ModularToddlerBed" instance=ExtResource("1_base")]
+object_id = "test_room.bed.approved_modular_toddler"
+interaction_name = "Approved Modular Toddler Bed"
+size_class = "toddler"
+display_scale = Vector2(1, 1)
+collision_size = Vector2(168, 330)
+interaction_position = Vector2(132, 72)
+sleep_position = Vector2(0, 0)
+initial_bed_state = "clean"
+frame_variant = "cream"
+pillow_variant = "white"
+blanket_variant = "cream"

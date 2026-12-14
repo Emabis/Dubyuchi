@@ -1,0 +1,26 @@
+{
+  "status": "IMPLEMENTED after explicit user approval of attached HTML",
+  "sourceFile": "Dubyuchi-Wavy-Shading-and-Edge-Review.html",
+  "sourceLibraryId": "libfile_e2f00b00fa90819193ff71b8222514c9",
+  "sourceSha256": "82edf0600e87e02f495dde563f88c6530045d442cb3ffd01b7d455b46843414b",
+  "baseGameVersion": 17,
+  "styles": 55,
+  "colors": 6,
+  "nativeLayerPNGs": 990,
+  "approvedFrontBackCompositesExact": 660,
+  "runtimeChecks": 7931,
+  "nativeImportedTextureComparisons": 990,
+  "straightUpdoRegressionChecks": 5901,
+  "wavyUpdoRegressionChecks": 10257,
+  "appearanceDiskWriteReopen": "55 styles passed",
+  "hatsHoodsFrontBackAndOriginalBodyFeatures": "PASS",
+  "nativePixelScale": 1,
+  "frame": [
+    45,
+    64
+  ],
+  "frameNote": "Canvas padding retains approved outer hair at review x=38. The artwork is not stretched or resampled. Sprite center and game position are retained.",
+  "existingSourceHairBodyClothingAndUpdoImagesModified": false,
+  "runtimeTestMethod": "Actual player_character.tscn; approved hair loaded as native CompressedTexture2D imports. Source-PNG fallback is confined to test harnesses for unchanged assets.",
+  "actualGamePreview": "previews/toddler_regular_wavy_approved_in_game.png"
+}

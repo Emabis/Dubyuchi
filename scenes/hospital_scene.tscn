@@ -1,0 +1,56 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/hospital_scene.gd" id="1_hospital"]
+
+[node name="HospitalScene" type="Node2D"]
+script = ExtResource("1_hospital")
+
+[node name="BabyContainer" type="Node2D" parent="."]
+position = Vector2(640, 350)
+scale = Vector2(3, 3)
+
+[node name="HeadSprite" type="Sprite2D" parent="BabyContainer"]
+texture_filter = 1
+
+[node name="BlanketSprite" type="Sprite2D" parent="BabyContainer"]
+texture_filter = 1
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="TopPanel" type="PanelContainer" parent="UI"]
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 24.0
+offset_top = 20.0
+offset_right = -24.0
+offset_bottom = 116.0
+grow_horizontal = 2
+
+[node name="InfoLabel" type="Label" parent="UI/TopPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.973, 0.992, 1, 1)
+theme_override_font_sizes/font_size = 26
+text = "Hospital baby preview"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonRow" type="HBoxContainer" parent="UI"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -260.0
+offset_top = -90.0
+offset_right = 260.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="BackButton" type="Button" parent="UI/ButtonRow"]
+custom_minimum_size = Vector2(240, 58)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "RETURN TO BIRTH SUMMARY"

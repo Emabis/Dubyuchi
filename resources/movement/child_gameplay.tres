@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/test_rooms/child_gameplay/movement_profile.gd" id="1"]
+[resource]
+script = ExtResource("1")
+life_stage = "child"
+walk_speed = 140.0
+run_speed = 240.0
+jump_velocity = -340.0

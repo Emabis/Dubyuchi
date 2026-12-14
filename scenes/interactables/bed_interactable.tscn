@@ -1,0 +1,74 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/interactables/bed_interactable.gd" id="1_bed"]
+[ext_resource type="Texture2D" path="res://assets/body_parts/01_head_round_human.png" id="2_human_head"]
+[ext_resource type="Texture2D" path="res://assets/body_parts/06_head_elf.png" id="3_elf_head"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_interaction"]
+resource_local_to_scene = true
+size = Vector2(168, 330)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_solid"]
+resource_local_to_scene = true
+size = Vector2(148, 310)
+
+[node name="BedInteractable" type="Area2D"]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_bed")
+interaction_name = "Modular Toddler Bed"
+interaction_prompt = "Sleep"
+
+[node name="BedBase" type="Sprite2D" parent="."]
+texture_filter = 1
+z_index = 0
+
+[node name="Pillow" type="Sprite2D" parent="."]
+texture_filter = 1
+z_index = 1
+
+[node name="BlanketBack" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 1
+z_index = 1
+
+[node name="OccupantRig" type="Node2D" parent="."]
+visible = false
+z_index = 2
+
+[node name="SharedHeadlessBodyAnimation" type="AnimatedSprite2D" parent="OccupantRig"]
+visible = false
+texture_filter = 1
+
+[node name="HeadAttachment" type="Node2D" parent="OccupantRig"]
+
+[node name="HumanHead" type="Sprite2D" parent="OccupantRig/HeadAttachment"]
+visible = false
+texture_filter = 1
+scale = Vector2(2.69768, 2.57143)
+texture = ExtResource("2_human_head")
+
+[node name="ElfHead" type="Sprite2D" parent="OccupantRig/HeadAttachment"]
+visible = false
+texture_filter = 1
+scale = Vector2(4, 3.17647)
+texture = ExtResource("3_elf_head")
+
+[node name="BlanketFront" type="Sprite2D" parent="."]
+texture_filter = 1
+z_index = 3
+
+[node name="InteractionCollision" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_interaction")
+
+[node name="SolidBody" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidBody"]
+shape = SubResource("RectangleShape2D_solid")
+
+[node name="InteractionPosition" type="Marker2D" parent="."]
+position = Vector2(132, 72)
+
+[node name="SleepPosition" type="Marker2D" parent="."]

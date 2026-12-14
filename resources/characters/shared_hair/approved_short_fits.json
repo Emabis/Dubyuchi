@@ -1,0 +1,5154 @@
+{
+  "schema_version": 2,
+  "status": "Approved by user \u2014 entire SHORT category, front/rear/back layers",
+  "styles": {
+    "CH_SHORT_AFRO_01": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "787e08981fe95096356f44de381e968038b6fb0753445592132a5046fd2556b1"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c6d10580ff5550aac733176f2ffbe1cb01fcd0536e46bff9b462b26938325027"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "de5cceff47d865ab2b972446f93905ddd5c5987ba4ea9e217a71a559d1a88515"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9840703362b07dae986aef55ce06cf67a1990760504318152aa717906026e8b0"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3b747d7e22012fbd88cc1ace1e959cebec0baf5367f7eb015c0fa7b1b3c04c7d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d2271061222d7aa66b493e1c2fe23669a8fbeef786d7b5223a0d675b602183bf"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7c3de3b9d13e27fa2cd8bcf9a6e7f3f03788a9754b87ebb906ec3fd1100ea661"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b7d060c7d66f7ce38a5f44e42e84be52e354cdf5f20da77f261a00310f571b2d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0a1ee7e09db43e1ba56503d3bda586accde0870748c1b6d0d60007f9e4cc0fe0"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "229d3b1fbe7633ba61c1174d261035501f627aa7b8d6fa41925524c5b4b08744"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d24eda508efaac870726115f5e65bde6f2ad0ca620434e649bd9224e7d853933"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b75e524bdd6424c63cc4ad17005c9b30a6f646e940c7b3d28377169e03178cba"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9840703362b07dae986aef55ce06cf67a1990760504318152aa717906026e8b0"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3b747d7e22012fbd88cc1ace1e959cebec0baf5367f7eb015c0fa7b1b3c04c7d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_01/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d2271061222d7aa66b493e1c2fe23669a8fbeef786d7b5223a0d675b602183bf"
+        }
+      }
+    },
+    "CH_SHORT_AFRO_02": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b01a10d37b78cf6c28fbaefe2f9bc067e826cdbfef40d8a0ea84030a1ad25c4b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "01ec50825b190a8a751b96e4de182b304e41a343e0285b5fb6f62ee8886d118b"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5bc78c876ad0344755b27ed6ed1181d27caf31d5688059fd29dd48c447c7df21"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1848ecc55ecca53015cf62915113a7a42a99df8eeb6bca9a5c0f37e6416233f9"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8ee1da51083ade00bf9b026538b350b12daa80ffa7813ca2ad5c57a2d658527a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1f22cb25ff8b1ab880d8a7ab010b65a0162fbe29d21ff5831f9a628b87f79380"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "fb0c5fe7001f15d7e0982d206e2dd7a90f5a7216800944d69d42212eddc30aab"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ef1ce78890e575e9d57aca48043f7ee1172d8f0bf08a47a7fbdfa80f458b027b"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ccbe5142d124dd18a6b9e59dba4d22513a42105f09356459f804dc3227868094"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5b968021b211cc93a116d1e566e752afdd7ea68aa187f116394fe6c21f6d2697"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "942b10e5ad5bc426e4e132e26a0e5154b7760f1897086d2b789db785d73301a3"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6fd11eaa38268e9dcf318a2604c5bb9695ed6cf7e3348253e50c51595b70a00a"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1848ecc55ecca53015cf62915113a7a42a99df8eeb6bca9a5c0f37e6416233f9"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8ee1da51083ade00bf9b026538b350b12daa80ffa7813ca2ad5c57a2d658527a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_02/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1f22cb25ff8b1ab880d8a7ab010b65a0162fbe29d21ff5831f9a628b87f79380"
+        }
+      }
+    },
+    "CH_SHORT_AFRO_03": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "38925edc71c9a3528ad3123d866b44e3b5f775e70a844626b6268b7bdff3325b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "727b56474f4c8f3d547a7b7d746867cd8d7594dd01d2c611cefba3cd2632fd4e"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5114a0a377543fc912ed8b147aa9abde009e30bbe2a1d2a61f11972f5c2ab962"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "659e36ca440bbf6856e04fd3f9e9dc76412112637add923726493b099e534e8a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a158929e1d58ae38a6368584367f0d9248f24bfdbc891228b017cbf457bcc9bb"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ff23e5d6c3bef8f0b8f80d9e8b56938aa3380104ab412f98e6eb69342de15fd3"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4d66b14fbdb475a08c7d511aad5c9e79b96da5e20e3ed7eb3b469c432abd35eb"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f059b057672c7e13f08e60f324b1ebf808d66ca8d3da8c3debf35d2ea58910ba"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9e1b257c86e1bd9fecf7d65e51e5053d1657228dd689e1d1b2b161baee9bf149"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4dfac009fc6a5ab6bb5d0981e934e8789bd1f71713bb7a99702c3a974c04ffad"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "183136d08649fe58cd1b5b5061a2c9c9f0b52f9ebefc3d5fe6cdb95eb5cd1243"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "fe87fd3dfe36da052dca4263da8def76d326cc0944296913ba05f6c673d5fa1d"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "659e36ca440bbf6856e04fd3f9e9dc76412112637add923726493b099e534e8a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a158929e1d58ae38a6368584367f0d9248f24bfdbc891228b017cbf457bcc9bb"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_03/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ff23e5d6c3bef8f0b8f80d9e8b56938aa3380104ab412f98e6eb69342de15fd3"
+        }
+      }
+    },
+    "CH_SHORT_AFRO_04": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e772e729f654cc4e26f4d19e433c257f0f641b6c14495791b15a90054692f102"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "439dc6c6c2b6bb0395cbe1d80e073bc56f61cbef03d5151ecb011ea68a4f7880"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d356fb93e88a7c5ec9f33afbaaefc0e249de329bde4fdfd286144bfe8ce49e65"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "58df784640d57b64564aa097e817695689e641e5f831b1c7ab174c7b15c1ce6d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "19c584dccd95e89247df8e57e9dd0e3c811672321ff429764bf3ad01d52c28f4"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "227f388c96079b64e2afd4c1fb2b92310c9156d72816994e9a280a0e0cb9861d"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7aaeff2d6a490ef4b88b452890c3257a2c60499a23a43ea0f20ced9fb0f6291d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "fa29ed67acf7d3e61780dc5675e31e33836a144990b2d33046e49830b8a47433"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "434b98c30723daa2aa18f5fdb411623430d08820456907ba930ebef853c063f2"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1d694c3f8b8567340a15aeb0f28cfe93a7ab2b1f1cd65cdcabe3eb17a17da43c"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "99df4af2f7ce89289eb12b0f8553dd155610ec12fd044f5c52c2046e2174ef49"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "98b8c2c30fce7dcfbc61014e5d79d490a3bdfb632a01c1b1176aedd67f944bab"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "58df784640d57b64564aa097e817695689e641e5f831b1c7ab174c7b15c1ce6d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "19c584dccd95e89247df8e57e9dd0e3c811672321ff429764bf3ad01d52c28f4"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_04/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "227f388c96079b64e2afd4c1fb2b92310c9156d72816994e9a280a0e0cb9861d"
+        }
+      }
+    },
+    "CH_SHORT_AFRO_06": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "81d8375e2f87d3fab4417e160c22f5562f09d0080ac089e2f6188a9ee5d93876"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "32e37ca5476941641d0e72d1562c3a7b1228486ae18f1df22b28ef68dc818ead"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "56a48db8f33cd083d8394ce50cb7f73688866858f6f98d0fcc9cadc41e4722d6"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a1abe262165eebb2969c87092a2d823eaf85a3d1c5bb48dc1af8e1265220d4e7"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "93e4cd926945922e23e4a0ba81d1cc02989fc8a6e589644bb242fcebeaee5d9d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "de4ac551cb0ff1c9e0bfbe6dc0269749c89089e33309716c49d9bffe69e641f5"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "016e599c9ecffade1a5d180ca53ea85d62244d23fa6e80a376e0d3b82b555256"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "82719ce2db0d7bc6e4f4e26904e1a03d2d456436e6e3d10310ba16118f582e9c"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "756d92cad16f713fd3fecad149132844bdae85165a4359ae971af71e8c81fbde"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0913e27fca6945cbc9e92215694505c3c8b782ef03602a3397975c16b1abd317"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "af4bc87255a0cd90a21c281e7491e1b2af6ad2916ad965c1ea1fc521411c37d4"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "521d69d0e6e169fc271644d0dbfef8367ed685551345231c7b8bddaf2a9a2551"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a1abe262165eebb2969c87092a2d823eaf85a3d1c5bb48dc1af8e1265220d4e7"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "93e4cd926945922e23e4a0ba81d1cc02989fc8a6e589644bb242fcebeaee5d9d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_06/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "de4ac551cb0ff1c9e0bfbe6dc0269749c89089e33309716c49d9bffe69e641f5"
+        }
+      }
+    },
+    "CH_SHORT_AFRO_07": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3bd5d67e1cb483d2e1474b2d2c62486064c40ed12ab5f1cd9718526225050469"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2cdd7ad08c305bffdf695db509b7a98db68c146f781a93c560fe0eca45356935"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a0bb64beab4f99c16418f629ee6d1068610cd68dd42e362965974359d8f3ac7b"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3556c74f151319d8cd8fa5d60bd830f82d2789568c99f4c9d6e231fffbfe3e5b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "444187a43d1b73b6d368745ed674cf5607a1276af307aa9fe70e7730a4b9a602"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "75d40bf42320feb73d6b87af83513059473b615b9a1679ea024ca88124a91637"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f05be71490db62f2c124d209e5aa94a0201bbfceebb19d2af8d3020bda0252c9"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1e36e00da62f9da7c1d3d13dd0452b4dce1a12109fd07378d7525fba0eed4635"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "08aec032d21c91554281a608b1d25cb6088639f1919a9374b5e840e721e60754"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5f4561ebe5be01e062bb39b4fcead2adcfdad68a46c96bba53da6620565286ea"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e6015d32fa6ecbea8ab54a91c2685601b91a707dfe8e7352ec891bf11fa7099d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8965f2e2d482d556abfd41eb0ab8334c15a348985540301ba9622cb57aba2968"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3556c74f151319d8cd8fa5d60bd830f82d2789568c99f4c9d6e231fffbfe3e5b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "444187a43d1b73b6d368745ed674cf5607a1276af307aa9fe70e7730a4b9a602"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_07/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "75d40bf42320feb73d6b87af83513059473b615b9a1679ea024ca88124a91637"
+        }
+      }
+    },
+    "CH_SHORT_AFRO_08": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0d51010167a68e1800f9b46acecdf620a4317c60d5a21d74708627af8e19e5ca"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "db1c9b837089e49dd451deec4f06c97548714977b528cd6f3426bdf5ea152129"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "cff4daf934970e2b7f0c2f38d9d80ab382afcce450d3bccad0ca833aa23f43b0"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1d22c1d4717b43606f1207da65c7e48e2cbf4b6cf0c1ce71ccc38a91709e478f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9d04fe6f568be8d0f3df4edcbbb314e243edec481c89b3dd4e43d9ede8368347"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d930962c17704be35ea905efe80a28ee8ca5c5cf30d9a17c9f001edea46d70ca"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a52af98a8a8402a4cb8147eb2554d63924e1810f5241cb1b899c5df8b1e8d1a3"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "20abdf6f1d71af2aa13d3fb8ca9119c3e2285156a27ec165587d49e7a4e8fe29"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2fdd2f8c49df96f74765f9c0b651a32faac5a419a8ec07b609853c768c0dbebb"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "db9d4c38bb37436c7af953136423c37ac006872faa1a8ab8be7118bcdc04b1f4"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2452c85a41e664bb98e168211d78502f40ef1449b4e6d43d1af6eb1be3cd925e"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "538efd0500a4082c690c426b530dd23232f04eb9cad4b66dbadaf7ff02800e97"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1d22c1d4717b43606f1207da65c7e48e2cbf4b6cf0c1ce71ccc38a91709e478f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9d04fe6f568be8d0f3df4edcbbb314e243edec481c89b3dd4e43d9ede8368347"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_08/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d930962c17704be35ea905efe80a28ee8ca5c5cf30d9a17c9f001edea46d70ca"
+        }
+      }
+    },
+    "CH_SHORT_AFRO_09": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "144e71093af78fc0f7846049e928725732ce7c7f2f18a2d2e8fd59a9e442a83f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d82fb5443bc190e8857cd946286fdd37796a3fa716b8c5e64cbb4a02d5eef985"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "05cd01009c529edfcf35bbd278fcac840e5d40cdf7da5328e4b0b56005d02341"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a1cf048a1b14b57faae00ac0c1236c3b438d12b2955e3595d3a0f3046090be24"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "73aab2d98c3e19797fbf9d956996a4dc4426d47e089e29aafa2abfb8531d7720"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0a169f4eb5ece707ced48c2979c45e8d94c2b9f73f3d5bb0cdc97f6b4bfe8559"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d84457df9b81a7a49ff61b6b886b04b64b0e54b80b6acb62d66af1d4a5bc581c"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "feb893d6a0d6f2d35164ee9519281affffc2b762eadc71fd0b53a8ca9a4c7883"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8864c94b7daba3e9e2ce1da762ebb37550421a86032bdce00b93400ae1690078"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f3ce1c5a4c2c08329dad6ae8a8c80621f64fe0b231ff26e347202a2cbbaeb757"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1921175761eff7c70c74d81efa02266169223899b0337b87a0026249e5fd5950"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5b05cbbacf5d2b8dd6cc26993e7a0899dc66987b4c255f9cc4ad173ac1df43ac"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a1cf048a1b14b57faae00ac0c1236c3b438d12b2955e3595d3a0f3046090be24"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "73aab2d98c3e19797fbf9d956996a4dc4426d47e089e29aafa2abfb8531d7720"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_09/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0a169f4eb5ece707ced48c2979c45e8d94c2b9f73f3d5bb0cdc97f6b4bfe8559"
+        }
+      }
+    },
+    "CH_SHORT_AFRO_10": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "13584ba0ed7c5d05ee2e5f3dac16d63184a8c3090da51cb9182ec1bdf5f2a40b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6765e0baf996837c88b9c340aa84b6b2ddd36a5a89fe8a99ac8c6f058bd4a503"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "15dfa19bae4701cdad7ed34e59fb7454eaa083a48eac395a42a2371712d27f48"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c8f4bcfc111e39d8701b4a9c1a38bb697e18a5d9e74a8b0531a31fd216975814"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "fb4b6b542541b1734bbe7d5f378e6f615f79cab56b792faae7a2e1d4338c9cf2"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4981e38b95c5aefc6af3888e59d23a90ef105410c2d9c08594813cbdc2f9067c"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6760196c22007a4623520a7544d710c65f744b1f702b12e41d0bb8dc7de5e149"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "afdbe15bfb213ba863c897e8fd30adf02d3c285315cb30d25eeb9c341638aabf"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b6f1636e0c0f47f3d46f0588723f79dc11211dcd05cc28f34d1dc2a49c20234a"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5f9af1681a9c201783b6758de597c97d5185c19ca173c87e948c2a1d136424fd"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b6c7f265f578bbe84c1efeee59b62aa74bd463a21a8894ecbaeacdd09301163a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a6fdc61c57176a3c580af6f9e1905e1d2159304116d536c8d20e98087c8c7d4e"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c8f4bcfc111e39d8701b4a9c1a38bb697e18a5d9e74a8b0531a31fd216975814"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "fb4b6b542541b1734bbe7d5f378e6f615f79cab56b792faae7a2e1d4338c9cf2"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_AFRO_10/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4981e38b95c5aefc6af3888e59d23a90ef105410c2d9c08594813cbdc2f9067c"
+        }
+      }
+    },
+    "CH_SHORT_CURLY_01": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4d92e94d7ed3d68faefe8fb7a766d27658285439a67b5dc5ced8b8d46681e83b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9282904e4336a5da9fc76db72f20ef99e296b5d210d15e196eed8b165a555923"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "973e0ca06d931aeee23dc3bc5d6f708de566adeeb66500570266e105d16c60b6"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ca4d8ae61c3c4b4c64ad7f389dee56c634983024bfa8a6acd7cfd09563c9f989"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ba1bf86bb47c58fe99b06e37d5017f6c03427b35fdf73aa6e4e92fcaf97877ad"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5cb251f427c310fb25f8b80c075d98b773231311e4169866c21b803c831c8551"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d7926b15171f4186953cdf7129cbe16a3bd2279abb2566d755ac29c25963e627"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "98f5341e5da712884690a78a4d9faa40653400b3b6535cdf8037e387f132fb2d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "630ff0d62b8d61b16d9fcae0634526b0c80fd01751c6571c2128313c508ac286"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f14a270f6fe34a1351deaa03f00045fb7c19c2d3bf9ec7067a08c7d001acd101"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2b65670251a258d5548db3d4f25556adc0eb28f5ba9446b5bb9763112a85af91"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "fe7bf30c3349b6d068da14977f7808d4cf4a4379a7ecf893ff3fd7e58dc369ea"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ca4d8ae61c3c4b4c64ad7f389dee56c634983024bfa8a6acd7cfd09563c9f989"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ba1bf86bb47c58fe99b06e37d5017f6c03427b35fdf73aa6e4e92fcaf97877ad"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_01/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5cb251f427c310fb25f8b80c075d98b773231311e4169866c21b803c831c8551"
+        }
+      }
+    },
+    "CH_SHORT_CURLY_02": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "def2e65bcb7d35b7a1c16dc5d59ba43993b6d2d5ee351f2fb00c8e5f77334646"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e4ff61770583465268d8295d157ca481bad217d0de9c4e36e4d3a647bfcadacd"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5218edfdf053409e14349670deadc0be97d0126c84fae2ae655465a169931b46"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3e556a216130d043e40da26acf5b30be78e7541a4ef0b85829404b20fc581217"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5c54c27010db1720930f8d7a146bab442610eaf11b0ffb451d5a70ebfa117bc5"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6f01f4bcd0ec7c30bead50d1891824496644d530f8e9fb0b6c574bf316479ad1"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8c3ac2116358105bc1845abaecdaf80af9d61e1acd8d19bea1e9a3765ca57931"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "990301789c536489effafdb8ff8c6299cbd34359499a4576f921068162a9cfe2"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "786ab6bcbff11f7a8c1b68f5216cedeeaceca394accc8550570134d10dc7299b"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ff34e51bd68a3ae3e1e53594f922ca4b229ef70c5e710d94358bf82ada78d652"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1626e0750ed63ff4a2b42de65f0e0899647c6614550022d8fa17543de111f844"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7a4aa9c41162ad8857deb34582ab72b986a49c0183ce7aa65aeaed044b2ce5f3"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3e556a216130d043e40da26acf5b30be78e7541a4ef0b85829404b20fc581217"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5c54c27010db1720930f8d7a146bab442610eaf11b0ffb451d5a70ebfa117bc5"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_02/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6f01f4bcd0ec7c30bead50d1891824496644d530f8e9fb0b6c574bf316479ad1"
+        }
+      }
+    },
+    "CH_SHORT_CURLY_03": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c95e5d7e08ccb3b37289e2be009a65d14bd77e12957f3005d37de8c6dd838eb6"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ac4b756d00af8537acd63cad995db426a0d076a2fadbcb45cff0757ad62e241c"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d62e88886a588fe96bf7ed50c0a7c62623966193ffbe7fc2d12d89a8e42ae30a"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c42201bdc770ce8d730299e0e5596af034953ebc97834631b13e394c2f126b3d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d77cde0a25116034cc5eaaa5725919a981d5361cb130ae19f95b154b6b5f8cbd"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "768f77b8b899ce0fd1349647f49dc48ba3ec0805fb20e1fc48e2fc6cbea965bb"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0dd7dfeb122adfeb2ac05818d69bc068d102fca394a625674a5e65c7dec52d49"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "81d7f3fb2c4c6a9ee6e1d1b323ae51ead58baf07d6c9f4a13901c7b7caa3c52d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "aa99cbc5e0b79221e74f7d68b635a8c37c9cc4491be1f8ffc91b2e0264e8baac"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b1eb1fd5fc0397a2ccca53a86793b14bff00e16b498ef20c904cfd6d7deb35d6"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "91d4495f1e6f5f50b322787897828179a15db4397e89b183186182898699431d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6e94367484239965be779c81bfe3c91b02b405cb9dfa9d1a8ed6b6e7476cd8b0"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c42201bdc770ce8d730299e0e5596af034953ebc97834631b13e394c2f126b3d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d77cde0a25116034cc5eaaa5725919a981d5361cb130ae19f95b154b6b5f8cbd"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_03/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "768f77b8b899ce0fd1349647f49dc48ba3ec0805fb20e1fc48e2fc6cbea965bb"
+        }
+      }
+    },
+    "CH_SHORT_CURLY_04": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9ef569e3d9aabbaeb111927ba08387061e43ee7846a18d9875b3a51c9a935758"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7fa9af79f3dc4456be3c377958e6caba4ef13ba3e915f588b6c6503a113a6fc7"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a58a2c19594b780fe191a3c3d1383016dd8867e3c243f3173635c2deb0e30375"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "63eeea1b711d56d2094311c003b91357abbe2c52fbd0e29317d41d123b53fc49"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ddef81940abdcaf969eea9e445283c80d9e32a200d47fe79711f3294911eb056"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "95b01ec1e3218a964962bf949b4b786c4d1af7a1709fe59e02e8dfd10fcb57ac"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3172ce99723a45470e53bb6ac33ac70d1ee76ef867df705606b4193074c6437b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d8be3a57b7ca7ba0770e1b7040b202228b5a80831313a8ff6d229953eca937fd"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "47193f0047becdbf5d14ac963896e40b122a9156ddee6059f24cf4cac8d4dc94"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f44e2abaa4b056a87de8c2b57be62a65834ac546723fc4bdfae02f1ab2c24a55"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6b0c954f43305b938aee259adf7a4114ca66eb1577da99f8a0fff3e0e52b5163"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "945bcfab2ba5912d759809b31b79cde12cfa1c68581aede4acfbf2e466dddb9f"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "63eeea1b711d56d2094311c003b91357abbe2c52fbd0e29317d41d123b53fc49"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ddef81940abdcaf969eea9e445283c80d9e32a200d47fe79711f3294911eb056"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_04/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "95b01ec1e3218a964962bf949b4b786c4d1af7a1709fe59e02e8dfd10fcb57ac"
+        }
+      }
+    },
+    "CH_SHORT_CURLY_05": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4317af038cf9e6b19d2d98dc2d8c89a912084d32ec9fa062dba46a4be6f7dbd2"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "47bb82dd9131555590e99960b34941dcade42a07d77a117f02828a5ea7a92b1c"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "fa74557423e542ada6100e58b36034a66dace67384562e9e8e22908110909767"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7ffff93fa6717257f4e7e92d8cf7bdb97a95488a20d4af56e67ca00af97f119f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4881fe36116c37de685856a76858a32a27e4685b536471aa1850c46a6740dc4a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9125400b5501f86f065c2ca85fb987cb58e62d97bba99e68d58e81734b610e09"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "cf1df5ad29ca442f63ed9a081b6f7a84111012e0db849a8797803a4faeedf023"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4900a96a9b04c9d866758b93ed104220ffd0ccf13898f5e91556f0548ac392b2"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d0fab3a765cd1f95c064cedf7ec7ce2504fa8e385c2536fefe8e885f4f164053"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4d7b334defb2e0f5db18fb719d79f1b69878e13f14c0cc9a433940545ed86bc5"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1beb4395a6f7e73e8ba4ae621d1775453e45213cd98fff1c0fbd0fd99cf68840"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "794987b1e0e7ff44fd47cbab8e43347de887da62447bbf535b170aa5986ff045"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7ffff93fa6717257f4e7e92d8cf7bdb97a95488a20d4af56e67ca00af97f119f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4881fe36116c37de685856a76858a32a27e4685b536471aa1850c46a6740dc4a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_05/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9125400b5501f86f065c2ca85fb987cb58e62d97bba99e68d58e81734b610e09"
+        }
+      }
+    },
+    "CH_SHORT_CURLY_06": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d8b419a0ab8f43409003f687671c7f84f791a67fc5b7023d0b855f0e0ab7b09a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d2048f1ef98088659908f00d5449f62436d438ac59f6dcec516bda84005b809f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "051ba67cbff66a282d8aecc6c81a6916e47d753ebc5f6509d3ab73df82d08586"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "54e7231c9783203fa5f38f95494d5189d9139a2be445aeb297dc30dc61fb2c37"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d1ea43d7890a253f6d5742e29b44d905a7b0ab903e96a22fe6f70f6f08d9854c"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1b1fda956e4a8128e4633bbbd85ad65d8ee6cd03804a11230f2f395e54627b8b"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f6286660a461b1a28658298d72af446729932a71eaea399bc2c4f028b123d3de"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1a803d1ffa88670e01e8e391898e4b506a91194aeb67d0a71aa2d75d739e1d40"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0e62c0f9e4eb10043709e1e45d28def30764a40709078b91f1c9fea5ca3109ea"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "48da36f96fe76e94fbc77ccedd3bcfbc49f9e5bc1a8cce6250b22f5690f6df6d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "659dc71226cee98a3de4d2894542bb21948869074142d1a6822ebd769c83913e"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "62447ed4a2ca7d4f0a4636f65a5cbb2e10f3a5b5cc3dc51ca420d33c54d53b2b"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "54e7231c9783203fa5f38f95494d5189d9139a2be445aeb297dc30dc61fb2c37"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d1ea43d7890a253f6d5742e29b44d905a7b0ab903e96a22fe6f70f6f08d9854c"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_06/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1b1fda956e4a8128e4633bbbd85ad65d8ee6cd03804a11230f2f395e54627b8b"
+        }
+      }
+    },
+    "CH_SHORT_CURLY_07": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6368e8befd3a9026b60a64fcc94e2c8bc5f47009d58c6d68e05d7f72913180ee"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "495d55b245a26bdd5c1bfb3889f4322e2df123050b767f9a8590131b5c5111f7"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "36a49f879bd044e7406ed42a774b9050f8e62d7e792185963addb7119739c544"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d5b2ac29bc15cfff5ec96a047010f4126030858990010cac48ab6d685ad8480d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9467d1c7dbdb6d7730595f2bbd88cf566036e9593cac0f7e70dc35f2c97fb956"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "bf030bb06eee2bb9c8f36ba69594f303fdbab6176a85f1daa5b4a3da263d7980"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4faee9c4f5c168b5eb224fc928997d306ed4d30738e423c195394990eaabd6e7"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6f39ea2cda9c81da3360aafb39bc66db219fd3b8483d5e23d45af3062ce74bd4"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a1b4c33ac0b686274dbf6ca5ee45befc267081fe87be8509050087a9f184ebca"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e02a31614f04f57dc77bf17af28d40af2748434f9c6734f630d9e2ed8386169f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9a248e8eaaf1c528a63dcd4e47cc09a24b942a0faf1c9a45e37c8a9804637acb"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c94fd0d65e4fb7d156c08f48d55c7485e36c4e2375a63424e6a1123c22b1e3da"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d5b2ac29bc15cfff5ec96a047010f4126030858990010cac48ab6d685ad8480d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9467d1c7dbdb6d7730595f2bbd88cf566036e9593cac0f7e70dc35f2c97fb956"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_07/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "bf030bb06eee2bb9c8f36ba69594f303fdbab6176a85f1daa5b4a3da263d7980"
+        }
+      }
+    },
+    "CH_SHORT_CURLY_08": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "303a72f46337ff6998ffe88617da8ca5d4d11b4c3bd0d4c92da785760f0e4ca2"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2de5dd4499a35295e44c219c79c6a42279126bdcd321eb9fb273b0ee1f2b15c8"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b1d2e75faf8c787931012be9df1d9fc9729d357701a47b1f20b1b8b35301618d"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e557cb92bad1482a038bec1a59e8529b0a31f0e54df30ff5d88e600d7228ac2a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "aab6609de8edbb0a084495b892f40baa1b4116a88c4c0b816e7f1f088b327e46"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "144340ceeac6e8e573d3549c7e0b37aefd03446521bffea307200a8c2c42dc05"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a4d5cae74d9ad0e17474b2e7656aa43bd45a68c7a3a428804520ed4408513407"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0e898b33361147220708e3a544ced6fb5815ff088c189a0d1eddf671d14cbe0f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "dae6069915d5a925ef5fc05aad8d171b48f040d5f07ed68b4cb8e8a0afb94560"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "340a1d64f9884b1de621c7fdd485b1ff44d624c54c0a3e71433a8eccc80c6b94"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "58e2583e8cd86309561794bfcd9afa8d2d2ba02b54357976a43c9f1f3d98751d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f0de520fe5d6afaaa6c6e27e8838a680ef63610a67f7db7b710ba263f2730a6a"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e557cb92bad1482a038bec1a59e8529b0a31f0e54df30ff5d88e600d7228ac2a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "aab6609de8edbb0a084495b892f40baa1b4116a88c4c0b816e7f1f088b327e46"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_08/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "144340ceeac6e8e573d3549c7e0b37aefd03446521bffea307200a8c2c42dc05"
+        }
+      }
+    },
+    "CH_SHORT_CURLY_09": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ab706d1201d3e7a66fd0378c984dd5b3f4b5211120dfec19e550676d78fddf7e"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "765630e5a2041687eec3870de4cde35761c9e941bb4f14298f5c6a93da413588"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "79b0e12d4806e3afd9352e5f8ef750f7e6ac2ca54a58a3d7d4ac640215ed12c5"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "46d531067a62f75e2669e7c4479cf4cd5e9f337c84daaf9e2dc6e3d291e56e84"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d7108ade7fcad7fe33fcf0064dadc3c6ce35e0251a07ea9f36ddc53eee5a0638"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3b4985f2ed2087d1ad14840c0bfe47367276fd10de780d8d0fe1dd69fca955ac"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d112351ea326d1c340573ba43c4ca305638a2cb92f330aa2074acb460f177033"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "be6639171bd970be0b3b5aeec11af588277d1b4421c72bd52545f0d83a176950"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9d9fa36fccf3fe57c0185bc5f0a4824c32343acf2fe1d3d709b0bd915b684b51"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "64e990e0f815addfda4491f47050556f011a36aac2729f5d71328a2758333764"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0cc9b9e951120173f9b6fc74a2dc2987fe3269bc6626f1b1f40facd69c7746b5"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "891f225092433eb8970c476dccfe36164178a9c6745474279840e4e2a3d3989f"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "46d531067a62f75e2669e7c4479cf4cd5e9f337c84daaf9e2dc6e3d291e56e84"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d7108ade7fcad7fe33fcf0064dadc3c6ce35e0251a07ea9f36ddc53eee5a0638"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_09/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3b4985f2ed2087d1ad14840c0bfe47367276fd10de780d8d0fe1dd69fca955ac"
+        }
+      }
+    },
+    "CH_SHORT_CURLY_10": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1237381eeb6ee0d0fe90541ed14144d17220fdbbc66acc9609a5854947723b1d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0d0335ac494f14b2e175e64c0cafd2d731a7390040052575a8941436e2143e0c"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "674176bbfdcd7e1f705c7adb53536d199ee36619332f622ab1de12131a2cfabc"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d92332245176229063b0f66d5e182f602bb97b8e8cbd3dbc234e321ba196a3c3"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ee45410adcc7c9e69d81e7a8feb14fae548768ce08cd3fa470f3425b583ad530"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "dcd05cf85d5c4b79c68eb1b9cca23a13188e9c24eca0c5078e086e021e95c587"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "81b7067d6b5c90c16af90c417205214d36b9baf70ca3a0aa8ce4bf0b1b489411"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7d102eee03b680ffe186e4b4f98c6bb55638d40164c99d4c2201c89dd425f9f8"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "91cfa5298d0c45437e6ee3b14dbacff6ca30a31b180aa5ae5cb1334cb3a3cf76"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8bb11da1564c3d45037ad1060bb0e73e49f7af003d028f3b9e0600f3892ef74f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f0bc3c3245a3159bdbf08216b7f84a115cfce7dc5a03a7ff470a362de5bb7732"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "94ba1c2dd083ed4ec3efab5aac457338320e846a8ff3d54467577573f5efeaeb"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d92332245176229063b0f66d5e182f602bb97b8e8cbd3dbc234e321ba196a3c3"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ee45410adcc7c9e69d81e7a8feb14fae548768ce08cd3fa470f3425b583ad530"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_CURLY_10/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "dcd05cf85d5c4b79c68eb1b9cca23a13188e9c24eca0c5078e086e021e95c587"
+        }
+      }
+    },
+    "CH_SHORT_STRAIGHT_01": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0bd1e83e8e76b91e41416660994e1fdc2c2d7bd0bb0ebc3a91df32d89622a4b8"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4b78369d577abdad80caffb7fd52d2c7d371ee4f60cad6cec5c19011812bcf25"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "80a3adca48e18a1c3c09bf0fdf0b9bc6c530a7c95df0e6c33d133465ff978487"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "51c4733cff84ce8f154041e45a6e9fff543d66f1ba0459d7158f1fbf9447829f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "43b3f51078b2040f2a300fbd2fab97932aff71fa042313b2034f7cff3c9d6a8f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "da5c450becd2d23793ba72b587ae1e58d1dc5580cf6f1347dc5dc3a0dd23f1a8"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ea41eb34abec97a8a17d0dcc7a2a54b2ca25b1ffc431814c7e385c844dc32ca7"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3773ee04d1d3e213824ad8ed1049301c0da228f38294f4ac3cf8ef90eb9b2d1f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e0024cf05fa44bfc246b7c1f8627220f0296650444f9c25ee295af3995dc69b1"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "370fc177b7b00c1fddad2028bc5f39e2b859a585179078ed41c5395d52d35847"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "06ba55f3dd3c1407a488d41abb17197163ccdd73a180d1ed47ad539d16d2d03f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "cea70a05239e1b3c576927e2a4eac8feba523b46c60bc6075ea0314f1c71513a"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "51c4733cff84ce8f154041e45a6e9fff543d66f1ba0459d7158f1fbf9447829f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "43b3f51078b2040f2a300fbd2fab97932aff71fa042313b2034f7cff3c9d6a8f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_01/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "da5c450becd2d23793ba72b587ae1e58d1dc5580cf6f1347dc5dc3a0dd23f1a8"
+        }
+      }
+    },
+    "CH_SHORT_STRAIGHT_02": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3e959b856bd61a24cdd69c5e7522c51cc6876995b9768113926f0612a1c227ae"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "68d06a2ebcb7271db8e5b53406b584b18fbca12f83701ef6a6409ea41bebfe8a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "bba75a5f88cb1f81df0553a0bd95796ed2f9332f231e49764b9664f36a1fd542"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6f310bc060348257abfe06ac727823512ee721a23476972a8ff0b966f8bca409"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c70eeb8878c85924b59ad7120d308228b2167581c4351a675ea860eb924af27b"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "95774c2a44cbaa0f607acf219ffdbed9ba9c3b3e0518403a61eea97bc238e946"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3543052ffbb43a85724ecb929db2f546821a4262e89c4332ae63f54ac509b965"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5e226f1325ecab09a9c27c2e855a0036232c150dde5f1d34e8fd322a8e6fe8f6"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b848f0315399a77a08985f8260a87f39b2978c7c858a7b9d1056bfcc6ea616df"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "59a323fe4cd7eec1ebf34381d65283eded35cabf29c1b9e4bd76cfc0beb46f94"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f130a9443ff00e0d7181c5b9bc66153e29414ccc7a7eec78672c216a26112679"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2bcd476c6ab1b478259daca7a202bd3a691b376457cf0f6d1977a73e83c56fd5"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6f310bc060348257abfe06ac727823512ee721a23476972a8ff0b966f8bca409"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3ac7ee43458836c0044df67f3bf2a4e01ed414ac3e4f36ece0c22417f8fad640"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_02/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "954b00b66ecc2002acf083c25410deb15ce64d5d8ed851f4c79f8f439c0e5e02"
+        }
+      }
+    },
+    "CH_SHORT_STRAIGHT_03": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2d7faca8f713425ea5498807fa282a2901c75032a9ca48c111820c1e2703c60b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ee616d3574dccf99e4c66eedf5d74245459a99d76bf0052687c12176087e42c2"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5fae977d51dd09c96671b90fa80383a4cc442667e48aea8f8304a32a9c50b1d0"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1877d47fe9547087a8f56a3f0b7e54c39a66bec5eeae8287630c14abf43736b7"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4566f55d774eb7dd269fc7dffb05ab39253951d93c3707fa56989652b6dfa571"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "432b5d9d15895e79ec94c65070fc129e84f7d4e8381c12df176bdbbdccd4d8cb"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "adf081dabc59e95f90785eb70102de8b3e0ec3ff020c583957891a75cf094a99"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d1015fe912e0507276c323047fc1f51c23c6f07f0bd539b754ee9377bb61dacd"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e460a325565182eeb6ccc9f4364afb152f16fe1be39e4dce06f540ad71ea88bb"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4c41ea077726a6d6ddb7404837b28b5abe0d9e6ba0a9a92e37209c6a5d1ec495"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "bfb38142f17254eb5de143b5a4ce998aff642754a738e67b81098fffa99f2f9b"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ff474716d46b9822b4bc0661cc12b95c2c113ea5c8b0b06d5cfd5407a489bc9a"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1877d47fe9547087a8f56a3f0b7e54c39a66bec5eeae8287630c14abf43736b7"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4566f55d774eb7dd269fc7dffb05ab39253951d93c3707fa56989652b6dfa571"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_03/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "432b5d9d15895e79ec94c65070fc129e84f7d4e8381c12df176bdbbdccd4d8cb"
+        }
+      }
+    },
+    "CH_SHORT_STRAIGHT_04": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2ae65b443e3cf7b90938ec1d14d2c5bbaa838ef3a2ba1e7c479c754081fb1df9"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "fe3f5e75e003dd13f630198bfdde86e40589a5d3bf436ccd648155e0b77db190"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a7895eb4fe26c470379946f11903213e67d5d91a00d1a47fb7bb82f1a6a0b9f1"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b45286c0aad5878149acfdcee83c778cb8eef0dd41449aee0f185ca2dfd1386f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "cb7311467aed67566b014b03431bd39b0b53b2896b82cbadebb8855a8122fc0a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ddfa727cfdaf7677560310279676d9945c24f3958170593193fb6676840960b7"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "548fb97878459e1f37f68e0c7ea16dd5ce1c968e94b93d5c15972e414bc6179b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b58b157019ef1dce6480ddaad9ea2ad6aeb0313d94c0c4c32aa0e131b743b128"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "361dc161b1512558b133d581606fbd96ae5334ccfcafd0c15dc0c20fd783ae0b"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e4b1ec7157d73e2daacb59e23d34ee59e4f3c1324bde07ee9740c56d04044182"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1574554a2d8912c4ef898d6e5443d0b017c503c04f5cb51b2a38fe34fdc02c2d"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3b4d646b503b2df4679758b425d35df106c65c4ea4804ba39a5c3e1f60343f69"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b45286c0aad5878149acfdcee83c778cb8eef0dd41449aee0f185ca2dfd1386f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "cb7311467aed67566b014b03431bd39b0b53b2896b82cbadebb8855a8122fc0a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_04/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ddfa727cfdaf7677560310279676d9945c24f3958170593193fb6676840960b7"
+        }
+      }
+    },
+    "CH_SHORT_STRAIGHT_05": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "956d5530bff797923039de16735d984524ae6f2ed7192cfe9ec246f2faf426e3"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b3f37a7e6d7a9a98b8763ec44a6308936a784ac2cdd7f56a0ce2a766296d392f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8a3688ed1570ae9b262bc5a71ce5cb73f4e94023688d9ede138398728062c6a0"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "203d7e57a4a0dbe2b728ae97dc7227e7401e15e26fee8569809cede7c77571a9"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d859b5d4a2fe2878283fa5bb268118480c28128dec52365e9e1373476761b4c3"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e0b0953854d8e6da0d040f1fd0fef3c4c517636a7aa6f6ca4b6b0506de079fd6"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d80fc5440895e3df12e3c4876aed6cd4a33ad7cd9cfee9e1d10e1d11b68f0bc0"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e6ddd1c07482d87290a4b20504bc76b282228174f2876499236d826645d04e20"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "73afe2cce477a59abacb6221cf9b62513a04bfaa2d2d22d6edfea7d745ee96e4"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c64867aae834da207678de7e3da6e358591c2e7e9f119700756117329683d728"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9e28582b00f8a8cc66a3d12bd579e6f2ed5480470845f4daae5f84833ed4c59a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "03cca0952874b726c61e340762a6e54f9a9dd53a3f5a9a6a5697fd48c3e408d8"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "203d7e57a4a0dbe2b728ae97dc7227e7401e15e26fee8569809cede7c77571a9"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d859b5d4a2fe2878283fa5bb268118480c28128dec52365e9e1373476761b4c3"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_05/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e0b0953854d8e6da0d040f1fd0fef3c4c517636a7aa6f6ca4b6b0506de079fd6"
+        }
+      }
+    },
+    "CH_SHORT_STRAIGHT_06": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a53316b5a9b661696980c086b50fd6a1bc2099036dcb965dd80c0bb50261f03b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "22306365006b90a9643bc471a90f8e38edc27d0a4e5a5cb3e4c18e3cc9966280"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1c07105e023170a4a70d262b360f04bae5f2ea815ff56ce6f801c7d5108eee14"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d5f0ed86ba223690886c7910f566d315b1748e169fc3360f95cab072d964f1fa"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "14c258d0086a7c33644b98433f8dc71e2f05b070d8be9659eef3b67569a3ee54"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "82baaf379ed0cc1bdb8f3a071c94a07b8c6dd93130c0e061b8125073b069c882"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b9315e83bd2bf472e8c9ea2bcc82e1614ce2d37b4bed00bcec76bcee2964457e"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d7df0e3db4374f3a82a756e3377dc1744c7df8d3ec045e5ca5fbb0741ecc2894"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "49257fc6ae4cecd13926822b2e6800ed628e147a6a9a6f41898f250d731035e9"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7ac12d1cbfd5aa0d98816b92659d3c7b39eb8d5a22ea9b0af652b95c8c7db766"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "30727bb721b81b4a5fafbdc785a7283018e0a611843cfe890fea1a529be963a7"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "530faefb194221862fd516a10db1d208a7837fe7f384957b99d2f7358fbcfc32"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d5f0ed86ba223690886c7910f566d315b1748e169fc3360f95cab072d964f1fa"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "14c258d0086a7c33644b98433f8dc71e2f05b070d8be9659eef3b67569a3ee54"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_06/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "82baaf379ed0cc1bdb8f3a071c94a07b8c6dd93130c0e061b8125073b069c882"
+        }
+      }
+    },
+    "CH_SHORT_STRAIGHT_07": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0aca890b31a88d77aae359fc31041aeca814315b0567c406548447a6fae16d4e"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "934981d3d6b588cd6c775890cbbcf93f96cf6f4ed89bbeb46d607957d5613fbd"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "89e601afd77f0c2c52fcaa343ee096d01fe2a6c660f2bc9ac37b5fdb7d5fc80f"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8991b529fe45e000a2fcab766412af6450d0e4d7a65e672d28bed189fbedba72"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f81383cf102037041b0898345ad1bedbd148a57b99467445ed0bdba055510343"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "41a8f5d5c27b5c964b2f8799be3483f1a5f581995143b954f6dd5b21aadb1519"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9f223378bffb8c96ebd928eda0483fad19e71edf428601c56d3189e7e4f7c59a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "85807e7a20fde97fe423e67cd5d3f2530d9627cb2b8ef283c82484d7b4c16a64"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3feeb93635ed1cc2f86ec74d16bca81a129386a2ffd21af0cb41454372caa0c7"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "83c3a22cf5051e69278adcae6beba0167ebf1eea024aef787af89e8f0aebc05b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "1df07c2bed4bc12531c158225b34ce4967523f1fdb5dbcc31fa8737dd0252617"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "dbe4491c7ee7e560d9c89b35a561b92966e64c0d908ce6ce061593bed39f30c2"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8991b529fe45e000a2fcab766412af6450d0e4d7a65e672d28bed189fbedba72"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2da89383b464a3ff6876ad849e9adb13b8537db1c2db7fdfb3194e11997f9ff2"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_07/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "18080a34fd2f1c601d0896ac853fc779e56740a6977b28337863596c3c8d7c9c"
+        }
+      }
+    },
+    "CH_SHORT_STRAIGHT_08": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "56cbd87e4f95780c49a7bbeb854b8807e1874d6e8ee162f3315a8cb246b2b57f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a97ce7e157db50cc13e4fff087c9a1ec708c1e84c74816bfb71652e9723badc0"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "296ec3b1fbcab47ce584c267eded3fe3cd62734593e9c5281485c9975d69d2b8"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "81ed806992ed690c39fad5cbc8d31c2fe9981f28831046ced0b2293923a04044"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6738a2555b63a984fb5d8dd93c535aa0838c0bb4a581c255c40214a0b6add5ef"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c26ea8676cb07f942d0da8e1168e1970f56584278bd996854d5994eaab103675"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "029cbcbd889c998708236aca361d16eca218427f04daf9aa9fdf0e7799f2fd41"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f20639d2355f118dfabd9b7542947b21c3c8e6dc5f442fa4ed54809b1bad8899"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "147ec40ea636397c78e1547d05dc278f4fa84346d763a2120f660fd7b5eafc3e"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6fc27085a8490a4c349e97f5c096b77bb09752df81db5fa636fc1283f1776ed3"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "76fd4c6fc728514147e8234cde565115e53b8e868083b4555ced0ea73abec0b0"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ba88b46f69f49df4e3619d0385b4679c082396f2580f63ed36332a6da8bac34a"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "81ed806992ed690c39fad5cbc8d31c2fe9981f28831046ced0b2293923a04044"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6738a2555b63a984fb5d8dd93c535aa0838c0bb4a581c255c40214a0b6add5ef"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_08/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c26ea8676cb07f942d0da8e1168e1970f56584278bd996854d5994eaab103675"
+        }
+      }
+    },
+    "CH_SHORT_STRAIGHT_09": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "484f6cfec51578876642b354d9c2d69605414849832a380eb421214c9eb700b1"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "87d794965ed3d34fac1d2a65f7f12681ade2bdacc3fbe515b4600c8780560f57"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "853c42456677102b0ea6ac632c0dd72558e3283a40b567f48e95a45895b6e910"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "dc834ff0ef0f3d0f5fb96250f70e7e6807479d044f7d953339a8e511bb4f88e4"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b2b5264e6f80424d959366c8a624caf3ec165e0bfd70da9ae84d8a110ab27c1b"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d99f42287b7c2612c8b4c657f03ac432e3e25072a69775900177a8fa48998f51"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e4b8e5876901b9e28738c2e865562cb30639035f9bf1e1d5247dcbd85286c8a8"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6bf6f487a9e83ab44c2bde626007c7997172db95d3190b88e1ec9e63706810ef"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2ca541dd68311db85c95fe1537c68d9d5bac1376f986a52dc882f8fb11d9d8ab"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a7215828be19bdad794dc2fc8ada37d65a6771e09dd061522205d2dc0db0ae61"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "70d343086f7921e025b7921914d98f06e66baae311f567dbbf5ef8f6ded74f18"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "31d9c4c8fcf4c0aa3bfb76477d9dc548a6a547f51b9b905708dbe43b4b3db184"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "dc834ff0ef0f3d0f5fb96250f70e7e6807479d044f7d953339a8e511bb4f88e4"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b2b5264e6f80424d959366c8a624caf3ec165e0bfd70da9ae84d8a110ab27c1b"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_09/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d99f42287b7c2612c8b4c657f03ac432e3e25072a69775900177a8fa48998f51"
+        }
+      }
+    },
+    "CH_SHORT_STRAIGHT_10": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "66775749d00b45898589782820df6e3af55cbb34d8d283d950a75c2a5faa9f0d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "65425a9eb2ea2daefd02e2d9b2699fcb8b67ffce21d82ab6c31fce6f94598698"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d457d262d2a8bfda90383e3ea786a89faba1d855d448e153cf78ea2ffdd27858"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "eb553731a699d7c67542caef1147ea498578e5a4892450c4d6a63e245a7821c4"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "228be93f7f0a546b6c1cd812c0201f9b4cf422fb8435e104c1d5eab9f0107c74"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a0f1a4772c8798f8d309835af8a2614ca4896ec050d26b1148de0ae639112f13"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "035e371722f3c3a235e1aa269901147c59715e228e7628dc17f0f224ebedde84"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c3f92ee3737cab879218ee52c4da90dac9d46bbbace680699a1b9f318510c38c"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3de0e0c64e64b599bfc5bc9693ac43d0a15f5f49981ad4e4f0d0da4ac26efedd"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8e0e6b07d0f1ac610de5bab8c9f3a8e25605426175d4d51fcc43868096774ac2"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d23fbecd6047de383623fe425298dff335d7bc6b25d371d94e72dd1b96c92a29"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "59067e17e40d509f112531e2ab5c0c70620c735f0f468588698e1cb8922451b4"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "eb553731a699d7c67542caef1147ea498578e5a4892450c4d6a63e245a7821c4"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "228be93f7f0a546b6c1cd812c0201f9b4cf422fb8435e104c1d5eab9f0107c74"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_STRAIGHT_10/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a0f1a4772c8798f8d309835af8a2614ca4896ec050d26b1148de0ae639112f13"
+        }
+      }
+    },
+    "CH_SHORT_WAVY_01": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d4ebf35c7a19d242a3dead193b0b7745cc386bbf69c661e925c4a0f1d74dc779"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ac1863f6e69081e3c5b81d46792acd59e99e992b645e5ee01187796c540d8bc9"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e381bba9cbdff9aa86b8356024adf739ecea8599c8a26db2e29ff425f8cd5cad"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "524a853c2b5c2b8965936034b0172082cba3699b15d1dd6df0679acf56bd6c5d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c06f613be061231d7e563f8efaef17c24485a1eb49fc930d77b7a1432540604f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5435e7eba908597c1ba337c238c37a0f40b1d3e3b009f74c598efb390a5814c0"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "abd6dd04e4ca6cd6939ce78440d6850e30113629d10c98639f3765c0c2337380"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3c1ab62f41fcf1489b356d6236a5e8542ba74e427146f5bb4407ca953e9918f3"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e564c29e68d959e2d52955689ea7d83e9b9885fc9664046693dd007c3af67946"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5a957dee2a42fcfd48d27ed2d207bebfc8e1825b4e07e703480307830ca03e86"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4e338233fe7de512a9748b9d78e0b50721b20d2d31a72953c00387290e5b6c84"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d90791d55946d2aae1989f8973ac7bf462980a65152882878b769e915509666a"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "524a853c2b5c2b8965936034b0172082cba3699b15d1dd6df0679acf56bd6c5d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c06f613be061231d7e563f8efaef17c24485a1eb49fc930d77b7a1432540604f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_01/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5435e7eba908597c1ba337c238c37a0f40b1d3e3b009f74c598efb390a5814c0"
+        }
+      }
+    },
+    "CH_SHORT_WAVY_02": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "51d0565ce7451a0482eb41c096be47649ce85f49023811cce59f7f98db9e348a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "066507d51b14562c9aede6e4316e6c3b5a50d921372809d5b49b7a4cb5738055"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2a17f0a745684481e4d9b6a22918c62607b92ecb1ea028654d1a3f484fd83828"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8a15447448e7a5686874faea87f4516fb40b5e7b98081cf97e30c4eec1b027f4"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "09f9be46335f3a44c2078a7ce18642dd087f8fa3d77e0cf86595ee8a1da83e87"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5f615e14d3fd79948c8982f759835b806410fa52f72681cff02a5edac192955f"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "774500d75c830cd82702b0325e59ef228c82f2527505df81d0a32e7b8a3bc8ee"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a75b722cf16001600a8bae489705338919cd65bca146c4512dffd22208bd892a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "362e85cb39bcb6b467a4cd39fec9fadcfb0e46210efcc9890bc2642b32163c77"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f9fae1c0060d072cc37d8be3a15e15b3628285fa7a0399d94a64c76765bc6325"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9b763e97beed8128bb2862a890e4d88fea6412427decc111da48e1a91e3fd9b8"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "faa84cc916c9b0b33126e218a2893bb0ed35214ad4ee68fac42b122d6843b2b5"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8a15447448e7a5686874faea87f4516fb40b5e7b98081cf97e30c4eec1b027f4"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "09f9be46335f3a44c2078a7ce18642dd087f8fa3d77e0cf86595ee8a1da83e87"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_02/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5f615e14d3fd79948c8982f759835b806410fa52f72681cff02a5edac192955f"
+        }
+      }
+    },
+    "CH_SHORT_WAVY_03": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "71d407db513b438820911f83ce48f0bcc9f52e87cfdf7862aaafe0d892bcb633"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "95505245a93eb78699eccfe8369c19e049c828c3c7b2a5637b529943ceebfa27"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "bbd85987bcc0bad4bedb3028381e28394982ef9f4460ca2771ff6ee81216354e"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0ed8636a5ff265a2667af77a9fbd1dd1d481db2a9097b97b85b8bd0daa26cde8"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ff8e9bf251d0b185f1a5a5edd8a3ce5924e483fa93f79b6e309a7b03aaa057f8"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2a4fa2f63758a3b2d54fe9c42ee2826cd6c418fae545de8de4c19d1eb8d0513f"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8c7266825ffc54b47a7fe0f2a5627d29a835f146a66e8e9939b3b1507eee0abe"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "fbcc118b4324394e298b56912f196d238b4d5498d41415736f98f19b438a2926"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d4724e893a35459bc1424d5fd2adb7dd091e74c72fa1a11f31801b2ac684afa5"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c22d8d4b34ffcb66262446131a2353693e008c739d19ddbe774e8c0857483a1a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7c9b5843d11a90da2a924b417946de1fb06844331c99155a0c406a06bdeaa4df"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d94441d2c0ba57b4ca88d5bf0cfefc0471a3e10406a8d6eb008b2ccb8be13e90"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0ed8636a5ff265a2667af77a9fbd1dd1d481db2a9097b97b85b8bd0daa26cde8"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ff8e9bf251d0b185f1a5a5edd8a3ce5924e483fa93f79b6e309a7b03aaa057f8"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_03/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2a4fa2f63758a3b2d54fe9c42ee2826cd6c418fae545de8de4c19d1eb8d0513f"
+        }
+      }
+    },
+    "CH_SHORT_WAVY_04": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "fcfc57592730e92c0d125837d367bfa5d3fd7b4f0cd0d50f1007eb899e840d53"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a01a4ff928bcff39cc4e65ea0c59d6935d6a309d04227e6184ce28d7c24d62aa"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f62a208e5e081f1eec2b3453c8d1d9155c4760bc67e86d77c89de16c326f07e9"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4c28bfafce2f47d8b899f80fc3dbae24dfe0970b95aef03987c72874c7eb6371"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5fe8ea3bf2a769e9660bf2ba6f1a6d089b3ace608d497d83bb2de79de781784b"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "cb527bac8050eaea1473c5278f74490ea188db07435783d39166685788b6a326"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e6ba2caba6cd56622a0371bb0b0ea600b36f78db01196a53a71158cf2be2775d"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f159e2ca229caf972de0a0fdbdee8dabc2606a7d1f66634a065a1eed803a0fdd"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "bf2627e6c1bfca0fbdb364619185693883f48fc6ec001eec38ced2aeb7ac32e4"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "dc280d2a1bfa19e62c782b9fe5205b7b3f29938de56539536c28927f8c741292"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e78debc581942cc20d7bfcc3b7886cc4a2c083dd156beb8eda5cf174d7da153f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "74da327dcf01d56120f16e2ce7d3c940ec3299178c99a4c7da606acaea38adeb"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4c28bfafce2f47d8b899f80fc3dbae24dfe0970b95aef03987c72874c7eb6371"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5fe8ea3bf2a769e9660bf2ba6f1a6d089b3ace608d497d83bb2de79de781784b"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_04/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "cb527bac8050eaea1473c5278f74490ea188db07435783d39166685788b6a326"
+        }
+      }
+    },
+    "CH_SHORT_WAVY_05": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7af68f14c29462ad28a13ba85f59ceebb4e6decb1326c868e03d7d8767b90dda"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "51775308c44e72e03aa94be2fdfcee3c125124b01ff6f92c66818fbb2df2f2d8"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "9e7457c923c9235d4607da0426a91c9947516b61c8397863123e7946ea588c6f"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "06136b177bca67e9604f2b8f7850ec02c6902cd463e19736be3b3e05d09e8a65"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5216de9884394fc83cecd4b4b5ef42b3f35f96a349338e3650cdf5d651f0ef30"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ae8bf1fb589600831298766cdd62b3505790a0f45b986b5f604f4851681600b6"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f4cbc8d8e6af22c0fd55363e448b4166426e3e97343101e4b4e00883ef18c93f"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "19327c655fb25830ef5faaec47b9b0bc7e52d9850c89ef882861cbddb4aa3042"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6a32609912927a8f0ed927698fa1bdf2030b022a432dc4055616d55c746b6dbd"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "561b4f4604ce8ca65cb3ca9bb549a42f50bf9081a8abdd405a0a88849720fddb"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3c90515cb2e30950a3648a6b748d887ab4a11ca83806b393d71f77c0cfe2dd0f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5d841430720198fb111c7fb2cb5fb5b61acd5042186ad4cc6086a56aa12c245c"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "06136b177bca67e9604f2b8f7850ec02c6902cd463e19736be3b3e05d09e8a65"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5216de9884394fc83cecd4b4b5ef42b3f35f96a349338e3650cdf5d651f0ef30"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_05/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ae8bf1fb589600831298766cdd62b3505790a0f45b986b5f604f4851681600b6"
+        }
+      }
+    },
+    "CH_SHORT_WAVY_06": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "550380438822292337d405f2e9299b8ee123fe83c7bbde0476637a5d8ab6b992"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0a1ac09bdf4180020a27ce4432fee5b7b10beb461b46e9c6f187db44bcecce17"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a5eacf8eb1e4b9b9f65037f7c096ddca01ce833c09a52bb930b3e7d47126b137"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2cd544d49dc689f5c61ec305f6bb1123061bf6b02644458a82cbf6922fbe4890"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4a35826db27787b4614e531e95caa7f7eabe0930937f7bf080f34d688a8cb183"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7301715414d41aecf57cbff95c23b12e8ddba6eeac5d6684e2a9769540b64593"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e63992b8270fb61b0e939cc77cbe9cc4ebb7923e99c282af8513638d91f99e3b"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c7797a946f3cece4fae3b25e1445b60e386aa9d9fa2d192b23249d5d7e7971ba"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b385a3a8a841e38f2b99c658c880980048548708d9ef32852da5b60a7cedc495"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ffb4554d5fa4f68ef8d12da98adc6599bb5a4a4a8f5c6b9b0b4e7ba8f3c9c86a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f374817f765e5e52651d8de17a4e5198f603aa8749e8ec9c0ddd34bdee5fbc9c"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "586ec1fcb18ef278f629dc74f857c31583661fe5c3beabb903e804d5671b16ce"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "2cd544d49dc689f5c61ec305f6bb1123061bf6b02644458a82cbf6922fbe4890"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4a35826db27787b4614e531e95caa7f7eabe0930937f7bf080f34d688a8cb183"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_06/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7301715414d41aecf57cbff95c23b12e8ddba6eeac5d6684e2a9769540b64593"
+        }
+      }
+    },
+    "CH_SHORT_WAVY_07": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "02290eb76fb6c7457ab8d66b88ae50a5c9a6494d889f780f48744aaf548e3c56"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0799e0bd772bfe6cc6c88cc1e528abc44d5544b4658c54cfe8d346e251f4d593"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "11cd1fe59bbbc7b2eceb18fe1881f5de3ab39558c8761dd818ba6b2b62dd1d9d"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d18ba77a1b89890051d1d8b54e51dfd11de4b875a49f1abab252d99b8fb725c0"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8168d6f87858e71951ed752b9be0ca2e6fc0d73191014416f167dcbca6882740"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "be130d97b04c9287d72ed36c71a41c50a759091f3b9aab3b20825bb00e5d95f0"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "76a1b1b3f41c001004f70549eb78809dbbd681a82d082e3673f8d7c394269fec"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0b32a7cc6929cdc3bc1240c34ba641e8f2a58d9d666ecb2d50c0101954bddf9e"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "88ba21b795b31e424648512053b80b39abf3aa03438804628b6d4f3bda9436f4"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "62a6f262e25787dc9cf7a2a7aaed7e56487b2bb87b35dda32e01e8589acb5f8c"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d8813fade442564bccda4baa6a8eb00827197c0b9d6e7bcc094acbbfc07b47bd"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "011157c77bf5c718500c5029062daff9e49b2ff67b1d5aae2315a215c8f9c10e"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d18ba77a1b89890051d1d8b54e51dfd11de4b875a49f1abab252d99b8fb725c0"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "8168d6f87858e71951ed752b9be0ca2e6fc0d73191014416f167dcbca6882740"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_07/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "be130d97b04c9287d72ed36c71a41c50a759091f3b9aab3b20825bb00e5d95f0"
+        }
+      }
+    },
+    "CH_SHORT_WAVY_08": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f439faa548f445c8427cfdaaae5cdfe7c7f66c33b55f9636d0760443602c29e7"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "bd15b81af636e2d8efa689407598bbbb6cc454030cc92eb1e38b12a5c6440f83"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "73e05740fe5e733250b8f504bc83351945e071fd3808346029b96e7db5208f82"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6b4129023aab771d7ea451a9a84ef620dbf22fc091fd6e47fb36a15bc542324a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4e4faff55c265981e3dced5ecffa169f347da0c7dcb27bd7d9e702f9f2aff898"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "aa714f66485838fb9438522de28e1fb5b448abf16892726c6e8895db551a87e8"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4cd12248889b2595c06f29de93a5e17ce33d3ee45d727b28c34a7362c57a379a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "f74a256aa8e830f310c8e8092822ba8016ae46f65cff81b5eb8a253801fd6908"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "41ca838764a391fc2fafdfeff8ed8f155106e1b913e4857802d5b5ae38840e43"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6c876232d366a00b96c9c8b8af13ae1910174ea109f47dec6de8c1103c8c3690"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "cb0a8689185b62efb54c1ffd0758455c426aea7be8b5592e4252c32b106312c7"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ca00951cb5a88392a45b8935d0100edff978aaa473bba96834987c8e22811947"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "6b4129023aab771d7ea451a9a84ef620dbf22fc091fd6e47fb36a15bc542324a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "4e4faff55c265981e3dced5ecffa169f347da0c7dcb27bd7d9e702f9f2aff898"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_08/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "aa714f66485838fb9438522de28e1fb5b448abf16892726c6e8895db551a87e8"
+        }
+      }
+    },
+    "CH_SHORT_WAVY_09": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "dd1c6a4c148680bedc900a373e10d0b59aa9f52d8dfd1ccaee6e54df1b117207"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "639e7743dcf89f3e582b063bbbce815ee3343110019976609c1124e6147d244a"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "10170faf1239ba7799aff5bd09ccb6b871eafb4b947195c208786ee818531fe8"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "eb1aaff28edb5ba8e1eec8b49efa306cea16c6f090bf8cce5f159ce35a4d16c9"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "bfed2a3a2b3279fd33d710a33374721a91c1e6be338db1bc636fa034731be110"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7006afb0c88e9a6824c03dcb9bccf275c8450edf35388476e9b7f4de10a630a3"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0855a89d0eb11b95f08e3e335008ad986e5a7d5a027787757a428cc856648a26"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "56ccd21d807bc95ea5e70745bc44abd16e549a76633426762d0c4a06cc9903be"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "0cf58fb2657270b7837436addc3c787f84dbeb100f8f8d62de463fe969421224"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "c205aa016f59efeceadfafea1a9a0a21068947e3369992ca97a055536defc78a"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "dfece5743cf77f1b17ddee26cc413ef3e4027107811454e7b92e44f461cffcce"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "a82c5561c753757f86cb6af418e88777f17e0dd48e42c5463a300e09dec19c77"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "eb1aaff28edb5ba8e1eec8b49efa306cea16c6f090bf8cce5f159ce35a4d16c9"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "bfed2a3a2b3279fd33d710a33374721a91c1e6be338db1bc636fa034731be110"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_09/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "7006afb0c88e9a6824c03dcb9bccf275c8450edf35388476e9b7f4de10a630a3"
+        }
+      }
+    },
+    "CH_SHORT_WAVY_10": {
+      "child": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/child/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "d7f6b50cd749eeadd009e1127948dd94b4f9b4af3ff0b89d76b74e1470488782"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/child/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "dd6450865acbbd794af804f1b81d080011297c76f8f567f236ac784a66926a52"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/child/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "199ac15cbad7cac812f9d1e9c9211c32228013883e4399dd42911c1c8a4d25cc"
+        }
+      },
+      "teen": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/teen/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5b38cb3919efd45219d3144a9107dd40873b7d21446e0c08a11e0c998decfee2"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/teen/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "110c9911767e265d39359082a398a84b29c1dc211b6629a49bd92f51540a9da7"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/teen/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b300c0a6b240adb57ee082ed0af5cbfacc0ef8b08b6cfd6577fbf0e95b737b22"
+        }
+      },
+      "adult": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/adult/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "de650a7caec1a693a6cc21a9226705df9b90ae27734fbaed2a4aa8dc63199a76"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/adult/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "ef72b7f647df69f5ef271331e30eb429972b0a6769b1138019afa6b7d2ab584f"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/adult/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "bfee395f17b9eb69363c132c4acec1047b212ccc960e966d4cd939735796f7f8"
+        }
+      },
+      "middle_aged": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/middle_aged/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "e8d7b3e6ed5a85f57f168c072efdc71f4ba6f734936f17dfe2a173b07c41383c"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/middle_aged/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "3404f211e5c9ddd5ce8a556b0e39c38275188d3210b8b5fc9fc066f2b74b1859"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/middle_aged/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b945e2401f633669c38d46e241807f820cf6b02094b2610bad21ef6e09181723"
+        }
+      },
+      "elder": {
+        "front": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/elder/front_foreground.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "5b38cb3919efd45219d3144a9107dd40873b7d21446e0c08a11e0c998decfee2"
+        },
+        "rear": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/elder/front_rear.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "110c9911767e265d39359082a398a84b29c1dc211b6629a49bd92f51540a9da7"
+        },
+        "back": {
+          "texture": "res://assets/characters/shared_hair/approved_short_complete/CH_SHORT_WAVY_10/elder/back_hair.png",
+          "actor_offset": [
+            -60,
+            -154
+          ],
+          "sha256": "b300c0a6b240adb57ee082ed0af5cbfacc0ef8b08b6cfd6577fbf0e95b737b22"
+        }
+      }
+    }
+  }
+}

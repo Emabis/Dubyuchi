@@ -1,0 +1,949 @@
+{
+  "stage": "remaining_groups_review",
+  "world_pixel_scale": 4,
+  "room_size": [
+    4000,
+    3000
+  ],
+  "objects": [
+    {
+      "id": "COUCH_01",
+      "label": "COUCH \u2014 Living room sofa",
+      "section": "LIVING / SEATING",
+      "cell": [
+        1,
+        1
+      ],
+      "kind": "couch",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_02.png",
+          "rect": [
+            48,
+            0,
+            144,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -70,
+        -29,
+        140,
+        29
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "StandPoint": [
+          -24,
+          20
+        ],
+        "SitPoint": [
+          -24,
+          -24
+        ],
+        "ExitPoint": [
+          -24,
+          66
+        ]
+      },
+      "origin": [
+        -72.0,
+        -96
+      ],
+      "visible_size": [
+        144,
+        81
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Shared sofa with child alignment/climb",
+        "toddler": "Shared sofa with toddler climb/sit/get-down"
+      },
+      "interactive": true,
+      "world_position": [
+        1100,
+        1300
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "seat_offsets": {
+        "child": [
+          0,
+          18
+        ],
+        "toddler": [
+          0,
+          19
+        ]
+      }
+    },
+    {
+      "id": "ARMCHAIR_01",
+      "label": "ARMCHAIR \u2014 Single lounge seat",
+      "section": "LIVING / SEATING",
+      "cell": [
+        1,
+        1
+      ],
+      "kind": "chair",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_02.png",
+          "rect": [
+            48,
+            0,
+            36,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_02.png",
+          "rect": [
+            156,
+            0,
+            36,
+            96
+          ],
+          "at": [
+            36,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -34,
+        -29,
+        68,
+        29
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "StandPoint": [
+          0,
+          20
+        ],
+        "SitPoint": [
+          0,
+          -24
+        ],
+        "ExitPoint": [
+          0,
+          66
+        ]
+      },
+      "origin": [
+        -36,
+        -96
+      ],
+      "visible_size": [
+        72,
+        81
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Existing Child seated contour",
+        "toddler": "Existing Toddler seated mesh"
+      },
+      "interactive": true,
+      "world_position": [
+        2210,
+        1490
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "seat_offsets": {
+        "child": [
+          0,
+          18
+        ],
+        "toddler": [
+          0,
+          19
+        ]
+      },
+      "source_assembly": "Two unchanged supplied sofa end modules make one cushion; no pixel redraw."
+    },
+    {
+      "id": "COFFEE_TABLE_01",
+      "label": "COFFEE TABLE \u2014 Static / collision only",
+      "section": "LIVING / TABLES",
+      "cell": [
+        1,
+        2
+      ],
+      "kind": "coffee_table",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_01.png",
+          "rect": [
+            48,
+            0,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "origin": [
+        -48,
+        -96
+      ],
+      "footprint": [
+        -45,
+        -35,
+        90,
+        35
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "world_position": [
+        1100,
+        2100
+      ],
+      "interactive": false,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": []
+    },
+    {
+      "id": "TV_STAND_01",
+      "label": "TV / TV STAND \u2014 Power / Watch",
+      "section": "LIVING / TV",
+      "cell": [
+        3,
+        0
+      ],
+      "kind": "tv",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Generic_01.png",
+          "rect": [
+            240,
+            192,
+            144,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "sheet": "Theme_Sorter_MV/Television_and_Film_Studio_01.png",
+          "rect": [
+            96,
+            240,
+            144,
+            96
+          ],
+          "at": [
+            0,
+            -34
+          ]
+        }
+      ],
+      "origin": [
+        -72,
+        -96
+      ],
+      "footprint": [
+        -55,
+        -30,
+        110,
+        23
+      ],
+      "use": [
+        0,
+        95
+      ],
+      "anchors": {
+        "StandPoint": [
+          0,
+          95
+        ],
+        "WatchPoint": [
+          0,
+          95
+        ],
+        "ExitPoint": [
+          0,
+          120
+        ]
+      },
+      "pixel_scale": 1,
+      "world_position": [
+        3375,
+        1040
+      ],
+      "interactive": true,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "tv_frames": [
+        [
+          96,
+          240,
+          144,
+          96
+        ],
+        [
+          384,
+          240,
+          144,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "BOOKSHELF_LIVING_01",
+      "label": "BOOKSHELF \u2014 Browse",
+      "section": "LIVING / BOOKS",
+      "cell": [
+        0,
+        0
+      ],
+      "kind": "bookshelf",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_02.png",
+          "rect": [
+            384,
+            0,
+            96,
+            120
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "origin": [
+        -48,
+        -120
+      ],
+      "footprint": [
+        -44,
+        -18,
+        88,
+        15
+      ],
+      "use": [
+        0,
+        30
+      ],
+      "anchors": {
+        "StandPoint": [
+          0,
+          30
+        ],
+        "BrowsePoint": [
+          0,
+          30
+        ],
+        "ExitPoint": [
+          0,
+          55
+        ]
+      },
+      "pixel_scale": 1,
+      "world_position": [
+        700,
+        760
+      ],
+      "interactive": true,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ]
+    },
+    {
+      "id": "SIDE_TABLE_01",
+      "label": "SIDE TABLE \u2014 Static / collision only",
+      "section": "LIVING / TABLES",
+      "cell": [
+        0,
+        1
+      ],
+      "kind": "side_table",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_01.png",
+          "rect": [
+            336,
+            0,
+            48,
+            48
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "origin": [
+        -24,
+        -48
+      ],
+      "footprint": [
+        -21,
+        -16,
+        42,
+        16
+      ],
+      "use": [
+        0,
+        20
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "world_position": [
+        390,
+        1340
+      ],
+      "interactive": false,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": []
+    },
+    {
+      "id": "LAMP_LIVING_01",
+      "label": "FLOOR LAMP \u2014 On / Off",
+      "section": "LIVING",
+      "cell": [
+        0,
+        0
+      ],
+      "kind": "lamp",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_01.png",
+          "rect": [
+            384,
+            312,
+            48,
+            120
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "origin": [
+        -24,
+        -99
+      ],
+      "footprint": [
+        -15,
+        -16,
+        30,
+        16
+      ],
+      "use": [
+        0,
+        24
+      ],
+      "anchors": {
+        "StandPoint": [
+          0,
+          24
+        ],
+        "UsePoint": [
+          0,
+          24
+        ],
+        "ExitPoint": [
+          0,
+          48
+        ]
+      },
+      "pixel_scale": 1,
+      "world_position": [
+        2200,
+        870
+      ],
+      "interactive": true,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "lamp",
+      "glow_center": [
+        0,
+        -72
+      ]
+    },
+    {
+      "id": "CABINET_LIVING_01",
+      "label": "STORAGE CABINET \u2014 Open / Close",
+      "section": "LIVING",
+      "cell": [
+        0,
+        0
+      ],
+      "kind": "cabinet",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_01.png",
+          "rect": [
+            480,
+            504,
+            96,
+            72
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "origin": [
+        -48,
+        -72
+      ],
+      "footprint": [
+        -43,
+        -17,
+        86,
+        17
+      ],
+      "use": [
+        0,
+        24
+      ],
+      "anchors": {
+        "StandPoint": [
+          -60,
+          18
+        ],
+        "UsePoint": [
+          -60,
+          18
+        ],
+        "ExitPoint": [
+          -60,
+          42
+        ]
+      },
+      "pixel_scale": 1,
+      "world_position": [
+        3340,
+        2370
+      ],
+      "interactive": true,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "storage",
+      "door_regions": [
+        [
+          21,
+          42,
+          27,
+          18
+        ]
+      ]
+    },
+    {
+      "id": "RUG_LIVING_01",
+      "label": "RUG \u2014 Walkable",
+      "section": "LIVING",
+      "cell": [
+        0,
+        0
+      ],
+      "kind": "rug",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Generic_01.png",
+          "rect": [
+            432,
+            384,
+            192,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "origin": [
+        -96,
+        -144
+      ],
+      "footprint": [
+        -90,
+        -18,
+        180,
+        18
+      ],
+      "use": [
+        0,
+        24
+      ],
+      "anchors": {
+        "StandPoint": [
+          0,
+          24
+        ],
+        "UsePoint": [
+          0,
+          24
+        ],
+        "ExitPoint": [
+          0,
+          48
+        ]
+      },
+      "pixel_scale": 1,
+      "world_position": [
+        2225,
+        2510
+      ],
+      "interactive": false,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [],
+      "ground_layer": true,
+      "no_collision": true
+    },
+    {
+      "id": "WALL_PICTURES_LIVING_01",
+      "label": "WALL PICTURES \u2014 Decor",
+      "section": "LIVING",
+      "cell": [
+        0,
+        0
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_01.png",
+          "rect": [
+            0,
+            648,
+            144,
+            60
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "origin": [
+        -72,
+        -60
+      ],
+      "footprint": [
+        -70,
+        -10,
+        140,
+        10
+      ],
+      "use": [
+        0,
+        24
+      ],
+      "anchors": {
+        "StandPoint": [
+          0,
+          24
+        ],
+        "UsePoint": [
+          0,
+          24
+        ],
+        "ExitPoint": [
+          0,
+          48
+        ]
+      },
+      "pixel_scale": 1,
+      "world_position": [
+        1550,
+        590
+      ],
+      "interactive": false,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [],
+      "no_collision": true,
+      "wall_layer": true
+    },
+    {
+      "id": "PLANT_LIVING_01",
+      "label": "PLANT \u2014 Decor",
+      "section": "LIVING",
+      "cell": [
+        0,
+        0
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_01.png",
+          "rect": [
+            576,
+            144,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "origin": [
+        -48,
+        -96
+      ],
+      "footprint": [
+        -20,
+        -12,
+        40,
+        12
+      ],
+      "use": [
+        0,
+        24
+      ],
+      "anchors": {
+        "StandPoint": [
+          0,
+          24
+        ],
+        "UsePoint": [
+          0,
+          24
+        ],
+        "ExitPoint": [
+          0,
+          48
+        ]
+      },
+      "pixel_scale": 1,
+      "world_position": [
+        2780,
+        580
+      ],
+      "interactive": false,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": []
+    }
+  ],
+  "zones": [
+    {
+      "name": "COUCH / SOFA",
+      "rect": [
+        600,
+        850,
+        1000,
+        700
+      ],
+      "active": true
+    },
+    {
+      "name": "ARMCHAIR",
+      "rect": [
+        1850,
+        1050,
+        720,
+        550
+      ],
+      "active": true
+    },
+    {
+      "name": "COFFEE TABLE",
+      "rect": [
+        850,
+        1750,
+        820,
+        520
+      ],
+      "active": true
+    },
+    {
+      "name": "TV / TV STAND",
+      "rect": [
+        2950,
+        500,
+        850,
+        580
+      ],
+      "active": true
+    },
+    {
+      "name": "BOOKSHELF",
+      "rect": [
+        250,
+        260,
+        900,
+        520
+      ],
+      "active": true
+    },
+    {
+      "name": "SIDE TABLE",
+      "rect": [
+        220,
+        1050,
+        330,
+        430
+      ],
+      "active": true
+    },
+    {
+      "name": "LAMP",
+      "rect": [
+        1850,
+        350,
+        700,
+        550
+      ],
+      "active": true
+    },
+    {
+      "name": "CABINET / STORAGE",
+      "rect": [
+        2890,
+        1900,
+        910,
+        600
+      ],
+      "active": true
+    },
+    {
+      "name": "RUG",
+      "rect": [
+        1800,
+        1870,
+        850,
+        670
+      ],
+      "active": true
+    },
+    {
+      "name": "OPTIONAL DECOR",
+      "rect": [
+        1250,
+        80,
+        600,
+        520
+      ],
+      "active": true
+    }
+  ]
+}

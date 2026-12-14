@@ -1,0 +1,318 @@
+{
+  "world_pixel_scale": 4,
+  "objects": [
+    {
+      "id": "BED_01",
+      "label": "STANDARD DOUBLE BED",
+      "section": "BEDROOM",
+      "cell": [
+        0,
+        0
+      ],
+      "kind": "bed",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_01_Revamped.png",
+          "rect": [
+            96,
+            0,
+            96,
+            48
+          ],
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_01_Revamped.png",
+          "rect": [
+            0,
+            48,
+            96,
+            48
+          ],
+          "at": [
+            0,
+            42
+          ]
+        },
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_01_Revamped.png",
+          "rect": [
+            0,
+            435,
+            96,
+            18
+          ],
+          "at": [
+            0,
+            48
+          ]
+        },
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_01_Revamped.png",
+          "rect": [
+            0,
+            453,
+            96,
+            21
+          ],
+          "at": [
+            0,
+            66
+          ]
+        },
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_01_Revamped.png",
+          "rect": [
+            0,
+            453,
+            96,
+            21
+          ],
+          "at": [
+            0,
+            87
+          ]
+        },
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_01_Revamped.png",
+          "rect": [
+            0,
+            453,
+            96,
+            18
+          ],
+          "at": [
+            0,
+            108
+          ]
+        },
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_01_Revamped.png",
+          "rect": [
+            0,
+            474,
+            96,
+            24
+          ],
+          "at": [
+            0,
+            126
+          ]
+        }
+      ],
+      "footprint": [
+        -44,
+        -146,
+        88,
+        144
+      ],
+      "use": [
+        65,
+        -55
+      ],
+      "anchors": {
+        "SleepPoint": [
+          0,
+          -95
+        ]
+      },
+      "origin": [
+        -48.0,
+        -150
+      ],
+      "visible_size": [
+        96,
+        150
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Use separate BED_KID_01",
+        "toddler": "Reuse approved toddler bed; separate crib where needed"
+      },
+      "interactive": true,
+      "world_position": [
+        860,
+        990
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)"
+    },
+    {
+      "id": "BED_KID_01",
+      "label": "KID BED",
+      "section": "BEDROOM",
+      "cell": [
+        1,
+        0
+      ],
+      "kind": "bed",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_01.png",
+          "rect": [
+            384,
+            96,
+            96,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -27,
+        -90,
+        54,
+        88
+      ],
+      "use": [
+        53,
+        -38
+      ],
+      "anchors": {
+        "SleepPoint": [
+          0,
+          -63
+        ]
+      },
+      "origin": [
+        -51.0,
+        -123
+      ],
+      "visible_size": [
+        60,
+        120
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "child",
+      "scale_reference_ages": [
+        "child"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Existing dedicated kid bed",
+        "toddler": "Not a replacement for the approved toddler bed"
+      },
+      "interactive": true,
+      "world_position": [
+        2180,
+        990
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "bed_slots": {
+        "SleepPoint": {
+          "point": [
+            0,
+            -36
+          ],
+          "age_offsets": {
+            "child": [
+              0,
+              0
+            ],
+            "toddler": [
+              0,
+              -4
+            ]
+          },
+          "future_ages": [
+            "teen",
+            "adult",
+            "middle_aged",
+            "elder"
+          ]
+        }
+      },
+      "foreground": {
+        "rect": [
+          0,
+          48,
+          96,
+          96
+        ]
+      }
+    },
+    {
+      "id": "CRIB_01",
+      "label": "CRIB \u2014 INFANT",
+      "section": "BEDROOM",
+      "cell": [
+        2,
+        0
+      ],
+      "kind": "crib",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_02.png",
+          "rect": [
+            0,
+            228,
+            96,
+            108
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -45,
+        -78,
+        90,
+        75
+      ],
+      "use": [
+        0,
+        20
+      ],
+      "anchors": {
+        "SleepPoint": [
+          0,
+          -62
+        ],
+        "INFANT_CRIB_SLEEP": [
+          0,
+          -62
+        ],
+        "INFANT_CRIB_AWAKE_LYING": [
+          0,
+          -62
+        ]
+      },
+      "origin": [
+        -48,
+        -108
+      ],
+      "visible_size": [
+        96,
+        108
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        3500,
+        990
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "age_support": {
+        "infant": [
+          "INFANT_CRIB_SLEEP",
+          "INFANT_CRIB_AWAKE_LYING"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "world_id": "dubyuchi",
+  "continent": "Orindas",
+  "source": {
+    "simulation": "dubyuchi_v155 (1)(1).html — NATIONS and character generation",
+    "world_codex": "dubyuchi_with_law-1 (1)(1).html — DATA — COUNTRIES",
+    "id_policy": "Canonical IDs use lowercase snake_case; hyphenated codex IDs are retained as aliases.",
+    "scope": "Basic nation, city, government, economic, social, and character-generation context only. Detailed politics is intentionally deferred."
+  },
+  "nations": [
+    {
+      "id": "ina_outna",
+      "legacy_ids": ["ina-outna"],
+      "name": "Ina Outna",
+      "demonym": "Democratic Socialists",
+      "capital_city_id": "brattlo",
+      "government": "Constitutional Monarchy + Democracy",
+      "climate": "Temperate coastal; mountainous east, fertile woodland north-east, cool south, snowy north, frequent thunderstorms.",
+      "culture_summary": "Progressive, multicultural, high-literacy society known for tiled textiles, sweet cuisine, instruments, distinctive hairstyles, and open worldwide communication.",
+      "description": "The most prosperous nation on Dubyuchi. High literacy, low poverty, democratic government, and open borders make it a major destination.",
+      "population_estimate": 2050000000,
+      "economy": {
+        "unemployment_percent": 4,
+        "poverty_percent": 4,
+        "literacy_percent": 95,
+        "technology": "Fair; open worldwide communications",
+        "wealth_modifier": 20
+      },
+      "society": {
+        "male_percent": 48,
+        "female_percent": 52,
+        "fertility_children": 3,
+        "urban_percent": 75,
+        "languages": "1 official language, 10 others"
+      },
+      "generation": {
+        "birth_weight": 9.31,
+        "danger": 10,
+        "happiness_modifier": 15
+      },
+      "background": {
+        "legacy_simulation_government": "Parliamentary Democracy",
+        "resources": ["Fertile farmland", "Grain crops", "Natural fibers", "Coal", "Lumber", "Fresh water"]
+      },
+      "cities": [
+        {"id": "brattlo", "name": "Brattlo", "is_capital": true, "birth_weight": 2.5},
+        {"id": "valdris", "name": "Valdris", "birth_weight": 1.0},
+        {"id": "orenheim", "name": "Orenheim", "birth_weight": 1.0},
+        {"id": "caldova", "name": "Caldova", "birth_weight": 1.0},
+        {"id": "seltara", "name": "Seltara", "birth_weight": 1.0},
+        {"id": "mirenveil", "name": "Mirenveil", "birth_weight": 1.0},
+        {"id": "bruntoch", "name": "Bruntoch", "birth_weight": 1.0},
+        {"id": "elasport", "name": "Elasport", "birth_weight": 1.0},
+        {"id": "westmira", "name": "Westmira", "birth_weight": 1.0}
+      ]
+    },
+    {
+      "id": "hupt",
+      "legacy_ids": [],
+      "name": "Hupt",
+      "demonym": "Huptese",
+      "capital_city_id": "nara",
+      "government": "Constitutional Monarchy",
+      "climate": "Arid and warm in the simulation summary; the codex also describes hot, humid tropical lowlands and dense canopy.",
+      "culture_summary": "Deeply religious and socially conservative, with strong matriarchal traditions, religious festivals, distinctive hair braiding, and restrictions on communications.",
+      "description": "Religion strongly shapes civic life. Hupt has the continent's highest recorded fertility and an unusual longevity imbalance between men and women.",
+      "population_estimate": 707000,
+      "economy": {
+        "unemployment_percent": 10,
+        "poverty_percent": 15,
+        "literacy_percent": 42,
+        "technology": "Average; religious restrictions on communications",
+        "wealth_modifier": 5
+      },
+      "society": {
+        "male_percent": 45,
+        "female_percent": 55,
+        "fertility_children": 10,
+        "urban_percent": 54,
+        "languages": "10 official languages"
+      },
+      "generation": {
+        "birth_weight": 5.85,
+        "danger": 45,
+        "happiness_modifier": -10
+      },
+      "background": {
+        "legacy_simulation_government": "Theocratic Council",
+        "resources": ["Timber", "Fish", "Medicinal herbs"]
+      },
+      "cities": [
+        {"id": "nara", "name": "Nara", "is_capital": true, "birth_weight": 2.5},
+        {"id": "hutara", "name": "Hutara", "birth_weight": 1.0},
+        {"id": "devoral", "name": "Devoral", "birth_weight": 1.0},
+        {"id": "salimek", "name": "Salimek", "birth_weight": 1.0},
+        {"id": "qarav", "name": "Qarav", "birth_weight": 1.0},
+        {"id": "binshur", "name": "Binshur", "birth_weight": 1.0},
+        {"id": "nasif", "name": "Nasif", "birth_weight": 1.0},
+        {"id": "malahor", "name": "Malahor", "birth_weight": 1.0},
+        {"id": "huptahl", "name": "Huptahl", "birth_weight": 1.0}
+      ]
+    },
+    {
+      "id": "itu_oin",
+      "legacy_ids": ["itu-oin"],
+      "name": "Itu Oin",
+      "demonym": "Graler",
+      "capital_city_id": "gral",
+      "government": "Communist Republic",
+      "climate": "Cold and grey in the simulation summary; the codex describes a warm, sunny, volcanically active landscape.",
+      "culture_summary": "Austere, collective, and heavily monitored. Clothing is functional, music is intense, and outside communications are closed.",
+      "description": "The state strictly controls movement across its borders. Departures are difficult and the government reacts harshly when threatened.",
+      "population_estimate": 10900,
+      "economy": {
+        "unemployment_percent": 6,
+        "poverty_percent": 6,
+        "literacy_percent": 86,
+        "technology": "Fair; closed from worldwide communications",
+        "wealth_modifier": -20
+      },
+      "society": {
+        "male_percent": 52,
+        "female_percent": 48,
+        "fertility_children": 3,
+        "urban_percent": 78,
+        "languages": "1 official language, 10 others"
+      },
+      "generation": {
+        "birth_weight": 4.04,
+        "danger": 70,
+        "happiness_modifier": -30
+      },
+      "background": {
+        "legacy_simulation_government": "Communist Dictatorship",
+        "resources": ["Diamond", "Gold", "Iron", "Fertile farmland", "Oil"]
+      },
+      "cities": [
+        {"id": "gral", "name": "Gral", "is_capital": true, "birth_weight": 2.5},
+        {"id": "drevask", "name": "Drevask", "birth_weight": 1.0},
+        {"id": "korvina", "name": "Korvina", "birth_weight": 1.0},
+        {"id": "stalport", "name": "Stalport", "birth_weight": 1.0},
+        {"id": "oingrad", "name": "Oingrad", "birth_weight": 1.0},
+        {"id": "murkvel", "name": "Murkvel", "birth_weight": 1.0},
+        {"id": "darkova", "name": "Darkova", "birth_weight": 1.0},
+        {"id": "glostrep", "name": "Glostrep", "birth_weight": 1.0},
+        {"id": "ashveld", "name": "Ashveld", "birth_weight": 1.0}
+      ]
+    },
+    {
+      "id": "laisuf",
+      "legacy_ids": [],
+      "name": "Laisuf",
+      "demonym": "Laisufish",
+      "capital_city_id": "pipa",
+      "government": "Tribal Confederacy",
+      "climate": "Isolated and mountainous; dusty desert, midland mountains, cavernous northern peaks, cold and sunny.",
+      "culture_summary": "Closed and self-sufficient, with choral music, a distinctive shared hair colour, elegant buildings, and strong isolationist pressure.",
+      "description": "Laisuf has no land border with another nation and imposes near-total controls on immigration and emigration, allowing only rare official exceptions.",
+      "population_estimate": 34400,
+      "economy": {
+        "unemployment_percent": 6,
+        "poverty_percent": 6,
+        "literacy_percent": 91,
+        "technology": "Average; connected to worldwide communications",
+        "wealth_modifier": -10
+      },
+      "society": {
+        "male_percent": 42,
+        "female_percent": 58,
+        "fertility_children": 9,
+        "urban_percent": 74,
+        "languages": "1 official language, 10 others"
+      },
+      "generation": {
+        "birth_weight": 4.54,
+        "danger": 50,
+        "happiness_modifier": -5
+      },
+      "background": {
+        "legacy_simulation_government": "Hermit Monarchy",
+        "resources": ["Platinum", "Diamond", "Fresh water", "Aluminium", "Copper", "Silver"]
+      },
+      "cities": [
+        {"id": "pipa", "name": "Pipa", "is_capital": true, "birth_weight": 2.5},
+        {"id": "laisholm", "name": "Laisholm", "birth_weight": 1.0},
+        {"id": "goldgate", "name": "Goldgate", "birth_weight": 1.0},
+        {"id": "ironcroft", "name": "Ironcroft", "birth_weight": 1.0},
+        {"id": "silverpeak", "name": "Silverpeak", "birth_weight": 1.0},
+        {"id": "stonbury", "name": "Stonbury", "birth_weight": 1.0},
+        {"id": "deepvale", "name": "Deepvale", "birth_weight": 1.0},
+        {"id": "coldmount", "name": "Coldmount", "birth_weight": 1.0},
+        {"id": "sealock", "name": "Sealock", "birth_weight": 1.0}
+      ]
+    },
+    {
+      "id": "myaxa",
+      "legacy_ids": [],
+      "name": "Myaxa",
+      "demonym": "Myaxtran",
+      "capital_city_id": "nenad",
+      "government": "Absolute Monarchy / Dictatorship",
+      "climate": "Hot and arid in the simulation summary; the codex describes cool, rainy taiga, low hills, and eastern plains.",
+      "culture_summary": "Authoritarian and extremely poor, with decorative veils, discordant music, raw-poultry cuisine, an enormous peri-urban belt, and the military as the primary employer.",
+      "description": "The king's rule, severe poverty, weak literacy, and limited opportunity create harsh household circumstances and strong pressure to leave.",
+      "population_estimate": 742900000,
+      "economy": {
+        "unemployment_percent": 50,
+        "poverty_percent": 71,
+        "literacy_percent": 10,
+        "technology": "Disadvantaged; intermittent worldwide communications",
+        "wealth_modifier": -35
+      },
+      "society": {
+        "male_percent": 43,
+        "female_percent": 57,
+        "fertility_children": 8,
+        "urban_percent": 46,
+        "languages": "1 official language, 10 others"
+      },
+      "generation": {
+        "birth_weight": 8.87,
+        "danger": 80,
+        "happiness_modifier": -40
+      },
+      "background": {
+        "legacy_simulation_government": "Absolute Monarchy",
+        "resources": ["Grain crops", "Grazing livestock", "Oil", "Fertile farmland"]
+      },
+      "cities": [
+        {"id": "nenad", "name": "Nenad", "is_capital": true, "birth_weight": 2.5},
+        {"id": "myaxabad", "name": "Myaxabad", "birth_weight": 1.0},
+        {"id": "redstone", "name": "Redstone", "birth_weight": 1.0},
+        {"id": "dustfall", "name": "Dustfall", "birth_weight": 1.0},
+        {"id": "ashcroft", "name": "Ashcroft", "birth_weight": 1.0},
+        {"id": "burnport", "name": "Burnport", "birth_weight": 1.0},
+        {"id": "desolara", "name": "Desolara", "birth_weight": 1.0},
+        {"id": "heatmere", "name": "Heatmere", "birth_weight": 1.0},
+        {"id": "ruinwatch", "name": "Ruinwatch", "birth_weight": 1.0}
+      ]
+    },
+    {
+      "id": "mucy",
+      "legacy_ids": [],
+      "name": "Mucy",
+      "demonym": "Mucyian",
+      "capital_city_id": "anda",
+      "government": "Fascist State",
+      "climate": "Mild and coastal; shrubland, deciduous forest, marshland, warm clouds, and frequent thunderstorms.",
+      "culture_summary": "Creative but impoverished and politically suppressed, with marble-pattern textiles, a complex language, and a celebrated hyper-realistic art tradition.",
+      "description": "High poverty and unemployment coexist with a famous artistic culture. Political repression and economic hardship shape daily life.",
+      "population_estimate": 28100,
+      "economy": {
+        "unemployment_percent": 33,
+        "poverty_percent": 73,
+        "literacy_percent": 20,
+        "technology": "Disadvantaged; intermittent worldwide communications",
+        "wealth_modifier": -25
+      },
+      "society": {
+        "male_percent": 49,
+        "female_percent": 51,
+        "fertility_children": 7,
+        "urban_percent": 80,
+        "languages": "3 official languages, 9 others"
+      },
+      "generation": {
+        "birth_weight": 4.45,
+        "danger": 55,
+        "happiness_modifier": -15
+      },
+      "background": {
+        "legacy_simulation_government": "Corrupt Republic",
+        "resources": ["Fresh water", "Coal"]
+      },
+      "cities": [
+        {"id": "anda", "name": "Anda", "is_capital": true, "birth_weight": 2.5},
+        {"id": "mucyport", "name": "Mucyport", "birth_weight": 1.0},
+        {"id": "marblehaven", "name": "Marblehaven", "birth_weight": 1.0},
+        {"id": "arteva", "name": "Arteva", "birth_weight": 1.0},
+        {"id": "coastmere", "name": "Coastmere", "birth_weight": 1.0},
+        {"id": "pintora", "name": "Pintora", "birth_weight": 1.0},
+        {"id": "seasalt", "name": "Seasalt", "birth_weight": 1.0},
+        {"id": "drifthold", "name": "Drifthold", "birth_weight": 1.0},
+        {"id": "wavecroft", "name": "Wavecroft", "birth_weight": 1.0}
+      ]
+    },
+    {
+      "id": "neri",
+      "legacy_ids": [],
+      "name": "Neri",
+      "demonym": "Kinguntrysman",
+      "capital_city_id": "kinguntry",
+      "government": "Communist State",
+      "climate": "Rural and temperate in the simulation summary; the codex describes cold, windy, rainy steppe with very heavy rainfall.",
+      "culture_summary": "Agricultural, community-oriented, and politically corrupt, with a muffled accent, explicit art, strong military training, rural ghost villages, and rapid urban migration.",
+      "description": "Neri's countryside is losing population to its cities. Poverty, unemployment, political corruption, and the lowest fertility on the continent shape family life.",
+      "population_estimate": 6270000,
+      "economy": {
+        "unemployment_percent": 26,
+        "poverty_percent": 30,
+        "literacy_percent": 32,
+        "technology": "Good; intermittent worldwide communications",
+        "wealth_modifier": -15
+      },
+      "society": {
+        "male_percent": 54,
+        "female_percent": 46,
+        "fertility_children": 2,
+        "urban_percent": 43,
+        "languages": "1 official language only"
+      },
+      "generation": {
+        "birth_weight": 6.80,
+        "danger": 40,
+        "happiness_modifier": 5
+      },
+      "background": {
+        "legacy_simulation_government": "Corrupt Democracy",
+        "resources": ["Fertile farmland", "Coal", "Grazing livestock"]
+      },
+      "cities": [
+        {"id": "kinguntry", "name": "Kinguntry", "is_capital": true, "birth_weight": 2.5},
+        {"id": "nerival", "name": "Nerival", "birth_weight": 1.0},
+        {"id": "fieldmere", "name": "Fieldmere", "birth_weight": 1.0},
+        {"id": "greenwatch", "name": "Greenwatch", "birth_weight": 1.0},
+        {"id": "cropstone", "name": "Cropstone", "birth_weight": 1.0},
+        {"id": "farmholt", "name": "Farmholt", "birth_weight": 1.0},
+        {"id": "harvest", "name": "Harvest", "birth_weight": 1.0},
+        {"id": "meadowkeep", "name": "Meadowkeep", "birth_weight": 1.0},
+        {"id": "riverbend", "name": "Riverbend", "birth_weight": 1.0}
+      ]
+    },
+    {
+      "id": "sootaena",
+      "legacy_ids": [],
+      "name": "Sootaena",
+      "demonym": "Sootaennese",
+      "capital_city_id": "keam",
+      "government": "Autocratic Monarchy",
+      "climate": "Warm and coastal in the simulation summary; the codex describes cold, rainy deciduous and southern coniferous forest.",
+      "culture_summary": "Socially conservative and modernising slowly, with very long energetic songs, elegant architecture, limited communications, and the continent's most unequal sex ratio.",
+      "description": "A 63% male population, high poverty, high unemployment, and autocratic rule create pronounced social pressure despite exceptional female longevity.",
+      "population_estimate": 1390000000,
+      "economy": {
+        "unemployment_percent": 37,
+        "poverty_percent": 68,
+        "literacy_percent": 21,
+        "technology": "Very far behind; worldwide communications are highly restricted",
+        "wealth_modifier": 0
+      },
+      "society": {
+        "male_percent": 63,
+        "female_percent": 37,
+        "fertility_children": 5,
+        "urban_percent": 67,
+        "languages": "1 official language, 10 others"
+      },
+      "generation": {
+        "birth_weight": 9.14,
+        "danger": 35,
+        "happiness_modifier": -5
+      },
+      "background": {
+        "legacy_simulation_government": "Patriarchal Republic",
+        "resources": ["Fresh water", "Natural fibers", "Medicinal compounds", "Natural gas"]
+      },
+      "cities": [
+        {"id": "keam", "name": "Keam", "is_capital": true, "birth_weight": 2.5},
+        {"id": "sootara", "name": "Sootara", "birth_weight": 1.0},
+        {"id": "balancehaven", "name": "Balancehaven", "birth_weight": 1.0},
+        {"id": "equalport", "name": "Equalport", "birth_weight": 1.0},
+        {"id": "gentlecove", "name": "Gentlecove", "birth_weight": 1.0},
+        {"id": "fairshore", "name": "Fairshore", "birth_weight": 1.0},
+        {"id": "uneven", "name": "Uneven", "birth_weight": 1.0},
+        {"id": "disparity", "name": "Disparity", "birth_weight": 1.0},
+        {"id": "hopemere", "name": "Hopemere", "birth_weight": 1.0}
+      ]
+    },
+    {
+      "id": "tepu",
+      "legacy_ids": [],
+      "name": "Tepu",
+      "demonym": "Tepnian",
+      "capital_city_id": "hish",
+      "government": "Ethnocratic Monarchy",
+      "climate": "Cool and industrial; taiga-covered, cold and sunny, with very heavy snowfall.",
+      "culture_summary": "Highly urbanised and industrial, with formal speech, pale fabrics, brass-heavy music, elaborate long hairstyles, intricate buildings, and deep ethnic divisions.",
+      "description": "Heavy industry creates employment and strong infrastructure, but the ethnocratic government excludes many groups and immigrants face systematic discrimination.",
+      "population_estimate": 1830000000,
+      "economy": {
+        "unemployment_percent": 5,
+        "poverty_percent": 10,
+        "literacy_percent": 29,
+        "technology": "Average; intermittent worldwide communications",
+        "wealth_modifier": 10
+      },
+      "society": {
+        "male_percent": 49,
+        "female_percent": 51,
+        "fertility_children": 6,
+        "urban_percent": 93,
+        "languages": "1 official language, 30 others"
+      },
+      "generation": {
+        "birth_weight": 9.26,
+        "danger": 30,
+        "happiness_modifier": -5
+      },
+      "background": {
+        "legacy_simulation_government": "Ethnocratic Industrial State",
+        "resources": ["Lumber", "Natural fibers", "Medicinal compounds"]
+      },
+      "cities": [
+        {"id": "hish", "name": "Hish", "is_capital": true, "birth_weight": 2.5},
+        {"id": "kapuren", "name": "Kapuren", "birth_weight": 1.0},
+        {"id": "drunost", "name": "Drunost", "birth_weight": 1.0},
+        {"id": "veylmach", "name": "Veylmach", "birth_weight": 1.0},
+        {"id": "stonfeld", "name": "Stonfeld", "birth_weight": 1.0},
+        {"id": "achrad", "name": "Achrad", "birth_weight": 1.0},
+        {"id": "bruhmek", "name": "Bruhmek", "birth_weight": 1.0},
+        {"id": "oslova", "name": "Oslova", "birth_weight": 1.0},
+        {"id": "tepuhavn", "name": "Tepuhavn", "birth_weight": 1.0}
+      ]
+    }
+  ]
+}

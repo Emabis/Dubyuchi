@@ -1,0 +1,20 @@
+{
+  "approval": "Explicit user approval for artwork followed by instruction to add it to the game",
+  "styles": 20,
+  "colors": 6,
+  "fastenings": 3,
+  "variants": 360,
+  "approvedFrontBackPixelComparisons": 720,
+  "allApprovedCompositePixelsExact": true,
+  "nativeImportedTexturesCompared": 1800,
+  "allImportedTexturePixelsExact": true,
+  "wavyGameChecks": 10257,
+  "straightRegressionChecks": 5901,
+  "fasteningDiskWriteReopenAndOldSaveDefault": "PASS",
+  "actualGodotRender": "previews/toddler_wavy_updos_approved_in_game.png",
+  "headlessHarness": "Real player_character.tscn and production modules; new hair uses native Godot CompressedTexture2D imports. Unchanged assets use source PNG fallback to avoid importing the unrelated asset library.",
+  "existingSourceFrontBackHairFilesModified": false,
+  "gameVersionBase": 16,
+  "approvedReviewVersion": 11,
+  "elf06": "Approved rear hair and central bun behind original FRONT head and ears; approved BACK pixels preserved."
+}

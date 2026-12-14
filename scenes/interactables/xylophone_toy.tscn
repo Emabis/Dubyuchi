@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/interactables/xylophone_toy.gd" id="1"]
+[sub_resource type="CircleShape2D" id="Area"]
+radius = 48.0
+[node name="Xylophone" type="Area2D"]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1")
+object_id = "test_room.toy.xylophone"
+interaction_name = "Xylophone"
+interaction_prompt = "Play Xylophone"
+[node name="InteractionCollision" type="CollisionShape2D" parent="."]
+shape = SubResource("Area")
+[node name="InteractionPosition" type="Marker2D" parent="."]
+position = Vector2(0, 24)

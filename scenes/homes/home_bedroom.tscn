@@ -1,0 +1,118 @@
+[gd_scene load_steps=30 format=3]
+[ext_resource type="Script" path="res://scripts/furniture/bedroom/main_game/home_bedroom.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/BED_01.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/BED_KID_01.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/CRIB_01.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/DRESSER_01.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/NIGHTSTAND_01.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/BOOKSHELF_01.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/WARDROBE_01.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/DESK_01.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/DESK_CHAIR_01.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/TOY_STORAGE_01.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/DRESSER_WIDE_01.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/DRESSER_LOW_01.tscn" id="13"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/WARDROBE_CLOSET_01.tscn" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/BEDROOM_CHAIR_01.tscn" id="15"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/RUG_RECT_01.tscn" id="16"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/RUG_ROUND_01.tscn" id="17"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/BEDSIDE_LAMP_01.tscn" id="18"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/FLOOR_LAMP_01.tscn" id="19"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/WALL_LIGHT_01.tscn" id="20"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/WALL_PICTURE_01.tscn" id="21"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/WALL_GARLAND_01.tscn" id="22"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/WALL_DECOR_01.tscn" id="23"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/MIRROR_01.tscn" id="24"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/ROOM_DIVIDER_01.tscn" id="25"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/TOY_TRAIN_01.tscn" id="26"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/PLUSH_01.tscn" id="27"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/SMALL_TOYS_01.tscn" id="28"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/bedroom/DOLLHOUSE_01.tscn" id="29"]
+[node name="HomeBedroom" type="Node2D"]
+script = ExtResource("1")
+[node name="Furniture" type="Node2D" parent="."]
+[node name="BED_01" parent="Furniture" instance=ExtResource("2")]
+position = Vector2(860, 990)
+instance_id = "home.bedroom.BED_01"
+[node name="BED_KID_01" parent="Furniture" instance=ExtResource("3")]
+position = Vector2(2180, 990)
+instance_id = "home.bedroom.BED_KID_01"
+[node name="CRIB_01" parent="Furniture" instance=ExtResource("4")]
+position = Vector2(3500, 990)
+instance_id = "home.bedroom.CRIB_01"
+[node name="DRESSER_01" parent="Furniture" instance=ExtResource("5")]
+position = Vector2(860, 2090)
+instance_id = "home.bedroom.DRESSER_01"
+[node name="NIGHTSTAND_01" parent="Furniture" instance=ExtResource("6")]
+position = Vector2(2180, 2090)
+instance_id = "home.bedroom.NIGHTSTAND_01"
+[node name="BOOKSHELF_01" parent="Furniture" instance=ExtResource("7")]
+position = Vector2(3500, 2090)
+instance_id = "home.bedroom.BOOKSHELF_01"
+[node name="WARDROBE_01" parent="Furniture" instance=ExtResource("8")]
+position = Vector2(4820, 2090)
+instance_id = "home.bedroom.WARDROBE_01"
+[node name="DESK_01" parent="Furniture" instance=ExtResource("9")]
+position = Vector2(860, 3190)
+instance_id = "home.bedroom.DESK_01"
+paired_furniture = NodePath("../DESK_CHAIR_01")
+[node name="DESK_CHAIR_01" parent="Furniture" instance=ExtResource("10")]
+position = Vector2(860, 3330)
+instance_id = "home.bedroom.DESK_CHAIR_01"
+[node name="TOY_STORAGE_01" parent="Furniture" instance=ExtResource("11")]
+position = Vector2(2180, 3190)
+instance_id = "home.bedroom.TOY_STORAGE_01"
+[node name="DRESSER_WIDE_01" parent="Furniture" instance=ExtResource("12")]
+position = Vector2(4820, 990)
+instance_id = "home.bedroom.DRESSER_WIDE_01"
+[node name="DRESSER_LOW_01" parent="Furniture" instance=ExtResource("13")]
+position = Vector2(860, 4290)
+instance_id = "home.bedroom.DRESSER_LOW_01"
+[node name="WARDROBE_CLOSET_01" parent="Furniture" instance=ExtResource("14")]
+position = Vector2(2180, 4290)
+instance_id = "home.bedroom.WARDROBE_CLOSET_01"
+[node name="BEDROOM_CHAIR_01" parent="Furniture" instance=ExtResource("15")]
+position = Vector2(4820, 3190)
+instance_id = "home.bedroom.BEDROOM_CHAIR_01"
+[node name="RUG_RECT_01" parent="Furniture" instance=ExtResource("16")]
+position = Vector2(3500, 3250)
+instance_id = "home.bedroom.RUG_RECT_01"
+[node name="RUG_ROUND_01" parent="Furniture" instance=ExtResource("17")]
+position = Vector2(3500, 4290)
+instance_id = "home.bedroom.RUG_ROUND_01"
+[node name="BEDSIDE_LAMP_01" parent="Furniture" instance=ExtResource("18")]
+position = Vector2(2180, 1948)
+instance_id = "home.bedroom.BEDSIDE_LAMP_01"
+[node name="FLOOR_LAMP_01" parent="Furniture" instance=ExtResource("19")]
+position = Vector2(3030, 3130)
+instance_id = "home.bedroom.FLOOR_LAMP_01"
+[node name="WALL_LIGHT_01" parent="Furniture" instance=ExtResource("20")]
+position = Vector2(3870, 2810)
+instance_id = "home.bedroom.WALL_LIGHT_01"
+[node name="WALL_PICTURE_01" parent="Furniture" instance=ExtResource("21")]
+position = Vector2(3280, 2880)
+instance_id = "home.bedroom.WALL_PICTURE_01"
+[node name="WALL_GARLAND_01" parent="Furniture" instance=ExtResource("22")]
+position = Vector2(3550, 2790)
+instance_id = "home.bedroom.WALL_GARLAND_01"
+[node name="WALL_DECOR_01" parent="Furniture" instance=ExtResource("23")]
+position = Vector2(3690, 3100)
+instance_id = "home.bedroom.WALL_DECOR_01"
+[node name="MIRROR_01" parent="Furniture" instance=ExtResource("24")]
+position = Vector2(4380, 4290)
+instance_id = "home.bedroom.MIRROR_01"
+[node name="ROOM_DIVIDER_01" parent="Furniture" instance=ExtResource("25")]
+position = Vector2(4930, 4270)
+instance_id = "home.bedroom.ROOM_DIVIDER_01"
+[node name="TOY_TRAIN_01" parent="Furniture" instance=ExtResource("26")]
+position = Vector2(2370, 3660)
+instance_id = "home.bedroom.TOY_TRAIN_01"
+[node name="PLUSH_01" parent="Furniture" instance=ExtResource("27")]
+position = Vector2(1980, 3610)
+instance_id = "home.bedroom.PLUSH_01"
+[node name="SMALL_TOYS_01" parent="Furniture" instance=ExtResource("28")]
+position = Vector2(2180, 3900)
+instance_id = "home.bedroom.SMALL_TOYS_01"
+[node name="DOLLHOUSE_01" parent="Furniture" instance=ExtResource("29")]
+position = Vector2(4720, 2750)
+instance_id = "home.bedroom.DOLLHOUSE_01"

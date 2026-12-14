@@ -1,0 +1,61 @@
+{
+  "category_order": [
+    "DUBYUCHI",
+    "THIRD-PARTY ASSETS",
+    "LICENSES"
+  ],
+  "subcategory_order": {
+    "DUBYUCHI": [
+      "Game Development",
+      "Original Art"
+    ],
+    "THIRD-PARTY ASSETS": [
+      "UI Design",
+      "Furniture",
+      "Environment",
+      "Music",
+      "Sound Effects",
+      "Fonts",
+      "Other Assets"
+    ],
+    "LICENSES": [
+      "CC BY 4.0",
+      "Other Licenses"
+    ]
+  },
+  "entries": [
+    {
+      "category": "THIRD-PARTY ASSETS",
+      "subcategory": "UI Design",
+      "asset_pack": "Complete UI Essential Pack Free",
+      "creator": "Crusenho Agus Hennihuno",
+      "creator_store": "https://crusenho.itch.io",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "used_for": [
+        "buttons",
+        "arrows",
+        "toggles",
+        "minigame controls",
+        "furniture test UI",
+        "other interface elements using this asset pack"
+      ],
+      "adaptation_note": "UI assets may be resized, cropped, or adapted for use in Dubyuchi.",
+      "endorsement_note": "Use of this asset pack does not imply endorsement of Dubyuchi by its creator."
+    },
+    {
+      "category": "LICENSES",
+      "subcategory": "CC BY 4.0",
+      "asset_pack": "Complete UI Essential Pack Free",
+      "creator": "Crusenho Agus Hennihuno",
+      "creator_store": "https://crusenho.itch.io",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "used_for": [
+        "UI assets used throughout Dubyuchi"
+      ],
+      "adaptation_note": "UI assets may be resized, cropped, or adapted for use in Dubyuchi.",
+      "endorsement_note": "Use of this asset pack does not imply endorsement of Dubyuchi by its creator."
+    }
+  ]
+}

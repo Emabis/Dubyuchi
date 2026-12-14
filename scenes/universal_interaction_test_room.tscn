@@ -1,0 +1,239 @@
+[gd_scene load_steps=19 format=3]
+
+[ext_resource type="Script" path="res://scripts/interaction/universal_interaction_test_room.gd" id="1_room"]
+[ext_resource type="PackedScene" path="res://scenes/player_character.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/interactables/modular_toddler_bed.tscn" id="3_modular_bed"]
+[ext_resource type="PackedScene" path="res://scenes/interactables/toddler_dresser_classic_wood.tscn" id="4_dresser_wood"]
+[ext_resource type="Script" path="res://scripts/interaction/interaction_prompt.gd" id="5_prompt"]
+[ext_resource type="PackedScene" path="res://scenes/interactables/toddler_dresser_white.tscn" id="6_dresser_white"]
+[ext_resource type="PackedScene" path="res://scenes/interactables/toddler_dresser_cubby_bins.tscn" id="7_dresser_cubby"]
+[ext_resource type="PackedScene" path="res://scenes/interactables/toddler_dresser_cute_bear.tscn" id="8_dresser_bear"]
+[ext_resource type="PackedScene" path="res://scenes/interactables/building_blocks_toy.tscn" id="9_blocks_toy"]
+[ext_resource type="PackedScene" path="res://scenes/minigames/building_blocks_minigame.tscn" id="10_blocks_minigame"]
+[ext_resource type="Script" path="res://scripts/ui/test_room_furniture_controls.gd" id="11_furniture_ui"]
+[ext_resource type="Theme" path="res://assets/ui/complete_ui_essential_pack/yellow/yellow_ui_theme.tres" id="12_yellow_theme"]
+
+[ext_resource type="PackedScene" path="res://scenes/interactables/chalkboard_toy.tscn" id="13_chalk_toy"]
+[ext_resource type="PackedScene" path="res://scenes/minigames/chalkboard_minigame.tscn" id="14_chalk_game"]
+[ext_resource type="PackedScene" path="res://scenes/interactables/xylophone_toy.tscn" id="15_xylophone"]
+
+[ext_resource type="PackedScene" path="res://scenes/interactables/high_chair.tscn" id="16_high_chair"]
+[ext_resource type="PackedScene" path="res://scenes/interactables/potty.tscn" id="17_potty"]
+
+[ext_resource type="PackedScene" path="res://scenes/furniture/toy_box.tscn" id="18_toy_box"]
+
+[node name="UniversalInteractionTestRoom" type="Node2D"]
+script = ExtResource("1_room")
+
+[node name="Background" type="ColorRect" parent="."]
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+color = Color(0.980392, 0.941176, 0.890196, 1)
+
+[node name="Floor" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, 170, 1280, 170, 1280, 720, 0, 720)
+color = Color(0.76, 0.61, 0.43, 1)
+
+[node name="FloorTrim" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, 164, 1280, 164, 1280, 178, 0, 178)
+color = Color(0.39, 0.25, 0.16, 1)
+
+[node name="Interactables" type="Node2D" parent="."]
+
+[node name="Beds" type="Node2D" parent="Interactables"]
+
+[node name="ApprovedModularToddlerBed" parent="Interactables/Beds" instance=ExtResource("3_modular_bed")]
+position = Vector2(640, 370)
+
+[node name="Chairs" type="Node2D" parent="Interactables"]
+
+[node name="Toilets" type="Node2D" parent="Interactables"]
+
+[node name="Doors" type="Node2D" parent="Interactables"]
+
+[node name="Storage" type="Node2D" parent="Interactables"]
+
+[node name="ClassicWoodDresser" parent="Interactables/Storage" instance=ExtResource("4_dresser_wood")]
+position = Vector2(130, 270)
+
+[node name="WhiteDresser" parent="Interactables/Storage" instance=ExtResource("6_dresser_white")]
+position = Vector2(375, 270)
+
+[node name="CubbyBinStorage" parent="Interactables/Storage" instance=ExtResource("7_dresser_cubby")]
+position = Vector2(905, 270)
+
+[node name="CuteBearDresser" parent="Interactables/Storage" instance=ExtResource("8_dresser_bear")]
+position = Vector2(1150, 270)
+
+[node name="Toys" type="Node2D" parent="Interactables"]
+
+[node name="BuildingBlocks" parent="Interactables/Toys" instance=ExtResource("9_blocks_toy")]
+position = Vector2(115, 555)
+
+[node name="Chalkboard" parent="Interactables/Toys" instance=ExtResource("13_chalk_toy")]
+position = Vector2(340, 485)
+
+[node name="Xylophone" parent="Interactables/Toys" instance=ExtResource("15_xylophone")]
+position = Vector2(850, 480)
+
+[node name="OtherInteractables" type="Node2D" parent="Interactables"]
+
+[node name="ToyBox" parent="Interactables/OtherInteractables" instance=ExtResource("18_toy_box")]
+position = Vector2(180, 495)
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(640, 580)
+scale = Vector2(4, 4)
+sync_age_with_time_manager = false
+age = 3
+
+[node name="BuildingBlocksMinigame" parent="." instance=ExtResource("10_blocks_minigame")]
+
+[node name="ChalkboardMinigame" parent="." instance=ExtResource("14_chalk_game")]
+
+[node name="Interface" type="CanvasLayer" parent="."]
+
+[node name="FurnitureControls" type="Control" parent="Interface"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("11_furniture_ui")
+bed_path = NodePath("../../Interactables/Beds/ApprovedModularToddlerBed")
+storage_path = NodePath("../../Interactables/Storage")
+
+[node name="Title" type="Label" parent="Interface"]
+offset_left = 30.0
+offset_top = 18.0
+offset_right = 1250.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(0.12, 0.09, 0.07, 1)
+theme_override_colors/font_shadow_color = Color(1, 0.92, 0.72, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 30
+text = "UNIVERSAL INTERACTION TEST ROOM"
+horizontal_alignment = 1
+
+[node name="Instructions" type="Label" parent="Interface"]
+offset_left = 40.0
+offset_top = 65.0
+offset_right = 1240.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0.18, 0.13, 0.10, 1)
+theme_override_font_sizes/font_size = 16
+text = "E: INTERACT  •  DRESSERS: OPEN/CLOSE  •  W: GET OUT OF BED  •  M: CLEAN→MESSY  •  Z/X, C/V, B/N: BED VARIANTS  •  ESC: BACK"
+horizontal_alignment = 1
+
+[node name="DebugPanel" type="PanelContainer" parent="Interface"]
+offset_left = 900.0
+offset_top = 110.0
+offset_right = 1260.0
+offset_bottom = 258.0
+mouse_filter = 2
+theme = ExtResource("12_yellow_theme")
+
+[node name="Margin" type="MarginContainer" parent="Interface/DebugPanel"]
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="DebugLabel" type="Label" parent="Interface/DebugPanel/Margin"]
+theme_override_colors/font_color = Color(0.14, 0.10, 0.08, 1)
+theme_override_font_sizes/font_size = 13
+text = "INTERACTION DEBUG"
+
+[node name="InteractionUI" type="Control" parent="Interface"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("12_yellow_theme")
+script = ExtResource("5_prompt")
+detector_path = NodePath("../../Player/InteractionDetector")
+
+[node name="PromptPanel" type="PanelContainer" parent="Interface/InteractionUI"]
+offset_left = 430.0
+offset_top = 625.0
+offset_right = 850.0
+offset_bottom = 682.0
+mouse_filter = 2
+
+[node name="Margin" type="MarginContainer" parent="Interface/InteractionUI/PromptPanel"]
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 10
+
+[node name="PromptLabel" type="Label" parent="Interface/InteractionUI/PromptPanel/Margin"]
+theme_override_colors/font_color = Color(1, 0.92, 0.56, 1)
+theme_override_font_sizes/font_size = 20
+text = "E — Sleep"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ActionPanel" type="PanelContainer" parent="Interface/InteractionUI"]
+visible = false
+offset_left = 40.0
+offset_top = 350.0
+offset_right = 360.0
+offset_bottom = 600.0
+
+[node name="Margin" type="MarginContainer" parent="Interface/InteractionUI/ActionPanel"]
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="Actions" type="VBoxContainer" parent="Interface/InteractionUI/ActionPanel/Margin"]
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Interface/InteractionUI/ActionPanel/Margin/Actions"]
+theme_override_colors/font_color = Color(1, 0.92, 0.56, 1)
+theme_override_font_sizes/font_size = 20
+text = "Bed"
+
+[node name="ActionButtons" type="VBoxContainer" parent="Interface/InteractionUI/ActionPanel/Margin/Actions"]
+theme_override_constants/separation = 6
+
+[node name="Help" type="Label" parent="Interface/InteractionUI/ActionPanel/Margin/Actions"]
+theme_override_colors/font_color = Color(0.32, 0.20, 0.08, 1)
+theme_override_font_sizes/font_size = 12
+text = "Press 1–9 or click • Esc closes"
+
+[node name="StatusLabel" type="Label" parent="Interface/InteractionUI"]
+visible = false
+offset_left = 430.0
+offset_top = 590.0
+offset_right = 850.0
+offset_bottom = 622.0
+theme_override_colors/font_color = Color(0.16, 0.10, 0.08, 1)
+theme_override_font_sizes/font_size = 16
+text = "Interaction executed"
+horizontal_alignment = 1
+
+[node name="StatusTimer" type="Timer" parent="Interface/InteractionUI"]
+wait_time = 1.5
+one_shot = true
+
+[node name="HighChair" parent="Interactables/Chairs" instance=ExtResource("16_high_chair")]
+position = Vector2(473,685)
+[node name="Potty" parent="Interactables/Toilets" instance=ExtResource("17_potty")]
+position = Vector2(180,686)
+[node name="SittingHelp" type="Label" parent="Interface"]
+offset_left = 30.0
+offset_top = 690.0
+offset_right = 1230.0
+offset_bottom = 720.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.13,0.1,0.06,1)
+theme_override_font_sizes/font_size = 17
+text = "; — Sit Floor / Stand     E — Use seat / Get off     ] — Cycle potty contents when nearby (test control)"

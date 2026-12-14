@@ -1,0 +1,63 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/animations/toddler_walk_fall/00_walk_left.png" id="1_walk_left"]
+[ext_resource type="Texture2D" path="res://assets/animations/toddler_walk_fall/01_walk_center.png" id="2_walk_center"]
+[ext_resource type="Texture2D" path="res://assets/animations/toddler_walk_fall/02_walk_right.png" id="3_walk_right"]
+[ext_resource type="Texture2D" path="res://assets/animations/toddler_walk_fall/03_overstep.png" id="4_overstep"]
+[ext_resource type="Texture2D" path="res://assets/animations/toddler_walk_fall/04_stumble.png" id="5_stumble"]
+[ext_resource type="Texture2D" path="res://assets/animations/toddler_walk_fall/05_kneel.png" id="6_kneel"]
+[ext_resource type="Texture2D" path="res://assets/animations/toddler_walk_fall/06_catch.png" id="7_catch"]
+[ext_resource type="Texture2D" path="res://assets/animations/toddler_walk_fall/07_fallen.png" id="8_fallen"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_toddler"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_overstep")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_stumble")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_kneel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_catch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fallen")
+}],
+"loop": false,
+"name": &"fall",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_walk_center")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_walk_left")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_walk_center")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_walk_right")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_walk_center")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 6.0
+}]
+
+[node name="ToddlerBodyAnimation" type="AnimatedSprite2D"]
+self_modulate = Color(0.2, 0.2, 0.2, 1)
+sprite_frames = SubResource("SpriteFrames_toddler")
+animation = &"idle"

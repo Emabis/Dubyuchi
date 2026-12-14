@@ -1,0 +1,138 @@
+{
+  "colors": {
+    "pink": "d996b2",
+    "purple": "ac97d0",
+    "yellow": "e1c571",
+    "mint": "82bba6",
+    "blue": "87b6d2",
+    "red": "d27b80"
+  },
+  "looks": [
+    {
+      "id": "plain_pink",
+      "name": "Soft Pink",
+      "category": "Plain colors",
+      "color": "pink",
+      "pattern": "plain"
+    },
+    {
+      "id": "plain_purple",
+      "name": "Lavender",
+      "category": "Plain colors",
+      "color": "purple",
+      "pattern": "plain"
+    },
+    {
+      "id": "plain_yellow",
+      "name": "Butter Yellow",
+      "category": "Plain colors",
+      "color": "yellow",
+      "pattern": "plain"
+    },
+    {
+      "id": "plain_mint",
+      "name": "Soft Mint",
+      "category": "Plain colors",
+      "color": "mint",
+      "pattern": "plain"
+    },
+    {
+      "id": "plain_blue",
+      "name": "Sky Blue",
+      "category": "Plain colors",
+      "color": "blue",
+      "pattern": "plain"
+    },
+    {
+      "id": "plain_red",
+      "name": "Soft Red",
+      "category": "Plain colors",
+      "color": "red",
+      "pattern": "plain"
+    },
+    {
+      "id": "hearts",
+      "name": "Rose Hearts",
+      "category": "Girly designs",
+      "color": "pink",
+      "pattern": "hearts"
+    },
+    {
+      "id": "daisies",
+      "name": "Daisy Garden",
+      "category": "Girly designs",
+      "color": "yellow",
+      "pattern": "daisies"
+    },
+    {
+      "id": "bows",
+      "name": "Lilac Bows",
+      "category": "Girly designs",
+      "color": "purple",
+      "pattern": "bows"
+    },
+    {
+      "id": "butterflies",
+      "name": "Butterfly Meadow",
+      "category": "Girly designs",
+      "color": "mint",
+      "pattern": "butterflies"
+    },
+    {
+      "id": "pastel_stars",
+      "name": "Pastel Stars",
+      "category": "Girly designs",
+      "color": "purple",
+      "pattern": "pastel_stars"
+    },
+    {
+      "id": "dots",
+      "name": "Pearl Dots",
+      "category": "Girly designs",
+      "color": "pink",
+      "pattern": "dots"
+    },
+    {
+      "id": "stripes",
+      "name": "Sky Stripes",
+      "category": "Tomboy designs",
+      "color": "blue",
+      "pattern": "stripes"
+    },
+    {
+      "id": "checks",
+      "name": "Mint Checks",
+      "category": "Tomboy designs",
+      "color": "mint",
+      "pattern": "checks"
+    },
+    {
+      "id": "balls",
+      "name": "Play Ball",
+      "category": "Tomboy designs",
+      "color": "red",
+      "pattern": "balls"
+    },
+    {
+      "id": "rockets",
+      "name": "Little Rockets",
+      "category": "Tomboy designs",
+      "color": "blue",
+      "pattern": "rockets"
+    },
+    {
+      "id": "stars",
+      "name": "Adventure Stars",
+      "category": "Tomboy designs",
+      "color": "blue",
+      "pattern": "stars"
+    },
+    {
+      "id": "triangles",
+      "name": "Triangle Confetti",
+      "category": "Tomboy designs",
+      "color": "yellow",
+      "pattern": "triangles"
+    }
+  ]
+}

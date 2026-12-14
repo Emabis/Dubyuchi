@@ -1,0 +1,178 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/new_life.gd" id="1_new"]
+
+
+[ext_resource type="Texture2D" path="res://assets/ui/dubyuchi_inventory/button_normal.png" id="button_normal"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/dubyuchi_inventory/button_hover.png" id="button_hover"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/dubyuchi_inventory/button_pressed.png" id="button_pressed"]
+
+[sub_resource type="StyleBoxTexture" id="style_normal"]
+texture = ExtResource("button_normal")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="style_hover"]
+texture = ExtResource("button_hover")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="style_pressed"]
+texture = ExtResource("button_pressed")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[node name="NewLife" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_new")
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Content" type="VBoxContainer" parent="Center"]
+custom_minimum_size = Vector2(1080, 0)
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.973, 0.992, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.078, 0.741, 0.82, 0.75)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 4
+theme_override_font_sizes/font_size = 48
+text = "YOUR RANDOM BIRTH"
+horizontal_alignment = 1
+
+[node name="Description" type="Label" parent="Center/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.69, 0.92, 0.96, 1)
+theme_override_font_sizes/font_size = 22
+text = "You are born into one generated life. Parents, nation, family, wealth, genetics, and IQ cannot be rerolled."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="BirthInfo" type="Label" parent="Center/Content"]
+custom_minimum_size = Vector2(0, 390)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.973, 0.992, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Random birth data"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonRow" type="HBoxContainer" parent="Center/Content"]
+layout_mode = 2
+theme_override_constants/separation = 22
+alignment = 1
+
+[node name="PreviewButton" type="Button" parent="Center/Content/ButtonRow"]
+custom_minimum_size = Vector2(230, 58)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.973, 0.992, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.52, 0.7, 1)
+theme_override_font_sizes/font_size = 22
+text = "HOSPITAL PREVIEW"
+flat = true
+
+[node name="ToddlerButton" type="Button" parent="Center/Content/ButtonRow"]
+custom_minimum_size = Vector2(230, 58)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.973, 0.992, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.52, 0.7, 1)
+theme_override_font_sizes/font_size = 22
+text = "MOUTH TEST ROOM"
+flat = true
+
+[node name="InteractionButton" type="Button" parent="Center/Content/ButtonRow"]
+custom_minimum_size = Vector2(250, 58)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.973, 0.992, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.52, 0.7, 1)
+theme_override_font_sizes/font_size = 18
+text = "INTERACTION TEST ROOM"
+flat = true
+
+[node name="BackButton" type="Button" parent="Center/Content/ButtonRow"]
+custom_minimum_size = Vector2(190, 58)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.973, 0.992, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.52, 0.7, 1)
+theme_override_font_sizes/font_size = 22
+text = "BACK TO TITLE"
+flat = true
+
+[node name="CharacterBaseTestButton" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -312.0
+offset_top = 2.0
+offset_right = -16.0
+offset_bottom = 34.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_hover_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_pressed_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("style_normal")
+theme_override_styles/hover = SubResource("style_hover")
+theme_override_styles/pressed = SubResource("style_pressed")
+text = "CHARACTER BASE TEST ROOM"
+
+[node name="ChildMovementTestButton" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -312.0
+offset_top = 42.0
+offset_right = -16.0
+offset_bottom = 74.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_hover_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_pressed_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("style_normal")
+theme_override_styles/hover = SubResource("style_hover")
+theme_override_styles/pressed = SubResource("style_pressed")
+text = "CHILD MOVEMENT TEST ROOM"
+
+[node name="HomeBedroomButton" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 1
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 296.0
+offset_bottom = 56.0
+theme_override_styles/normal = SubResource("style_normal")
+theme_override_styles/hover = SubResource("style_hover")
+theme_override_styles/pressed = SubResource("style_pressed")
+theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
+text = "ENTER HOME — BEDROOM"
+
+[connection signal="pressed" from="CharacterBaseTestButton" to="." method="_open_character_base_test"]
+[connection signal="pressed" from="ChildMovementTestButton" to="." method="_open_child_movement_test"]
+
+[connection signal="pressed" from="HomeBedroomButton" to="." method="_open_home_bedroom"]

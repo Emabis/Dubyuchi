@@ -1,0 +1,34 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="Script" path="res://scripts/sitting/seated_furniture.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/furniture/sitting_approved/potty_base.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/furniture/sitting_approved/empty_overlay.png" id="3"]
+
+[sub_resource type="CircleShape2D" id="area"]
+radius = 22.0
+[node name="Potty" type="Area2D"]
+scale = Vector2(4,4)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1")
+seat_context = "potty"
+interaction_name = "Potty"
+[node name="Base" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("2")
+centered = false
+position = Vector2(-16.0,-32)
+[node name="Contents" type="Sprite2D" parent="."]
+z_index = 1
+texture_filter = 1
+texture = ExtResource("3")
+centered = false
+position = Vector2(-16.0,-32)
+[node name="SittingAnchor" type="Marker2D" parent="."]
+position = Vector2(0,-22)
+[node name="StandingAnchor" type="Marker2D" parent="."]
+position = Vector2(0,-29)
+[node name="ExitAnchor" type="Marker2D" parent="."]
+position = Vector2(20,-29)
+[node name="InteractionArea" type="CollisionShape2D" parent="."]
+position = Vector2(0,-29)
+shape = SubResource("area")

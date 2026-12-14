@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "sizes": [
+    "Flat",
+    "A",
+    "B",
+    "C",
+    "D",
+    "DD",
+    "F+"
+  ],
+  "stages": {
+    "teen": {
+      "start": 52,
+      "top": 48,
+      "end": 66,
+      "waist": 72,
+      "shorts": [
+        72,
+        88
+      ],
+      "variants": {
+        "Flat": {
+          "edge_offsets": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "depth": 0
+        },
+        "A": {
+          "edge_offsets": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "depth": 1
+        },
+        "B": {
+          "edge_offsets": [
+            0,
+            1,
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          "depth": 2
+        },
+        "C": {
+          "edge_offsets": [
+            0,
+            1,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          "depth": 3
+        },
+        "D": {
+          "edge_offsets": [
+            0,
+            2,
+            3,
+            3,
+            2,
+            1,
+            0
+          ],
+          "depth": 4
+        },
+        "DD": {
+          "edge_offsets": [
+            1,
+            2,
+            3,
+            4,
+            3,
+            2,
+            0
+          ],
+          "depth": 5
+        },
+        "F+": {
+          "edge_offsets": [
+            1,
+            3,
+            4,
+            4,
+            4,
+            2,
+            0
+          ],
+          "depth": 6
+        }
+      }
+    },
+    "adult": {
+      "start": 54,
+      "top": 50,
+      "end": 70,
+      "waist": 76,
+      "shorts": [],
+      "variants": {
+        "Flat": {
+          "edge_offsets": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "depth": 0
+        },
+        "A": {
+          "edge_offsets": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "depth": 1
+        },
+        "B": {
+          "edge_offsets": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          "depth": 2
+        },
+        "C": {
+          "edge_offsets": [
+            0,
+            1,
+            2,
+            3,
+            3,
+            2,
+            1,
+            0
+          ],
+          "depth": 3
+        },
+        "D": {
+          "edge_offsets": [
+            0,
+            2,
+            3,
+            4,
+            4,
+            3,
+            1,
+            0
+          ],
+          "depth": 4
+        },
+        "DD": {
+          "edge_offsets": [
+            1,
+            2,
+            4,
+            4,
+            4,
+            3,
+            2,
+            0
+          ],
+          "depth": 5
+        },
+        "F+": {
+          "edge_offsets": [
+            1,
+            3,
+            4,
+            5,
+            5,
+            4,
+            2,
+            0
+          ],
+          "depth": 6
+        }
+      }
+    },
+    "middle_aged": {
+      "start": 54,
+      "top": 48,
+      "end": 72,
+      "waist": 78,
+      "shorts": [],
+      "variants": {
+        "Flat": {
+          "edge_offsets": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "depth": 0
+        },
+        "A": {
+          "edge_offsets": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "depth": 1
+        },
+        "B": {
+          "edge_offsets": [
+            0,
+            0,
+            1,
+            1,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          "depth": 2
+        },
+        "C": {
+          "edge_offsets": [
+            0,
+            1,
+            1,
+            2,
+            3,
+            3,
+            2,
+            1,
+            0
+          ],
+          "depth": 3
+        },
+        "D": {
+          "edge_offsets": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            1,
+            0
+          ],
+          "depth": 4
+        },
+        "DD": {
+          "edge_offsets": [
+            0,
+            1,
+            3,
+            4,
+            4,
+            4,
+            3,
+            2,
+            0
+          ],
+          "depth": 5
+        },
+        "F+": {
+          "edge_offsets": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            5,
+            4,
+            2,
+            0
+          ],
+          "depth": 6
+        }
+      }
+    },
+    "elder": {
+      "start": 54,
+      "top": 48,
+      "end": 72,
+      "waist": 76,
+      "shorts": [],
+      "variants": {
+        "Flat": {
+          "edge_offsets": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "depth": 0
+        },
+        "A": {
+          "edge_offsets": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "depth": 1
+        },
+        "B": {
+          "edge_offsets": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            1,
+            1,
+            0
+          ],
+          "depth": 2
+        },
+        "C": {
+          "edge_offsets": [
+            0,
+            0,
+            1,
+            2,
+            3,
+            3,
+            2,
+            1,
+            0
+          ],
+          "depth": 3
+        },
+        "D": {
+          "edge_offsets": [
+            0,
+            0,
+            1,
+            3,
+            4,
+            4,
+            3,
+            2,
+            0
+          ],
+          "depth": 4
+        },
+        "DD": {
+          "edge_offsets": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            4,
+            4,
+            2,
+            0
+          ],
+          "depth": 5
+        },
+        "F+": {
+          "edge_offsets": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            5,
+            4,
+            3,
+            0
+          ],
+          "depth": 6
+        }
+      }
+    }
+  }
+}

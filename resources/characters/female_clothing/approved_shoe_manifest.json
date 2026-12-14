@@ -1,0 +1,3522 @@
+[
+  {
+    "id": "F-SHOE-001",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-001/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-001/teen/front.png",
+    "sha256": "d82d7d3772f243ffd818854d93574d3fe2815588a49485cbd0b5b96aac517592"
+  },
+  {
+    "id": "F-SHOE-001",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-001/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-001/teen/back.png",
+    "sha256": "5a4f4836fe54876c993940029b3466db919df06b934c6a4b9356db09684fc16c"
+  },
+  {
+    "id": "F-SHOE-001",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-001/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-001/adult/front.png",
+    "sha256": "fdf543b97d0f2b81f27bca65478cb7c037a514ca0fe866e9c1d9e81603b9eb8e"
+  },
+  {
+    "id": "F-SHOE-001",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-001/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-001/adult/back.png",
+    "sha256": "afb20832ce388ee2012d0e8cdcee675104ca0ba472479c648188227016b233c5"
+  },
+  {
+    "id": "F-SHOE-001",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-001/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-001/middle_aged/front.png",
+    "sha256": "e9d7a99d7fb215ff8ca7da73b8ba3bc97f6b360516378a0fb90f60a8a3dcd35a"
+  },
+  {
+    "id": "F-SHOE-001",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-001/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-001/middle_aged/back.png",
+    "sha256": "2917302ae63128be5ba88f070ca52938e1ae07cbde6ea9d3a4351cba8d5fc140"
+  },
+  {
+    "id": "F-SHOE-001",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-001/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-001/elder/front.png",
+    "sha256": "02b5ba058000c19f8c5dbc716758d64aac87f302ec527f698aa8228326a0c02b"
+  },
+  {
+    "id": "F-SHOE-001",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-001/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-001/elder/back.png",
+    "sha256": "f16ba8dce2e36f92ddc9894e4ab38a77194713232b124c17841835dcff96ece3"
+  },
+  {
+    "id": "F-SHOE-002",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-002/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-002/teen/front.png",
+    "sha256": "1428727a1d98532c3479b515110c622911831ddaa0320be260a4350e845f31b3"
+  },
+  {
+    "id": "F-SHOE-002",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-002/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-002/teen/back.png",
+    "sha256": "4997ededa12309e5f375f1ffbcbede224fb1dac486d02d6645dbe1218d13b70d"
+  },
+  {
+    "id": "F-SHOE-002",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-002/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-002/adult/front.png",
+    "sha256": "3d7eaf1fde8550a37e413fd92ccdc761a771260b79a1f796619367a408149c8b"
+  },
+  {
+    "id": "F-SHOE-002",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-002/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-002/adult/back.png",
+    "sha256": "6d1beea0d79224cb8a8519182c01bb01d00cc893ace51d9a57baafba42ca5352"
+  },
+  {
+    "id": "F-SHOE-002",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-002/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-002/middle_aged/front.png",
+    "sha256": "3a1ec6fe0d755d6b15baef9a159e1354d2e4c925b545fed9e7ca00d4dd89f01b"
+  },
+  {
+    "id": "F-SHOE-002",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-002/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-002/middle_aged/back.png",
+    "sha256": "037759723b5d0cacf440f8569cdf41a709ef7f94c36a71cf278d65d434cb9830"
+  },
+  {
+    "id": "F-SHOE-002",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-002/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-002/elder/front.png",
+    "sha256": "8423bafab9af95aabaa51bf4908a45f21dbced896869e5e6445b414b5bf5a450"
+  },
+  {
+    "id": "F-SHOE-002",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-002/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-002/elder/back.png",
+    "sha256": "f526a0629a921dd1dec164a3a5e5dbb45594d45b50a3087d6803902901a71b49"
+  },
+  {
+    "id": "F-SHOE-003",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-003/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-003/teen/front.png",
+    "sha256": "e20be4e7b19a8caf9da61220c2b045d0f3e0f8d2199fa452bf73c9dbaa718b84"
+  },
+  {
+    "id": "F-SHOE-003",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-003/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-003/teen/back.png",
+    "sha256": "70eda0a7071baa633a7bc84af565921064e092fd118ee4ffa081150c5c3a1972"
+  },
+  {
+    "id": "F-SHOE-003",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-003/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-003/adult/front.png",
+    "sha256": "9e0f948d502056665f3203ff80e23ae0a232e20783982744e1665025a8748f81"
+  },
+  {
+    "id": "F-SHOE-003",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-003/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-003/adult/back.png",
+    "sha256": "37bf059dd006f995e37fd625834231c49c47af5fcc4cb8c66a7b6e45d01c3445"
+  },
+  {
+    "id": "F-SHOE-003",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-003/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-003/middle_aged/front.png",
+    "sha256": "69ea7083c46c36ed6c6f09c45670470af95121877fe1d2e8a8a66d843d037deb"
+  },
+  {
+    "id": "F-SHOE-003",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-003/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-003/middle_aged/back.png",
+    "sha256": "75981083e9afe15b47563d77c7cdc88ecf47a35dfbef9d87355f40984ffb5c90"
+  },
+  {
+    "id": "F-SHOE-003",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-003/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-003/elder/front.png",
+    "sha256": "ccab33b0d529773ab352db38e407e1fe637e6cef12a2aefc84f20d30e3341b98"
+  },
+  {
+    "id": "F-SHOE-003",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-003/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-003/elder/back.png",
+    "sha256": "5f6867b9c647854bb8728c549ef85f3d289fe24934f795ab5346f943a252de5c"
+  },
+  {
+    "id": "F-SHOE-004",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-004/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-004/teen/front.png",
+    "sha256": "aa44783620d458d1f4bb88778693ee60e30e24911c0be9d279c41e379ee5ef12"
+  },
+  {
+    "id": "F-SHOE-004",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-004/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-004/teen/back.png",
+    "sha256": "632c34b505afad996467cb2981edfa8b2f69a644eb6067411c3b9af5cf81d119"
+  },
+  {
+    "id": "F-SHOE-004",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-004/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-004/adult/front.png",
+    "sha256": "5b320ff8da2b9e33980fc587629607552df34bda6fbf8aa559cde96108232c2f"
+  },
+  {
+    "id": "F-SHOE-004",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-004/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-004/adult/back.png",
+    "sha256": "bbeef9fcab873e8e197218c6a1e56b50321370e6d5cdd7d87b41c4c5ce37a06a"
+  },
+  {
+    "id": "F-SHOE-004",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-004/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-004/middle_aged/front.png",
+    "sha256": "68529acb0397cc7b0cdc873f7645373bcda0120cf84959bc353cea0005814c09"
+  },
+  {
+    "id": "F-SHOE-004",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-004/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-004/middle_aged/back.png",
+    "sha256": "89c2d56165ef7cec6578110e238f2a7d465ad0536fa67ee445e57064db362dd5"
+  },
+  {
+    "id": "F-SHOE-004",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-004/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-004/elder/front.png",
+    "sha256": "600b3f7c274f3eb30624873f380097e96ba4896759936d6d08119c49a98ee6b8"
+  },
+  {
+    "id": "F-SHOE-004",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-004/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-004/elder/back.png",
+    "sha256": "9453970b466d1ee196f7cb9865e0df573be8838528c3f2ebf724073246162440"
+  },
+  {
+    "id": "F-SHOE-005",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-005/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-005/teen/front.png",
+    "sha256": "54b828d399926156b412079ffb83bd308aca55cca2eaaed4c50e86676e5b1569"
+  },
+  {
+    "id": "F-SHOE-005",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-005/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-005/teen/back.png",
+    "sha256": "afb110bc1c603c8777dd43bda3b29396a191b1f2bbc7a06fb509c30535c638e6"
+  },
+  {
+    "id": "F-SHOE-005",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-005/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-005/adult/front.png",
+    "sha256": "4b317671f074569b02536ad8479846bfdb478f478f8a16a17ac2e4bbd7700275"
+  },
+  {
+    "id": "F-SHOE-005",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-005/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-005/adult/back.png",
+    "sha256": "340b20768edbebdb9dd6ee863328e89414ca49185962deb78434d86def5c4279"
+  },
+  {
+    "id": "F-SHOE-005",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-005/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-005/middle_aged/front.png",
+    "sha256": "4565a9e97d4ccb71c0c27ed2763f38b494c9c4f3d2e7444daa380669903f805d"
+  },
+  {
+    "id": "F-SHOE-005",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-005/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-005/middle_aged/back.png",
+    "sha256": "963a00edbe16b2810d4f37e9a5099fba6c418dc9d00a0a7459e0d818d2b7faed"
+  },
+  {
+    "id": "F-SHOE-005",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-005/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-005/elder/front.png",
+    "sha256": "3536dc7c8e0c819859e8b16071fe19dc38ee93bebc5a4652232c879afeef4213"
+  },
+  {
+    "id": "F-SHOE-005",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-005/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-005/elder/back.png",
+    "sha256": "a4738f06ae45d7b629e25d508e9abdbc3c81dc30a3bfdd4fa78bc26b7e143728"
+  },
+  {
+    "id": "F-SHOE-006",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-006/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-006/teen/front.png",
+    "sha256": "246e220774ac1a3e84581b8d4163e81e5b1decd6b79ba0d047b5427175754a30"
+  },
+  {
+    "id": "F-SHOE-006",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-006/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-006/teen/back.png",
+    "sha256": "77d1ade6996204c6ef15796d3dae758f94795a283dc00ea29dfceffc23002e8a"
+  },
+  {
+    "id": "F-SHOE-006",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-006/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-006/adult/front.png",
+    "sha256": "d5058af93abaa92034199f1a54e5d77f7fe0aa88afcde9ae84da6125d41da13f"
+  },
+  {
+    "id": "F-SHOE-006",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-006/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-006/adult/back.png",
+    "sha256": "3103ebb68b39bdaa898ec208e31c9a19a6639e4bdc20b59d7cd1bd406be4ac06"
+  },
+  {
+    "id": "F-SHOE-006",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-006/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-006/middle_aged/front.png",
+    "sha256": "7128f5fbfe51cbc3034e03c4140df798d385140e01411327ce7d819525fa9e1b"
+  },
+  {
+    "id": "F-SHOE-006",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-006/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-006/middle_aged/back.png",
+    "sha256": "5b9bd5187c0b58251cab94f947a57de18e0f2abefddc79f41d17d042acabbc36"
+  },
+  {
+    "id": "F-SHOE-006",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-006/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-006/elder/front.png",
+    "sha256": "fb2e8c0523c16880ae5e3e829dfaaebf7f247ea3444b6e07306a270f118a041d"
+  },
+  {
+    "id": "F-SHOE-006",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-006/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-006/elder/back.png",
+    "sha256": "c7c7dbd3387908a4251d9906461a78d4ace1256c77333785e02dcf0ffd0c6cf7"
+  },
+  {
+    "id": "F-SHOE-007",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-007/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-007/teen/front.png",
+    "sha256": "a8da58af166fe352880522fc0a33d0b46ebc57a00ee50fbc95ace7a1a0b2cbdd"
+  },
+  {
+    "id": "F-SHOE-007",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-007/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-007/teen/back.png",
+    "sha256": "164707f383cb3389c584964ec206c038a6cd6361d28e2ef8cd3b3d627b9a1334"
+  },
+  {
+    "id": "F-SHOE-007",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-007/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-007/adult/front.png",
+    "sha256": "a41e12714c6ca7ee82231cc7c4e7a1d912fb47f0642938bafbfd14dc09b7e3ab"
+  },
+  {
+    "id": "F-SHOE-007",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-007/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-007/adult/back.png",
+    "sha256": "734ec4aa2ad792dc951436d2b3fb5c4e792b8f35c1f0f34cb0eb7717d2fa2aad"
+  },
+  {
+    "id": "F-SHOE-007",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-007/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-007/middle_aged/front.png",
+    "sha256": "438c3ed628806e1a8addbe9aebf1b84798cc96f83cdca20e9d1977a1cfdcb706"
+  },
+  {
+    "id": "F-SHOE-007",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-007/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-007/middle_aged/back.png",
+    "sha256": "c93790935404867f89deb993b624decc5ee9d3930a2c7d01c4e37581aa19263c"
+  },
+  {
+    "id": "F-SHOE-007",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-007/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-007/elder/front.png",
+    "sha256": "f4bb247d0cfde8b32a07c76ba0b55ce061a05b96e480c1afa362e5a52f7254fe"
+  },
+  {
+    "id": "F-SHOE-007",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-007/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-007/elder/back.png",
+    "sha256": "de23f70f8173bfe01814fd043bc38f8b7de6b4bf59f369d50499a5fe89bbfc70"
+  },
+  {
+    "id": "F-SHOE-008",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-008/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-008/teen/front.png",
+    "sha256": "c5e3a6baf314406a53f29b7b8ba26c11328d9e82dac1395fd8c1247b2ce1ae54"
+  },
+  {
+    "id": "F-SHOE-008",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-008/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-008/teen/back.png",
+    "sha256": "493b7c65d0bf786fcdbac282013e68734c7b1b0c4ca7e1c9ec6b9b5ad67a95f1"
+  },
+  {
+    "id": "F-SHOE-008",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-008/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-008/adult/front.png",
+    "sha256": "997f4d0e91cf9f5be8e395732f12f4578dc926b88cb8272261661e4f5b9618bd"
+  },
+  {
+    "id": "F-SHOE-008",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-008/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-008/adult/back.png",
+    "sha256": "7df7e1b6134c9a58486f4238c491aff4227034c2e19c495acfd3f358900c1860"
+  },
+  {
+    "id": "F-SHOE-008",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-008/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-008/middle_aged/front.png",
+    "sha256": "4c221635af81bad3134c3ddcad1ee99956c0570c92e044bd8f25c345f894cd5c"
+  },
+  {
+    "id": "F-SHOE-008",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-008/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-008/middle_aged/back.png",
+    "sha256": "c3e94353f4aed19024884de4595a45fa7d10feeea77da450882cdb1623ddaeba"
+  },
+  {
+    "id": "F-SHOE-008",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-008/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-008/elder/front.png",
+    "sha256": "5a55508a30f428200bfffa200125177e62a6ae763d12fc59f021687b5cb021dd"
+  },
+  {
+    "id": "F-SHOE-008",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-008/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-008/elder/back.png",
+    "sha256": "693e0572c0638cab4ea5fd8fd24368017d0e251397a6873cd26a95811b80aa0a"
+  },
+  {
+    "id": "F-SHOE-009",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-009/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-009/teen/front.png",
+    "sha256": "e5da180bb7d34cfd3303b97368fc8c0a7cd7fc80d882112912158b694d2701f3"
+  },
+  {
+    "id": "F-SHOE-009",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-009/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-009/teen/back.png",
+    "sha256": "06c58667508e55a67c24978a47c3b6eb1cc26d535e51b3998d16686a546ae183"
+  },
+  {
+    "id": "F-SHOE-009",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-009/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-009/adult/front.png",
+    "sha256": "75a7d5340ceac835f9a071acfb85694573cf0e0c56af1c08d33d86d4f84345b0"
+  },
+  {
+    "id": "F-SHOE-009",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-009/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-009/adult/back.png",
+    "sha256": "97c6761da1408a48f2fa415ad3be4a62a19ce212e3834b90d9de18a80cd05ac9"
+  },
+  {
+    "id": "F-SHOE-009",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-009/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-009/middle_aged/front.png",
+    "sha256": "97178fafdc95e88534e336b218b6e5eb9bd89997bdb5996cd08346730ec953bc"
+  },
+  {
+    "id": "F-SHOE-009",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-009/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-009/middle_aged/back.png",
+    "sha256": "3554345da72e830eb9fcca91bd3244694d6db2374de414ce625d164b7202606e"
+  },
+  {
+    "id": "F-SHOE-009",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-009/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-009/elder/front.png",
+    "sha256": "a50efcc548592ddcba05f56dcf25c5cd2a4a9f53c4f4ac8f694b0100f6d5058b"
+  },
+  {
+    "id": "F-SHOE-009",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-009/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-009/elder/back.png",
+    "sha256": "333e4ad8652c92b200d9fbf27cd4fc063f2997a592b4a9587b762db639323d75"
+  },
+  {
+    "id": "F-SHOE-010",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-010/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-010/teen/front.png",
+    "sha256": "cd4f52db9f6028e3ad7d1ad45e425a48f80dcad82eb5fac15746707c65e90351"
+  },
+  {
+    "id": "F-SHOE-010",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-010/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-010/teen/back.png",
+    "sha256": "1be66b712c9d0e92c653d62ad2d3e21fb318a8e45b2c758a6e2544bf549c039f"
+  },
+  {
+    "id": "F-SHOE-010",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-010/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-010/adult/front.png",
+    "sha256": "e6776c8a8774b845e398a0f2a81937f78ac51ad312d3790682f540a1354dcf2c"
+  },
+  {
+    "id": "F-SHOE-010",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-010/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-010/adult/back.png",
+    "sha256": "a5f627d1c4b436efc9da5bdaa9f7f47ef06f2f9e67d97a680dfc5d395a112c46"
+  },
+  {
+    "id": "F-SHOE-010",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-010/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-010/middle_aged/front.png",
+    "sha256": "46731070b85a78e2f88724b8a03ca1f656b9dccd50d3d3300a0fa62548fc9935"
+  },
+  {
+    "id": "F-SHOE-010",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-010/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-010/middle_aged/back.png",
+    "sha256": "96919ca0496695ec34205f831f33313030542c0413ab88e46014ce5cbbde114c"
+  },
+  {
+    "id": "F-SHOE-010",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-010/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-010/elder/front.png",
+    "sha256": "4f2f4c196356a8b4e9395f2db14ac517cb6bf1b9386b4fc7bfe0c9a5185170d3"
+  },
+  {
+    "id": "F-SHOE-010",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-010/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-010/elder/back.png",
+    "sha256": "69ec2dcedc6649539910e031544d6a9d748251794a6e83b5ff87a3c5f367267b"
+  },
+  {
+    "id": "F-SHOE-011",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-011/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-011/teen/front.png",
+    "sha256": "cd548e845950e0bff5499eb302aaced7c4bfd8d6b188e892d6ab84e383a5a364"
+  },
+  {
+    "id": "F-SHOE-011",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-011/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-011/teen/back.png",
+    "sha256": "55ef741c20399ece0fa6c08b9a6305f05444368e10def860a0fa95a2aa5bdf1b"
+  },
+  {
+    "id": "F-SHOE-011",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-011/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-011/adult/front.png",
+    "sha256": "811c0cb398b9cb3adacbea0a007e5f93c9cceaf1761a66795b8d0339b435e76a"
+  },
+  {
+    "id": "F-SHOE-011",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-011/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-011/adult/back.png",
+    "sha256": "1a0b8a4b779f1ce9971aea105d099eeaf12dc4510ed87fec2b6c68d00d14ccff"
+  },
+  {
+    "id": "F-SHOE-011",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-011/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-011/middle_aged/front.png",
+    "sha256": "90869829909117d1061c54aa966dc7f2dbbe2ba26b07ad072650d2a037beb7fa"
+  },
+  {
+    "id": "F-SHOE-011",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-011/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-011/middle_aged/back.png",
+    "sha256": "fb191e2036ca44a01117d83b6bca26b9e8620e9382ccf644b026896ff56466c3"
+  },
+  {
+    "id": "F-SHOE-011",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-011/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-011/elder/front.png",
+    "sha256": "c63bcad6ccb59756b4f878cc987f2c648e3dfad9332a7b7a9b83890ee9b7a2a7"
+  },
+  {
+    "id": "F-SHOE-011",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-011/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-011/elder/back.png",
+    "sha256": "6dc54f7c83be1134fa4a336be40f6eb54263fd1be98896156f24b0aebe2b8248"
+  },
+  {
+    "id": "F-SHOE-012",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-012/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-012/teen/front.png",
+    "sha256": "5226bc29667dfd8838d0b136097fc423e8bafe50e2d31b2293a8778cac242bf7"
+  },
+  {
+    "id": "F-SHOE-012",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-012/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-012/teen/back.png",
+    "sha256": "0168244c67d92eb94a1ca4f98ca4dddc5200b165cb8f00de182d396c6269c483"
+  },
+  {
+    "id": "F-SHOE-012",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-012/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-012/adult/front.png",
+    "sha256": "38c10d0a205a7618bdc7bf941f1be2a7e83822897cff333193cfc204c7fd272b"
+  },
+  {
+    "id": "F-SHOE-012",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-012/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-012/adult/back.png",
+    "sha256": "cb21e35e3e33a05800171c6c7bdeb71441d8b412dddc45c2c25730eaf332b380"
+  },
+  {
+    "id": "F-SHOE-012",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-012/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-012/middle_aged/front.png",
+    "sha256": "1102a3e03bae9d130f79da8151de9200613d4d90d30914ceabdd51ffaf0365f6"
+  },
+  {
+    "id": "F-SHOE-012",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-012/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-012/middle_aged/back.png",
+    "sha256": "1a801b3179745feb879961048dcfa6664fd068533da1c7cfa56e615e084e429f"
+  },
+  {
+    "id": "F-SHOE-012",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-012/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-012/elder/front.png",
+    "sha256": "3508586880de88783a417b36c78ec21b4badc406939ee79a91e8033268dc1962"
+  },
+  {
+    "id": "F-SHOE-012",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-012/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-012/elder/back.png",
+    "sha256": "15a659ec548ebd667c689b81fb8686b29058f1687ae12d68bff59467ad13c722"
+  },
+  {
+    "id": "F-SHOE-013",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-013/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-013/teen/front.png",
+    "sha256": "082c462143a032b842b7126699e8595acd022d5a9a8aab756b93b8dc5fc1e416"
+  },
+  {
+    "id": "F-SHOE-013",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-013/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-013/teen/back.png",
+    "sha256": "ccc7b892ef31fb3a6b47b0d736531ac1e116d1426c0ab2f2fa8c9c9c8d41cdaf"
+  },
+  {
+    "id": "F-SHOE-013",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-013/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-013/adult/front.png",
+    "sha256": "d169a6767afcb98f2db0afe4f39bf30b977ae933ded6bbb70f54ba58eeacc6b2"
+  },
+  {
+    "id": "F-SHOE-013",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-013/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-013/adult/back.png",
+    "sha256": "b367d3d794bf4b2f9da8b71417655431a74c236887687f54aae1f3d1b306b3b0"
+  },
+  {
+    "id": "F-SHOE-013",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-013/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-013/middle_aged/front.png",
+    "sha256": "f8918091ea3483fb56faadbc75fae1b128461bcc403e07b7c031c8fd33368449"
+  },
+  {
+    "id": "F-SHOE-013",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-013/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-013/middle_aged/back.png",
+    "sha256": "dcd09e4bda3af65128eade3facd6f797ae758c0be3b93fc9bbfbf21fd154aa17"
+  },
+  {
+    "id": "F-SHOE-013",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-013/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-013/elder/front.png",
+    "sha256": "1018e2a3d3d4311914956603a22be32f6f0bd1211783a6f1024487f21887538f"
+  },
+  {
+    "id": "F-SHOE-013",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-013/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-013/elder/back.png",
+    "sha256": "6a73bedd0e8de916cda9250671a07cffc64504d50883212a9cfdc721b6a091f0"
+  },
+  {
+    "id": "F-SHOE-014",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-014/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-014/teen/front.png",
+    "sha256": "832dd6f9b4d722b491cce6300d1dea458acf4492ab1e0ad0540d478284a0a76b"
+  },
+  {
+    "id": "F-SHOE-014",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-014/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-014/teen/back.png",
+    "sha256": "904571df3f71bd3d1342c9bb8eec5444c0e56b6e49210facac6c69a73d1e3d57"
+  },
+  {
+    "id": "F-SHOE-014",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-014/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-014/adult/front.png",
+    "sha256": "26301c92632d46244e270940c610454d80060c68995a8d4cc4f05da12ef18bbb"
+  },
+  {
+    "id": "F-SHOE-014",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-014/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-014/adult/back.png",
+    "sha256": "c3af506bb31ee4fe6b01b757c80ac55d0e2bef641185a32346809056e79aca25"
+  },
+  {
+    "id": "F-SHOE-014",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-014/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-014/middle_aged/front.png",
+    "sha256": "59dfefe978c3b1fd901b48f98e4d03ff7b61b8ef24e3af77ed51b2a99c638c05"
+  },
+  {
+    "id": "F-SHOE-014",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-014/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-014/middle_aged/back.png",
+    "sha256": "f2b5a879fbf2bcb95c9e7c01cfcc6879af72897520b1a6abc1b0b527f5e390d5"
+  },
+  {
+    "id": "F-SHOE-014",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-014/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-014/elder/front.png",
+    "sha256": "d0f1fed7e9cbb49b7471ab6cf9ddd084eea80fe6aee9f4c838f3b408dd24197a"
+  },
+  {
+    "id": "F-SHOE-014",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-014/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-014/elder/back.png",
+    "sha256": "7b106b61ee392efa6be390940894463bf23f40f4b2ec96289a135b942b0b0032"
+  },
+  {
+    "id": "F-SHOE-015",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-015/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-015/teen/front.png",
+    "sha256": "9f1717079c0f7b81ee2627a2cf989ce4f01a2a35ef9c279dad45fbc2e2a8628b"
+  },
+  {
+    "id": "F-SHOE-015",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-015/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-015/teen/back.png",
+    "sha256": "3458b0b515c53da71c9e93b66a20ccea7b5800bda2b540f5bcde09771e04a3e7"
+  },
+  {
+    "id": "F-SHOE-015",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-015/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-015/adult/front.png",
+    "sha256": "75df564c0196b0caa6b73d0c329a3be3611613f74ae58e14835eab0ae2c5e1a3"
+  },
+  {
+    "id": "F-SHOE-015",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-015/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-015/adult/back.png",
+    "sha256": "ad4c819abebfaaef721c87a337a3e68870eef2782eddd391dde4527524030be8"
+  },
+  {
+    "id": "F-SHOE-015",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-015/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-015/middle_aged/front.png",
+    "sha256": "ca8b2e8a8ee8e5bda5be9d78f7bf010acbad6dd4745b16d4915258dba0f1b12c"
+  },
+  {
+    "id": "F-SHOE-015",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-015/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-015/middle_aged/back.png",
+    "sha256": "4e2742807c45f509f128a1e60502ce0b51698a211bf686d6f5a6aa82c7707040"
+  },
+  {
+    "id": "F-SHOE-015",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-015/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-015/elder/front.png",
+    "sha256": "4d348fbbc327674d8df211e54075e5363ef5af5fd303fc4cc69703bae669a579"
+  },
+  {
+    "id": "F-SHOE-015",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-015/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-015/elder/back.png",
+    "sha256": "3090a49bc1781adc9931b05f770529ac920f25dfe3e9f1d621e1565712c6701d"
+  },
+  {
+    "id": "F-SHOE-016",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-016/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-016/teen/front.png",
+    "sha256": "aabdb03c1e93112e98e8f385f82ab80ef471e434805b7f9df611908cf637de6a"
+  },
+  {
+    "id": "F-SHOE-016",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-016/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-016/teen/back.png",
+    "sha256": "4ff06f932090300e643fbf3a94e0aaffbedb93db8eee3ee1769cc70c3b4d77c3"
+  },
+  {
+    "id": "F-SHOE-016",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-016/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-016/adult/front.png",
+    "sha256": "ba634e910331b03c8fc3c42626a545718d76e0b160e6e507be0fa30a5b41c63f"
+  },
+  {
+    "id": "F-SHOE-016",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-016/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-016/adult/back.png",
+    "sha256": "16aba9a81a75eeb20655839e1900574993d9aa7d3a08424708b2d8a2c5794287"
+  },
+  {
+    "id": "F-SHOE-016",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-016/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-016/middle_aged/front.png",
+    "sha256": "6f10cb7964a55bac9d1dc3e991a2aae8a6bb8a51348a9eee75ec1e97c35932e8"
+  },
+  {
+    "id": "F-SHOE-016",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-016/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-016/middle_aged/back.png",
+    "sha256": "c480afef88e274842f957495951346e4b8b34de06baa488f5a572ccc842738dc"
+  },
+  {
+    "id": "F-SHOE-016",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-016/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-016/elder/front.png",
+    "sha256": "394a62ad694cc5415e0e84bc453b918c88164674339b7a6e01190449280b066c"
+  },
+  {
+    "id": "F-SHOE-016",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-016/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-016/elder/back.png",
+    "sha256": "8fbaa90bbac341789153c34c7d2cc2a48c22855f42b608a09ec2e950e844788e"
+  },
+  {
+    "id": "F-SHOE-017",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-017/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-017/teen/front.png",
+    "sha256": "169e88924b0585efcfda53d4749b8d8d1d1548ac74ef13c187a6c5b1c5d3c060"
+  },
+  {
+    "id": "F-SHOE-017",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-017/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-017/teen/back.png",
+    "sha256": "60edf6b95f1d4cec5b18f5a0883eaa588d8bf77dbdd17fbefd585b641ea6d73e"
+  },
+  {
+    "id": "F-SHOE-017",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-017/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-017/adult/front.png",
+    "sha256": "9a1743776a139e82e628f4be175d48e676d8ea25a95c0f5ef64791a7250faa6e"
+  },
+  {
+    "id": "F-SHOE-017",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-017/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-017/adult/back.png",
+    "sha256": "29aa3210878381cbfb54afb08bef8a92c9b9c8671dcdcaf821854d1a13ebf31d"
+  },
+  {
+    "id": "F-SHOE-017",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-017/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-017/middle_aged/front.png",
+    "sha256": "bac2c6b0f474099520ec129133b57142baf9b5b240ded7932f90cc381aa472c0"
+  },
+  {
+    "id": "F-SHOE-017",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-017/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-017/middle_aged/back.png",
+    "sha256": "b8e56b2d6cd068d15daf920943b3709f323686ff0bf0e8402f8423d57f911841"
+  },
+  {
+    "id": "F-SHOE-017",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-017/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-017/elder/front.png",
+    "sha256": "aee004ca81cdfa220ac5dc45aa56da926c4961bce9bb666381270b03e1c1b5c5"
+  },
+  {
+    "id": "F-SHOE-017",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-017/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-017/elder/back.png",
+    "sha256": "be25a3805d9e5d713d61108279208a49c74b8055a35d02d009ebd10b957bdc29"
+  },
+  {
+    "id": "F-SHOE-018",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-018/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-018/teen/front.png",
+    "sha256": "98bc3ada1c0e1177040b467eae7c62884c8cf2f7a46d914f01a39f5db13ab051"
+  },
+  {
+    "id": "F-SHOE-018",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-018/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-018/teen/back.png",
+    "sha256": "23f2a1bc330da1e3957a0d2b9ddcd345e28cb1e0020399f02e3a50eea11a0ba2"
+  },
+  {
+    "id": "F-SHOE-018",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-018/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-018/adult/front.png",
+    "sha256": "08aa3a19d037391caf730a1cdf3f6a763a8afc86ac30068566327bad9c1264de"
+  },
+  {
+    "id": "F-SHOE-018",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-018/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-018/adult/back.png",
+    "sha256": "b171bbbf96d72e0b9eb7b3f2ae41301318055c45a478fe196e8bca7d899008a5"
+  },
+  {
+    "id": "F-SHOE-018",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-018/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-018/middle_aged/front.png",
+    "sha256": "7b5a0edf1eb11f372e6e13b59ed267f8e207ebab58c2e86298a3619f35045905"
+  },
+  {
+    "id": "F-SHOE-018",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-018/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-018/middle_aged/back.png",
+    "sha256": "9783054fcf406d61ed80bb5134e43b996142e37e3d5836068887fda658abab1d"
+  },
+  {
+    "id": "F-SHOE-018",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-018/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-018/elder/front.png",
+    "sha256": "bd9222517234c404d0b32960871d5377a568fd41d5f9f60cc968a4a562efdf9b"
+  },
+  {
+    "id": "F-SHOE-018",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-018/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-018/elder/back.png",
+    "sha256": "c785b7897c23d59ad9d48a4a8d58e83ca846ae1f5a6e292985b196f6171fcdb8"
+  },
+  {
+    "id": "F-SHOE-019",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-019/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-019/teen/front.png",
+    "sha256": "216fea926e0b60c6018ed5c17e2de0977d206c80defa3ab8136f80bae9c4f769"
+  },
+  {
+    "id": "F-SHOE-019",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-019/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-019/teen/back.png",
+    "sha256": "410ba0fbfe1fed5d36114775b7c0983e3a9a619126aba6e9845ed39bdbdf2357"
+  },
+  {
+    "id": "F-SHOE-019",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-019/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-019/adult/front.png",
+    "sha256": "5defaff9d950c40911e25e8e7c1b13fa561b8d097e92ea8a78a6c19f0fef92e1"
+  },
+  {
+    "id": "F-SHOE-019",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-019/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-019/adult/back.png",
+    "sha256": "277f06e5994ca70bdcf8a5d83d02f7767362a2319d9e27955c8d60b5b0df3c32"
+  },
+  {
+    "id": "F-SHOE-019",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-019/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-019/middle_aged/front.png",
+    "sha256": "b4218bd19b13d18d99cff8afed1430463bacc52eaba7978ff1bda6ea42f978e0"
+  },
+  {
+    "id": "F-SHOE-019",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-019/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-019/middle_aged/back.png",
+    "sha256": "f0d6e5be186089aa01230eded1c15ce10b52bd644086a743feb91089db385751"
+  },
+  {
+    "id": "F-SHOE-019",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-019/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-019/elder/front.png",
+    "sha256": "d1a1d463e54d05beab0bd72acad3ba2dbe2a86738727d5992dc814f71d608295"
+  },
+  {
+    "id": "F-SHOE-019",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-019/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-019/elder/back.png",
+    "sha256": "75b7f207b6533ae55f4e485f0bebbd14aa421c408b46291c9d399bfbc6e32f65"
+  },
+  {
+    "id": "F-SHOE-020",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-020/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-020/teen/front.png",
+    "sha256": "31dd1f4f8314dc50de46a6ee3aa20d09f43db732ffb15ed37ee4c9efa32e3bde"
+  },
+  {
+    "id": "F-SHOE-020",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-020/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-020/teen/back.png",
+    "sha256": "aa6ed753c10ba45ec978d223667134bdd02ae02294899125c3084f933978d1ea"
+  },
+  {
+    "id": "F-SHOE-020",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-020/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-020/adult/front.png",
+    "sha256": "5006f4ede0931b84515326dfb30d3d5b4383b31328766ef10a6b0deafd60754b"
+  },
+  {
+    "id": "F-SHOE-020",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-020/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-020/adult/back.png",
+    "sha256": "a32161d254f13a967a33b47a4b86d2e3749399b7748db1593bee5195567bfc3a"
+  },
+  {
+    "id": "F-SHOE-020",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-020/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-020/middle_aged/front.png",
+    "sha256": "6a3472de54b9eed0d2c99789f334ddb67330d266cfc655a39c2aaca1239b2401"
+  },
+  {
+    "id": "F-SHOE-020",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-020/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-020/middle_aged/back.png",
+    "sha256": "e8c32300486de4539373b6882bb27a29049c18069fe43977ed90a7c18697a735"
+  },
+  {
+    "id": "F-SHOE-020",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-020/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-020/elder/front.png",
+    "sha256": "0e764d4523d8c2deb9a2a8815a4700ca7d89dadae19b262c63e312e063bbe077"
+  },
+  {
+    "id": "F-SHOE-020",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-020/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-020/elder/back.png",
+    "sha256": "a077c02facb16e9f99229e478171a5400b848bdd871dcddcc47d180cc9c234a6"
+  },
+  {
+    "id": "F-SHOE-021",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-021/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-021/teen/front.png",
+    "sha256": "6bd910490c32c66a24e3888da79497f00060efb38bcea07c356f00c3de1e33c9"
+  },
+  {
+    "id": "F-SHOE-021",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-021/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-021/teen/back.png",
+    "sha256": "f5a56de7c64ddce4be59b97652870a3f44edb453a470bfa182645f458ecf3569"
+  },
+  {
+    "id": "F-SHOE-021",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-021/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-021/adult/front.png",
+    "sha256": "b6d82ff81168e95fa666efbf5d6b8e1f6b9a4ce564f82a26aadbe56db59679f3"
+  },
+  {
+    "id": "F-SHOE-021",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-021/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-021/adult/back.png",
+    "sha256": "2378e9d3c9169e69fa32a7c16d96c044c217f4854c35c6c025c2a3657d91f0c4"
+  },
+  {
+    "id": "F-SHOE-021",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-021/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-021/middle_aged/front.png",
+    "sha256": "b9c679ec8a654a1b794a943a21e5629274c6bdb5f025986b213472f32781a90e"
+  },
+  {
+    "id": "F-SHOE-021",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-021/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-021/middle_aged/back.png",
+    "sha256": "e2d0cacb83fd7145f709db66c4178791e74ca68082acaefe61626dc1f734f872"
+  },
+  {
+    "id": "F-SHOE-021",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-021/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-021/elder/front.png",
+    "sha256": "e117ca03c26aa6a7dc2fafc870c9684faa9975e85baf716eaa750785738f9863"
+  },
+  {
+    "id": "F-SHOE-021",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-021/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-021/elder/back.png",
+    "sha256": "200b2692b3c90685d3f10430e6b58f59629c290f1918476e6d6e98de6a1c221f"
+  },
+  {
+    "id": "F-SHOE-022",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-022/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-022/teen/front.png",
+    "sha256": "77267637c8c8c6109760f9ac1a6a78951068e4c0a3c08aad2ae8a63287a0e5da"
+  },
+  {
+    "id": "F-SHOE-022",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-022/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-022/teen/back.png",
+    "sha256": "3c0b191eae49542887ebc5d862f4b32a05821ee3e7735fc43cb810ac9bb3a6df"
+  },
+  {
+    "id": "F-SHOE-022",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-022/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-022/adult/front.png",
+    "sha256": "db8d78d3dae4e1de6bf510031ab8a9a4d0ff80117499b16b69857d7884145e80"
+  },
+  {
+    "id": "F-SHOE-022",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-022/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-022/adult/back.png",
+    "sha256": "9a48fb8e2df5701c7419a046b7636383be20b290f413559ec8209f99b4ee03d9"
+  },
+  {
+    "id": "F-SHOE-022",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-022/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-022/middle_aged/front.png",
+    "sha256": "016b731d8978e2d6b73f550239028e0ad75903d857e915b95d3c9d24af18c5dc"
+  },
+  {
+    "id": "F-SHOE-022",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-022/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-022/middle_aged/back.png",
+    "sha256": "488d6cad8e7b669a4a668630c50a064187536beaf20f5e514cafd492995837de"
+  },
+  {
+    "id": "F-SHOE-022",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-022/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-022/elder/front.png",
+    "sha256": "522eb134a47794f922a51f9933b55e5ab35fc9f249f886d1227d37331a1332f6"
+  },
+  {
+    "id": "F-SHOE-022",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-022/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-022/elder/back.png",
+    "sha256": "337e78c0a08797e92fa26ede6eba09b08b4a63dd2432ff07978f80c23b596697"
+  },
+  {
+    "id": "F-SHOE-023",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-023/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-023/teen/front.png",
+    "sha256": "045628341af7cde42a979f2783fd2765c9d5b0498ce375ed434eb27327be2b7c"
+  },
+  {
+    "id": "F-SHOE-023",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-023/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-023/teen/back.png",
+    "sha256": "27118ea37354325b4316d0766c4e30c265e7e189d4c6806fb3a0218473843908"
+  },
+  {
+    "id": "F-SHOE-023",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-023/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-023/adult/front.png",
+    "sha256": "ff3f3060cc94afcd4a31a4d8c4a31fe9011e7332b3fbb0b69e90f0d769eef959"
+  },
+  {
+    "id": "F-SHOE-023",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-023/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-023/adult/back.png",
+    "sha256": "2b0d8ac437e1c425f744fe7fdcf5cdab8d17cf0a2bdbf9ab24cf6d6f16d89bdf"
+  },
+  {
+    "id": "F-SHOE-023",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-023/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-023/middle_aged/front.png",
+    "sha256": "42b155d95cff50a25dd4a2a8d9ce03f95f418214993a424f8a25fb53a9973bc2"
+  },
+  {
+    "id": "F-SHOE-023",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-023/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-023/middle_aged/back.png",
+    "sha256": "375b96358e86ae68e9fc1aa85944800c2e47fe679cf5e15442015955cdbb0424"
+  },
+  {
+    "id": "F-SHOE-023",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-023/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-023/elder/front.png",
+    "sha256": "3e617aa8b7bf4089530778b5f3c2d4c6fc08e91b570a276e17007fbb8f46865c"
+  },
+  {
+    "id": "F-SHOE-023",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-023/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-023/elder/back.png",
+    "sha256": "dc88779f566750ed561aa70faee437cff33fff3b3207560f811b011ff35b342e"
+  },
+  {
+    "id": "F-SHOE-024",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-024/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-024/teen/front.png",
+    "sha256": "7129143b2158d8b90718863a55a7d9f71fdf5ae4bad12a68769d5422b89ba8fd"
+  },
+  {
+    "id": "F-SHOE-024",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-024/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-024/teen/back.png",
+    "sha256": "bd82878dc1aea9ab9eeb670fdb12ec17ae678b05eb75a63377870e3990fa8403"
+  },
+  {
+    "id": "F-SHOE-024",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-024/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-024/adult/front.png",
+    "sha256": "040e48feaf922e3cbc039a9f7cb879c89093e0e3d05315fed65d2d7cba250d88"
+  },
+  {
+    "id": "F-SHOE-024",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-024/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-024/adult/back.png",
+    "sha256": "1a632d172a89cb6afdb1e800896b3a06f37b7c55d77ac5b36b2b6bb1d7ea10fe"
+  },
+  {
+    "id": "F-SHOE-024",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-024/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-024/middle_aged/front.png",
+    "sha256": "a2f6b3ef0a462e6443e3b846c389b49e73caf7f64147065cff107add4e9f8ef8"
+  },
+  {
+    "id": "F-SHOE-024",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-024/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-024/middle_aged/back.png",
+    "sha256": "32802c26a415722eadf95d57dbf634807c43ab67e03957e699c486dfa9471174"
+  },
+  {
+    "id": "F-SHOE-024",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-024/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-024/elder/front.png",
+    "sha256": "eb3e6f6bd330ebb52c57b7863445a2dc63ded591080ffd5a45d892ecb7c5a128"
+  },
+  {
+    "id": "F-SHOE-024",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-024/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-024/elder/back.png",
+    "sha256": "b2c92d144ff4b12a9b8c0a2f29d8ea8922cc5ab5e100df567a149b0371957dff"
+  },
+  {
+    "id": "F-SHOE-025",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-025/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-025/teen/front.png",
+    "sha256": "605372962eed86666ca58087aa60a1e303b1e9833f1ccf6436aed6e68b0c2016"
+  },
+  {
+    "id": "F-SHOE-025",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-025/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-025/teen/back.png",
+    "sha256": "61920147e605ec151a3cde562470a771ad93775fdb8f58e3d3b5b31c3ce97af1"
+  },
+  {
+    "id": "F-SHOE-025",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-025/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-025/adult/front.png",
+    "sha256": "192cfdd9e572906b23cf050dd4e60a7b774d94f9dc8c7c1d142706610b2ff1bf"
+  },
+  {
+    "id": "F-SHOE-025",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-025/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-025/adult/back.png",
+    "sha256": "81477771d3a8a8e4e274efac925dbbdea72562e6fd4a1753a5b6b69ba3f66efd"
+  },
+  {
+    "id": "F-SHOE-025",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-025/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-025/middle_aged/front.png",
+    "sha256": "035794b0b720aa1e85a1c0d9c9a49e2f823aca3f865e890f399785a5f4423527"
+  },
+  {
+    "id": "F-SHOE-025",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-025/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-025/middle_aged/back.png",
+    "sha256": "946b5d0ef95cc144fc05731ee90d44f32a603ddc3c382168dbc4bdc78cc05b11"
+  },
+  {
+    "id": "F-SHOE-025",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-025/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-025/elder/front.png",
+    "sha256": "4e11e9ec7c5d6a29d94e2cbf3fec089be1473651710894bc87ce1617e1bfc2d6"
+  },
+  {
+    "id": "F-SHOE-025",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-025/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-025/elder/back.png",
+    "sha256": "ee98484210cee552f194bee672252149ee01dd52746ef2ff33a1b438ef71cdf9"
+  },
+  {
+    "id": "F-SHOE-026",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-026/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-026/teen/front.png",
+    "sha256": "6c190aaaad91c066932f6c7916dd4449a405bed566ab8205478684176c2d66a9"
+  },
+  {
+    "id": "F-SHOE-026",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-026/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-026/teen/back.png",
+    "sha256": "f08cd9eb78ca474ade8d421b9a2f9477aa48c1371c7fc1f90a0c279ad898febe"
+  },
+  {
+    "id": "F-SHOE-026",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-026/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-026/adult/front.png",
+    "sha256": "0bb1cf3ba03fe6f1af529c041eec7da79359c4b1731d1509a9f01cb8c0752cd3"
+  },
+  {
+    "id": "F-SHOE-026",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-026/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-026/adult/back.png",
+    "sha256": "ff5145e7f91f9c2ccfd8e455670e2073879bc59260acd527a3543837e10711a3"
+  },
+  {
+    "id": "F-SHOE-026",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-026/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-026/middle_aged/front.png",
+    "sha256": "daeed1969d3d0c879904a4269607b2d911f69287a81fe3199e0e72877416aec1"
+  },
+  {
+    "id": "F-SHOE-026",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-026/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-026/middle_aged/back.png",
+    "sha256": "545f52dbf62a3717957d367e044945ebdd8a0e96541b1a590de03cd6c7b2a4da"
+  },
+  {
+    "id": "F-SHOE-026",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-026/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-026/elder/front.png",
+    "sha256": "f1e8f5d72dfa2609a63eaf88808a8505f5e68d6448d040b9fecf719b7c7e9b26"
+  },
+  {
+    "id": "F-SHOE-026",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-026/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-026/elder/back.png",
+    "sha256": "55733a52d31c1985de5c5fb3026baa0d60b4e6872b009b1791dca9acd9079ab5"
+  },
+  {
+    "id": "F-SHOE-027",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-027/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-027/teen/front.png",
+    "sha256": "6e5593df7f58f174ecc1884e7b8dccf1d960a03ceef280c1a551ffac8829b7f2"
+  },
+  {
+    "id": "F-SHOE-027",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-027/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-027/teen/back.png",
+    "sha256": "59c78907e6cd7ac7bc27516ea02dbf36e50e42ce24a76c5a7e8c1f625f96d749"
+  },
+  {
+    "id": "F-SHOE-027",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-027/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-027/adult/front.png",
+    "sha256": "77e13a2fdcb4d087ed0dac2551e66217137ded500be00040bb3896cb8badabf3"
+  },
+  {
+    "id": "F-SHOE-027",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-027/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-027/adult/back.png",
+    "sha256": "9fc59ebaba696cfc79efda74fd87aa80c3f4a74cc26f5eaf8c369ceea2697b0f"
+  },
+  {
+    "id": "F-SHOE-027",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-027/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-027/middle_aged/front.png",
+    "sha256": "bac052e4ab88d824cc4746233758b21524216809a4737002fbe48c5ad0a574ca"
+  },
+  {
+    "id": "F-SHOE-027",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-027/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-027/middle_aged/back.png",
+    "sha256": "1cb541001461986bf60f48c31bf7f289e29073abfebe95e6e70d3467c8a0132a"
+  },
+  {
+    "id": "F-SHOE-027",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-027/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-027/elder/front.png",
+    "sha256": "1ec1986409fb91fef981d26faac33181235b03672530fd78cea5c64d20c7992e"
+  },
+  {
+    "id": "F-SHOE-027",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-027/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-027/elder/back.png",
+    "sha256": "f7c20098cc117d4f11b01b8d6588fb71ab0d42939d865ad0e09bce9d49f34c15"
+  },
+  {
+    "id": "F-SHOE-028",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-028/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-028/teen/front.png",
+    "sha256": "c09654598371907e7427633b1926d34bfa36c4dfdf5c92573c386a74385d36b1"
+  },
+  {
+    "id": "F-SHOE-028",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-028/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-028/teen/back.png",
+    "sha256": "6aafbcafe7775d73f3097bd3129644611b8f538a189f2852e28bd067605a58e8"
+  },
+  {
+    "id": "F-SHOE-028",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-028/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-028/adult/front.png",
+    "sha256": "1e1aff834cf89185c8267f8ddd58ca05e8febe386c90432870437a18391b7344"
+  },
+  {
+    "id": "F-SHOE-028",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-028/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-028/adult/back.png",
+    "sha256": "a6e42c8145c93223a8a92c6416ede7e89606875d63badeebb3076685014a365e"
+  },
+  {
+    "id": "F-SHOE-028",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-028/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-028/middle_aged/front.png",
+    "sha256": "5cbb60037e8d66efb13b80c601c8672ca6d0eef0db838705ab8544a2b6ccd15f"
+  },
+  {
+    "id": "F-SHOE-028",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-028/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-028/middle_aged/back.png",
+    "sha256": "d85b7d9bbb9d69e29ceaf1b05df924f308f6ad20de3b21991e2bec76272d6022"
+  },
+  {
+    "id": "F-SHOE-028",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-028/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-028/elder/front.png",
+    "sha256": "5320788fc69df80bb151e9d5ca4af7c589658db20ff402da67c5a338df8695e7"
+  },
+  {
+    "id": "F-SHOE-028",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-028/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-028/elder/back.png",
+    "sha256": "c300a1828ffcb03b49d1e8d9312f8fd48e8549a7f715c6461b37eaa498f8ac65"
+  },
+  {
+    "id": "F-SHOE-029",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-029/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-029/teen/front.png",
+    "sha256": "8d28c92fd15803722b198b32cb96f579efb17eae3ea0c2f7e6e9949955ca5ce2"
+  },
+  {
+    "id": "F-SHOE-029",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-029/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-029/teen/back.png",
+    "sha256": "ebc65281bfabab630294a632e2442a3c0eac98276b59b0c493a3192aaa04016d"
+  },
+  {
+    "id": "F-SHOE-029",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-029/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-029/adult/front.png",
+    "sha256": "29093a368149c435f802b3f9783af1cc00fc67b6292a7ea5c78a7f6ff409c6d7"
+  },
+  {
+    "id": "F-SHOE-029",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-029/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-029/adult/back.png",
+    "sha256": "65818173fcde8602c00c92c57d6558368e56b9a75c4a2b0b072171bdbb39b6e1"
+  },
+  {
+    "id": "F-SHOE-029",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-029/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-029/middle_aged/front.png",
+    "sha256": "5007def44b3e323e4cfa153ac7dedb5f3a570ae451df72e3b154e202106385db"
+  },
+  {
+    "id": "F-SHOE-029",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-029/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-029/middle_aged/back.png",
+    "sha256": "e49171b9d874feb46409b38f323cc9fbb7d6787cd3caeeffc628eb426fd8223e"
+  },
+  {
+    "id": "F-SHOE-029",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-029/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-029/elder/front.png",
+    "sha256": "fe57d0332650f7dff9823e8b65facba0b5b7c87b3efafb38e1125cbd13cad79f"
+  },
+  {
+    "id": "F-SHOE-029",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-029/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-029/elder/back.png",
+    "sha256": "d30e288d09584b021c6e17e58d09a1d041f60dbaa1949826eab0ee5bcbbade06"
+  },
+  {
+    "id": "F-SHOE-030",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-030/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-030/teen/front.png",
+    "sha256": "a4857fee44de1211d46b340400b72c8e79b7a78aec3bd9d166b2e7cafab5bd39"
+  },
+  {
+    "id": "F-SHOE-030",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-030/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-030/teen/back.png",
+    "sha256": "cc3a4bb8f02e37798d13d3e7835cb7307093f669486f789cc2c87c13ac9bd9d7"
+  },
+  {
+    "id": "F-SHOE-030",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-030/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-030/adult/front.png",
+    "sha256": "d51d2541918b5b3e4f2ede2cc297af76ea39935c1716fd14dbc4344ca29f28e7"
+  },
+  {
+    "id": "F-SHOE-030",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-030/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-030/adult/back.png",
+    "sha256": "bdf18bc74ac7a720ff1379d1f6ab66a025c8a892895ddf31be5bd7a1501238d9"
+  },
+  {
+    "id": "F-SHOE-030",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-030/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-030/middle_aged/front.png",
+    "sha256": "4da8bc2298a6a12e30571da5c2759687e485ffbc7893ca6100c218567fd11a75"
+  },
+  {
+    "id": "F-SHOE-030",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-030/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-030/middle_aged/back.png",
+    "sha256": "045d658c9fedcdd2a54f562ae994aa68a395c2f10c44ef7e4526a08d433e68fc"
+  },
+  {
+    "id": "F-SHOE-030",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-030/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-030/elder/front.png",
+    "sha256": "fac08053a0751359f485ff8ada40ef901dcd262c0161a84d3d78ec5db230017f"
+  },
+  {
+    "id": "F-SHOE-030",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-030/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-030/elder/back.png",
+    "sha256": "c609d58c1559db2eb9fb5c40bc00c3e51bbd1747605d9161fe1d8892e8280fc6"
+  },
+  {
+    "id": "F-SHOE-031",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-031/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-031/teen/front.png",
+    "sha256": "3518e29f191ea0582dd005d7012f3005a259406e59ac075e358479c73a436d45"
+  },
+  {
+    "id": "F-SHOE-031",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-031/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-031/teen/back.png",
+    "sha256": "3395eaea212f31a4b8270b64e42b793cf59b76168eea05ac597c34751d355f3c"
+  },
+  {
+    "id": "F-SHOE-031",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-031/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-031/adult/front.png",
+    "sha256": "e2b7ec6c90e6911a22222c9c334c889b0397ffe8919aeb0bc4b70dcd9e0796de"
+  },
+  {
+    "id": "F-SHOE-031",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-031/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-031/adult/back.png",
+    "sha256": "30b8e813db12aa968360d3216a0c71f0f2a2fcbdaa27e884261f37c4804aaec1"
+  },
+  {
+    "id": "F-SHOE-031",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-031/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-031/middle_aged/front.png",
+    "sha256": "935fd19bd5cc5623a5033fadfa9ea404688903cbce78a4106e4554ea77c7695e"
+  },
+  {
+    "id": "F-SHOE-031",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-031/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-031/middle_aged/back.png",
+    "sha256": "b81d85eb8e4224940f0b9aa7ad7b72f4d0910408b0ff51a4d764997390fe27c2"
+  },
+  {
+    "id": "F-SHOE-031",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-031/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-031/elder/front.png",
+    "sha256": "f876776deb7d20921bbac34e376343d843776f8659a80fc6914bdbe1e69d2df5"
+  },
+  {
+    "id": "F-SHOE-031",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-031/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-031/elder/back.png",
+    "sha256": "a6b8fafcae662775f110a82a63b4d042754c9d9834ede3bd9359ceba24932c2c"
+  },
+  {
+    "id": "F-SHOE-032",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-032/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-032/teen/front.png",
+    "sha256": "20d10dd2b255ad19e24f0cb6f24a97013fb50471054cb30995699bbec9422a60"
+  },
+  {
+    "id": "F-SHOE-032",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-032/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-032/teen/back.png",
+    "sha256": "e638e7441d82c99e7bd049996e0534d8e553ea622edba8e875bcf6350472b834"
+  },
+  {
+    "id": "F-SHOE-032",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-032/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-032/adult/front.png",
+    "sha256": "b02ea80b5a82cd38136050a4bc2ceb9a142f5ea08b3975dbcb57453f8fa66ec6"
+  },
+  {
+    "id": "F-SHOE-032",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-032/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-032/adult/back.png",
+    "sha256": "64080a9776baab9fc341339e0891181cc48032e3c2a7f21df86785a8552697ec"
+  },
+  {
+    "id": "F-SHOE-032",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-032/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-032/middle_aged/front.png",
+    "sha256": "2a20c069bf8dbe244e3131dcb928454c99548c3f50d340a31761aa7dc19c9355"
+  },
+  {
+    "id": "F-SHOE-032",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-032/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-032/middle_aged/back.png",
+    "sha256": "8200281a0ed154cd9886d54fce4d60eee5b4d963e4a1e788f4bc444812b0a69c"
+  },
+  {
+    "id": "F-SHOE-032",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-032/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-032/elder/front.png",
+    "sha256": "85334c4620699b5b32477609fd0bd09eb96a354a0f6a60501a38d0b0b4eb1e9a"
+  },
+  {
+    "id": "F-SHOE-032",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-032/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-032/elder/back.png",
+    "sha256": "31927fd08c544ebc792604ac7400375b9a67e46690531055ce31bd9c813892a7"
+  },
+  {
+    "id": "F-SHOE-033",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-033/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-033/teen/front.png",
+    "sha256": "686601e32dcdecaeaae61236d2d69338846ee514f72677a7198841cbb718699a"
+  },
+  {
+    "id": "F-SHOE-033",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-033/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-033/teen/back.png",
+    "sha256": "3c52563d93413b42e25cc9fab61bfe2964d8e3f2544d2ac93ea2d5de01b089ad"
+  },
+  {
+    "id": "F-SHOE-033",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-033/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-033/adult/front.png",
+    "sha256": "a5fd94d9659002cca1f048fd1fa179f2adb731597fb4ef42590464f503b606a3"
+  },
+  {
+    "id": "F-SHOE-033",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-033/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-033/adult/back.png",
+    "sha256": "87ad553b637507bd72a79b34d975496e8de5eb356ef2f6e96d62f23e4e1ed138"
+  },
+  {
+    "id": "F-SHOE-033",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-033/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-033/middle_aged/front.png",
+    "sha256": "1ad8d9aff1ff24fa8a4598df18d814147a570dc5dbd5bf9a61cd7626507fe98c"
+  },
+  {
+    "id": "F-SHOE-033",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-033/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-033/middle_aged/back.png",
+    "sha256": "3e2c33d235c1c99ac4a99663ed921d9733befcc0c4e6825f0b16b37ea6439179"
+  },
+  {
+    "id": "F-SHOE-033",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-033/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-033/elder/front.png",
+    "sha256": "9b9575d68f125cd63c81b678e2e35ab83ed65962eeb71a2fcbdb3c3ca0f1961b"
+  },
+  {
+    "id": "F-SHOE-033",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-033/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-033/elder/back.png",
+    "sha256": "09387a93c152529bcb69d862840e31d9a3833ebcd7f8e431c95016635ce849c2"
+  },
+  {
+    "id": "F-SHOE-034",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-034/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-034/teen/front.png",
+    "sha256": "171fa6005128c64c1e7398b5ecded5298ab890f77b7b8e039da88e2f69e28109"
+  },
+  {
+    "id": "F-SHOE-034",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-034/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-034/teen/back.png",
+    "sha256": "bf24389d570f1ed52d0a4b46f972302355c4bad184e1c2853b6664a03a6eda1f"
+  },
+  {
+    "id": "F-SHOE-034",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-034/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-034/adult/front.png",
+    "sha256": "15aba8c7454e87d2fd0497ceab7c8f7f89dd0f8aa953962386711aee032e6371"
+  },
+  {
+    "id": "F-SHOE-034",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-034/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-034/adult/back.png",
+    "sha256": "834d061a9d14ecde2704ef27e1c807491febe57ff06f3f0f439848245fea3603"
+  },
+  {
+    "id": "F-SHOE-034",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-034/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-034/middle_aged/front.png",
+    "sha256": "5ffd3823f056a663b5f11a33667a5c837dfc68c390618cdc542ace722f3efa8c"
+  },
+  {
+    "id": "F-SHOE-034",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-034/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-034/middle_aged/back.png",
+    "sha256": "fb52180d0a695260aa1aac7431c9f1e14a3c935249b83f73326f0fff650140b6"
+  },
+  {
+    "id": "F-SHOE-034",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-034/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-034/elder/front.png",
+    "sha256": "f41d05315bed8341dd8cb026c0aa9b75f10b9bde735ded1dc140ee20fd9a0eb7"
+  },
+  {
+    "id": "F-SHOE-034",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-034/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-034/elder/back.png",
+    "sha256": "3b7e05974a765d3e39845455107168d2bcf2cb2e95e24432bf2dececd9ff360e"
+  },
+  {
+    "id": "F-SHOE-035",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-035/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-035/teen/front.png",
+    "sha256": "7752cd4fddb5e7df74f40ef64f8ae455b83177b3352e2120b4f91f12720401d1"
+  },
+  {
+    "id": "F-SHOE-035",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-035/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-035/teen/back.png",
+    "sha256": "c732351b923965e41c795f84610eac7c1af0fd3de0edfe6660dc3f9c2f7d4f4d"
+  },
+  {
+    "id": "F-SHOE-035",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-035/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-035/adult/front.png",
+    "sha256": "c28d829c0465f07676264b7b41457a98934a0efe993da9608cfa27ea925fdc42"
+  },
+  {
+    "id": "F-SHOE-035",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-035/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-035/adult/back.png",
+    "sha256": "ff98684c50b57fbd39f709a8c7b6735920a69e724611e9d5f2daa95b4e227127"
+  },
+  {
+    "id": "F-SHOE-035",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-035/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-035/middle_aged/front.png",
+    "sha256": "7d681fe890784b0cb6a3d2afae0a48c756ffae2abe1b2feeb75438e34b7bfe3d"
+  },
+  {
+    "id": "F-SHOE-035",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-035/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-035/middle_aged/back.png",
+    "sha256": "6d8b046cf104f797a546b31ab73b21417069bc217cdc7f70934d31ffc67766c2"
+  },
+  {
+    "id": "F-SHOE-035",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-035/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-035/elder/front.png",
+    "sha256": "b04809589260fcbb47a5b5622c6f42084c0de497b227fdf6baa4d3c102b12dbb"
+  },
+  {
+    "id": "F-SHOE-035",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-035/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-035/elder/back.png",
+    "sha256": "367f8e7ff75b574687be0dddd5c50122d3bfbdd1b49ec4b3a8d7a863ad51ed1a"
+  },
+  {
+    "id": "F-SHOE-036",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-036/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-036/teen/front.png",
+    "sha256": "11d1a9f41072602e482acb199bca63fa887f9339e1a9fb4de8f3c71d609a2989"
+  },
+  {
+    "id": "F-SHOE-036",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-036/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-036/teen/back.png",
+    "sha256": "1ec20d19243d430482730d1de5388bf7866e3fcfbfab8ca8d70174709f7a0f32"
+  },
+  {
+    "id": "F-SHOE-036",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-036/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-036/adult/front.png",
+    "sha256": "a910e3e484df30cb892c73393ddab78efecbc12c75f1db5a992e947422f0cd59"
+  },
+  {
+    "id": "F-SHOE-036",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-036/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-036/adult/back.png",
+    "sha256": "0823986fb7c3d8487524592b7f6a110b7cc84041b519fb7caa21b13ac7a14561"
+  },
+  {
+    "id": "F-SHOE-036",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-036/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-036/middle_aged/front.png",
+    "sha256": "a2fa6f45d41e6cce2c960433ce9e1e9a45d1a863380642905c6ed17754915384"
+  },
+  {
+    "id": "F-SHOE-036",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-036/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-036/middle_aged/back.png",
+    "sha256": "c44dec9c3f019d79e1de63db6f606a77e18f375105349ee169af677f469d7881"
+  },
+  {
+    "id": "F-SHOE-036",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-036/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-036/elder/front.png",
+    "sha256": "92aba94bfa0918a6e91c3f6b532715b05bd0059bc687d76b949753d11979eed1"
+  },
+  {
+    "id": "F-SHOE-036",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-036/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-036/elder/back.png",
+    "sha256": "3a8993c6dd2c696f084337dde7f11fe7d33ee91270bb2a4a7fbb39188846dcc7"
+  },
+  {
+    "id": "F-SHOE-037",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-037/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-037/teen/front.png",
+    "sha256": "925468be80a3f28efa5ac7bad2cd94f28858e9a37dde938129bd621e42f2598e"
+  },
+  {
+    "id": "F-SHOE-037",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-037/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-037/teen/back.png",
+    "sha256": "1a993613741c9ff09a23c292aa5b5a452fb2ded2ff9ab3286d7e2dd1242b6adb"
+  },
+  {
+    "id": "F-SHOE-037",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-037/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-037/adult/front.png",
+    "sha256": "33fb80984b848ce25d0a1b02985673cad1bc5cf260fc244653376679e48f7c18"
+  },
+  {
+    "id": "F-SHOE-037",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-037/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-037/adult/back.png",
+    "sha256": "c82bbb0054e60815da02b03f2137e638608455e399f1ca6f88f9bebd4acc52b6"
+  },
+  {
+    "id": "F-SHOE-037",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-037/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-037/middle_aged/front.png",
+    "sha256": "cfbe3d3181ecf7a73115d524c974de58dcfb6afd69370546a9d2761027ecd7ae"
+  },
+  {
+    "id": "F-SHOE-037",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-037/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-037/middle_aged/back.png",
+    "sha256": "9de4330c0360fce7a2e09aa03df05d5b8f19390b68a1515b3b6b3980ca0cd207"
+  },
+  {
+    "id": "F-SHOE-037",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-037/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-037/elder/front.png",
+    "sha256": "7b4783003ed918f32822125f85388784e3c1a0f104c9e1f8672114b86a3ac2a2"
+  },
+  {
+    "id": "F-SHOE-037",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-037/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-037/elder/back.png",
+    "sha256": "353218fa61bf0d86ff81d32f1e7daca5a769e3ef09eb53be5b8ded8c66dda808"
+  },
+  {
+    "id": "F-SHOE-038",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-038/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-038/teen/front.png",
+    "sha256": "e225dcd7d5c4b154c9c3aad84ded1ec85e4c69438ee9d911b65e69e98eb20740"
+  },
+  {
+    "id": "F-SHOE-038",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-038/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-038/teen/back.png",
+    "sha256": "04b99fa5f7b53a0a58bd842ca698a51f9359bf8aa464310cbe357219a6700902"
+  },
+  {
+    "id": "F-SHOE-038",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-038/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-038/adult/front.png",
+    "sha256": "c362f9ad43a6a2f5a887e66497c76c11bbb2fb1f79d8086689213bba5d91ab88"
+  },
+  {
+    "id": "F-SHOE-038",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-038/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-038/adult/back.png",
+    "sha256": "64bf210595f2c9538e3638c858c2794176c6196c55f5b2432dd816c04bb0df73"
+  },
+  {
+    "id": "F-SHOE-038",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-038/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-038/middle_aged/front.png",
+    "sha256": "5a76945cfbf43ae510763e8d2037933c2e9928962dcfd6cd1f99cf8db52d561f"
+  },
+  {
+    "id": "F-SHOE-038",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-038/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-038/middle_aged/back.png",
+    "sha256": "53879a895f6653ef0920b8ce464e90df8997c30fd22645d6ee17bb51b0b35c69"
+  },
+  {
+    "id": "F-SHOE-038",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-038/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-038/elder/front.png",
+    "sha256": "612ea3b91b19b4d9b8fc7d7530fafed994ba9648a818b25131d0f63f2ac1e2ef"
+  },
+  {
+    "id": "F-SHOE-038",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-038/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-038/elder/back.png",
+    "sha256": "ca68956cd14630f594237861c0e1b4b74fea2fe31ed13791b886f668c57034d1"
+  },
+  {
+    "id": "F-SHOE-039",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-039/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-039/teen/front.png",
+    "sha256": "613c665e265b87be7b3a6f94c8e09cc3495580a71006dd47e5a83f09b17efc2f"
+  },
+  {
+    "id": "F-SHOE-039",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-039/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-039/teen/back.png",
+    "sha256": "6f4ae8126f26b1f07729215af8812c075c401fb1f282448b94a19227ba97818d"
+  },
+  {
+    "id": "F-SHOE-039",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-039/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-039/adult/front.png",
+    "sha256": "904f82e4a5e2cc08cde97fe6ae71dbe23f5d88312330e7e6b4627634aab5c4d0"
+  },
+  {
+    "id": "F-SHOE-039",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-039/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-039/adult/back.png",
+    "sha256": "b7883dc3318e91f05d147a0bb12976c0433a7c797970a20870fae14b21441fbd"
+  },
+  {
+    "id": "F-SHOE-039",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-039/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-039/middle_aged/front.png",
+    "sha256": "de5bcdb8c667897d9be34f4539feeee8ec46ff0931acb9ea8c47ae5fd38f00b0"
+  },
+  {
+    "id": "F-SHOE-039",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-039/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-039/middle_aged/back.png",
+    "sha256": "7896b9d8445c56c2875f0a3b044de1078b18cb2d2ce73e9253059d333b7d58ee"
+  },
+  {
+    "id": "F-SHOE-039",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-039/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-039/elder/front.png",
+    "sha256": "96ba1bba17f1b4990bde28effa3b9a343b48fb421a399753f247def7a1da35d9"
+  },
+  {
+    "id": "F-SHOE-039",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-039/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-039/elder/back.png",
+    "sha256": "765b411bb4a7288e06d18f0ecaed31da433630ca223eea1cd8c0001449d6bbb4"
+  },
+  {
+    "id": "F-SHOE-040",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-040/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-040/teen/front.png",
+    "sha256": "b051b124c4e829df094e6a36a57d43de57efe8184186cd37aab2e98d79e3fb59"
+  },
+  {
+    "id": "F-SHOE-040",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-040/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-040/teen/back.png",
+    "sha256": "e14365ff547e7d103d49f52f20bb27c33c1dfbd66aee5314ada0edba62e86a42"
+  },
+  {
+    "id": "F-SHOE-040",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-040/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-040/adult/front.png",
+    "sha256": "be7128e2407ed73e7a3d2e4a1e716fb9a54cb37aa5cc24b9b4b99c22905983ac"
+  },
+  {
+    "id": "F-SHOE-040",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-040/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-040/adult/back.png",
+    "sha256": "c0453b9cbc84b499f2492ba1dce846561d39de66f02a37c0fe7f0326414cc4d0"
+  },
+  {
+    "id": "F-SHOE-040",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-040/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-040/middle_aged/front.png",
+    "sha256": "ce5dd02f20939f5f5cada6c3db4a1222920e61d148b0564bfa6a6adf59f564f7"
+  },
+  {
+    "id": "F-SHOE-040",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-040/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-040/middle_aged/back.png",
+    "sha256": "4cb5e359e0b090710771c41c2e1fb468c9bded71acd52215bf7cb185fb1aec76"
+  },
+  {
+    "id": "F-SHOE-040",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-040/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-040/elder/front.png",
+    "sha256": "549421731bb59d6b87c5cecb21feef1b8897d39719a2104346986317cff21d0b"
+  },
+  {
+    "id": "F-SHOE-040",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-040/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-040/elder/back.png",
+    "sha256": "743d9e1f39d273bdcbedb47202651dfe397e63312938b23f39bbbd50f993a448"
+  },
+  {
+    "id": "F-SHOE-041",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-041/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-041/teen/front.png",
+    "sha256": "da66dde93d8b76283d1f57ba72174d934a8a9000d6ef8f7c32b01438fcb871d4"
+  },
+  {
+    "id": "F-SHOE-041",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-041/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-041/teen/back.png",
+    "sha256": "e3f47b95069ab95277f884197b881bd190c4f12c1e9130fa390eeedbd6ac469b"
+  },
+  {
+    "id": "F-SHOE-041",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-041/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-041/adult/front.png",
+    "sha256": "e3df463c0432f7f5ca28dd3bcb9c22688b2808ab1139b2cde6e39122df61226d"
+  },
+  {
+    "id": "F-SHOE-041",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-041/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-041/adult/back.png",
+    "sha256": "5d9240513d455dd352680d97a9d9b64bbcc38fc62c548eb097f32ffa6b7093af"
+  },
+  {
+    "id": "F-SHOE-041",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-041/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-041/middle_aged/front.png",
+    "sha256": "a2318d8101d3bfb1f47665a8ff0daf04e099ed806d329eb915b5957f79b25f82"
+  },
+  {
+    "id": "F-SHOE-041",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-041/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-041/middle_aged/back.png",
+    "sha256": "da80944774bd2a7fbf90e31c077a705a89445771e1076fc0bd8997527d45241f"
+  },
+  {
+    "id": "F-SHOE-041",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-041/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-041/elder/front.png",
+    "sha256": "4fe9ff9bec2838a3cbd6949f65f63066d895bb3abeb0b5cc243f12df5e2ba6a4"
+  },
+  {
+    "id": "F-SHOE-041",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-041/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-041/elder/back.png",
+    "sha256": "6f17cb38ec6fd798ae3cf4e515f03d868f269af338529e768044a0e947638501"
+  },
+  {
+    "id": "F-SHOE-042",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-042/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-042/teen/front.png",
+    "sha256": "5b2012d5979587cfac250c288a42f8d8dea14538e0f62bd96631c23ea2ae946b"
+  },
+  {
+    "id": "F-SHOE-042",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-042/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-042/teen/back.png",
+    "sha256": "be6795ce21a0f93c4aa1336ed1f6392e28b8bfa44955051be9a01e05e3dd68ad"
+  },
+  {
+    "id": "F-SHOE-042",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-042/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-042/adult/front.png",
+    "sha256": "7498de5e21812b140c56533ad88d54c2c088854ba348619406545609b95fb649"
+  },
+  {
+    "id": "F-SHOE-042",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-042/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-042/adult/back.png",
+    "sha256": "758495b0345385608ab84e6413630eb7715687a0c2e84ef1b557989de76f799f"
+  },
+  {
+    "id": "F-SHOE-042",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-042/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-042/middle_aged/front.png",
+    "sha256": "8c0e3d9add6ff683d2a7e0791208057984b594d25dc4d4b7dddf143f5fd5fa1f"
+  },
+  {
+    "id": "F-SHOE-042",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-042/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-042/middle_aged/back.png",
+    "sha256": "4e6e373c4c8de7b1bb138555453a281af5402ca88010a21c2f1e71d932c05436"
+  },
+  {
+    "id": "F-SHOE-042",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-042/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-042/elder/front.png",
+    "sha256": "6fbd92c5f9eb7e2a1016e35c4c2c05b376dc57d987b88c47c4f74bca505542f6"
+  },
+  {
+    "id": "F-SHOE-042",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-042/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-042/elder/back.png",
+    "sha256": "27c1c7a1e317fa516957ba6b47b546d96c1aefc6a208fc5f044d2e1bde8cc11d"
+  },
+  {
+    "id": "F-SHOE-043",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-043/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-043/teen/front.png",
+    "sha256": "1d28ac53c57c279634290f48d19452d61f9938987f81f571107cefd593c0aaa5"
+  },
+  {
+    "id": "F-SHOE-043",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-043/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-043/teen/back.png",
+    "sha256": "af8b078d0b2c5120fcfa548ce8d088c4b354260cb2c8a43243935d39d3c79611"
+  },
+  {
+    "id": "F-SHOE-043",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-043/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-043/adult/front.png",
+    "sha256": "cd56f47a9f98c592479ec7606ac8579f87076b1d8099958eb4f9ce0a50a52fc3"
+  },
+  {
+    "id": "F-SHOE-043",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-043/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-043/adult/back.png",
+    "sha256": "f94ed3a9122267c35ccd626a37e021e919c337c715d9ccdcc19541519b60fd5c"
+  },
+  {
+    "id": "F-SHOE-043",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-043/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-043/middle_aged/front.png",
+    "sha256": "537ed5c90450193f59e55547042ec19e898d51c63b40a27432a78c8e7196e3de"
+  },
+  {
+    "id": "F-SHOE-043",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-043/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-043/middle_aged/back.png",
+    "sha256": "74a0f1114c9938694df395d11357ecd11ae9574393332ffa6d0a6ecd54543d36"
+  },
+  {
+    "id": "F-SHOE-043",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-043/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-043/elder/front.png",
+    "sha256": "664bc6e76c0ef6396e281f42e90b3359934586984b1a884a1b7abfa3ce4e4c8b"
+  },
+  {
+    "id": "F-SHOE-043",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-043/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-043/elder/back.png",
+    "sha256": "499865c56797e58c32f479b35be3728dbca5b39e946e65da88c4609d28b65717"
+  },
+  {
+    "id": "F-SHOE-044",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-044/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-044/teen/front.png",
+    "sha256": "4ffba27bcad6f881b46e10392ae1d031a017f85747db04afba395375a7b02670"
+  },
+  {
+    "id": "F-SHOE-044",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-044/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-044/teen/back.png",
+    "sha256": "056ad4f3e3c35c6ce0a03d63d5ff092c13b776204efa7068f5961ec800aa96b6"
+  },
+  {
+    "id": "F-SHOE-044",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-044/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-044/adult/front.png",
+    "sha256": "82006f81f18e250ec96896f5862471fabd31ad8906a0e6e2dbb9c40160b7c767"
+  },
+  {
+    "id": "F-SHOE-044",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-044/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-044/adult/back.png",
+    "sha256": "058d7d7d5a5402c98dfcfcf1576949d54d62628c949827c1639cc95da2071693"
+  },
+  {
+    "id": "F-SHOE-044",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-044/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-044/middle_aged/front.png",
+    "sha256": "c0509fd2bd2d355bf6ce9d056bf40c6aa6be8f790d53f8efab51f845e29dd5c3"
+  },
+  {
+    "id": "F-SHOE-044",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-044/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-044/middle_aged/back.png",
+    "sha256": "061db2416e3acba0fe1e78ef061175b76486a97a6955455e2b0144a0d4397b76"
+  },
+  {
+    "id": "F-SHOE-044",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-044/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-044/elder/front.png",
+    "sha256": "dc7509c294893870efac1dbacd233300dc09cd2568460f7a157859ef07573e17"
+  },
+  {
+    "id": "F-SHOE-044",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-044/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-044/elder/back.png",
+    "sha256": "891cdde130909dd7c3ccdabedfb6d40c9bab018409c222e53190149a5dd8ff64"
+  },
+  {
+    "id": "F-SHOE-045",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-045/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-045/teen/front.png",
+    "sha256": "6763d1a207fc50b13d035ad247e4d657f286f28291146b991f9377311006e534"
+  },
+  {
+    "id": "F-SHOE-045",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-045/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-045/teen/back.png",
+    "sha256": "963ed63c2794147aae37891fe75bc03fe917bdb04f8641ebec004f1339892411"
+  },
+  {
+    "id": "F-SHOE-045",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-045/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-045/adult/front.png",
+    "sha256": "d2282961cabb91390b4868b5bc318e77c6273860a2d67be8e7baba840a293888"
+  },
+  {
+    "id": "F-SHOE-045",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-045/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-045/adult/back.png",
+    "sha256": "35cec46fb45600e8a2c3aeb271eb59c6c2bdeadf48ff09acf687c2368fbefb11"
+  },
+  {
+    "id": "F-SHOE-045",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-045/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-045/middle_aged/front.png",
+    "sha256": "37ec9d4bad451c0a188856f2cda0e73ddce1ed21901857a20dc1013824f1eaf3"
+  },
+  {
+    "id": "F-SHOE-045",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-045/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-045/middle_aged/back.png",
+    "sha256": "cdcc7a16541a79836b978960ab23f75ea809135bb13a94c874f396911606911f"
+  },
+  {
+    "id": "F-SHOE-045",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-045/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-045/elder/front.png",
+    "sha256": "1ab7875b44b11fdf75a37a2b43acbd7d17121ffe5858d07ce3e613b1bfa14905"
+  },
+  {
+    "id": "F-SHOE-045",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-045/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-045/elder/back.png",
+    "sha256": "0c26a88ab85c17e3468a7286745d789bf19bfd7f1e3f41b10c082e9eb3855655"
+  },
+  {
+    "id": "F-SHOE-046",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-046/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-046/teen/front.png",
+    "sha256": "2d489d24b6605af2380bb4753786b0aad9c5879648ee801443983de48a278f9c"
+  },
+  {
+    "id": "F-SHOE-046",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-046/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-046/teen/back.png",
+    "sha256": "0a561d438e249e4bb9e27e23f1eb1ab6cc5f2a46784a8f735af1c3ca05962dcc"
+  },
+  {
+    "id": "F-SHOE-046",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-046/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-046/adult/front.png",
+    "sha256": "0fe1e40320337fda387b797e5538eca88f0f5a0aca15a69af765305eb527a1cb"
+  },
+  {
+    "id": "F-SHOE-046",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-046/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-046/adult/back.png",
+    "sha256": "99eabff5b06987b0d86d0e27c5f55872a2882ed648985812ebc34eed6bf09f5e"
+  },
+  {
+    "id": "F-SHOE-046",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-046/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-046/middle_aged/front.png",
+    "sha256": "38948f88a58a8b3eb7911294c9b5c187ad26087fbabbc238af61396661c64959"
+  },
+  {
+    "id": "F-SHOE-046",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-046/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-046/middle_aged/back.png",
+    "sha256": "e58139909a4b3bf27adbb82b117d7684187c8ddbb10ca55f653c3db753290b0a"
+  },
+  {
+    "id": "F-SHOE-046",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-046/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-046/elder/front.png",
+    "sha256": "1afce2c16be2545a40f0f832e8d69e0c7a8ca5fb40daeed1285b211def09d904"
+  },
+  {
+    "id": "F-SHOE-046",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-046/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-046/elder/back.png",
+    "sha256": "d0b55050e647b49681e2f613a302136946a8c0d94a2fa8b2f13e82b1a4ca3970"
+  },
+  {
+    "id": "F-SHOE-047",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-047/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-047/teen/front.png",
+    "sha256": "5621df446d27071aa23b7caaae2aa42e171217dd4c3d707e33ab5d480bd49487"
+  },
+  {
+    "id": "F-SHOE-047",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-047/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-047/teen/back.png",
+    "sha256": "e57262638b6f70d53d09b183a681f42e7ea0f17d9650bf1ed9baffb9899b62ff"
+  },
+  {
+    "id": "F-SHOE-047",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-047/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-047/adult/front.png",
+    "sha256": "28794adb9062256c7f4e6c77d544969246aa86b32c50c15195290a22ce0e4496"
+  },
+  {
+    "id": "F-SHOE-047",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-047/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-047/adult/back.png",
+    "sha256": "79dff4ad68df2e20cc5f2722ea99136960e5c4de08f579779574f0a54041b0e5"
+  },
+  {
+    "id": "F-SHOE-047",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-047/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-047/middle_aged/front.png",
+    "sha256": "9f68ddb94793d2a15806ff85b208ba01abb8065ec6272720b7db7c230f04aa3a"
+  },
+  {
+    "id": "F-SHOE-047",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-047/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-047/middle_aged/back.png",
+    "sha256": "212c88281fcb668b90bc13797f3dd0d027a0be9fd39958cb794a15078dbb3252"
+  },
+  {
+    "id": "F-SHOE-047",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-047/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-047/elder/front.png",
+    "sha256": "ef4d3c67ee06c6eb75e1739a17a24f081a6ca2fec29448952d18790d58bc5f3b"
+  },
+  {
+    "id": "F-SHOE-047",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-047/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-047/elder/back.png",
+    "sha256": "50dcb189f3b7499bf1b52a88298de67d461aaea3080b9cbf12aaa032e5728806"
+  },
+  {
+    "id": "F-SHOE-048",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-048/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-048/teen/front.png",
+    "sha256": "427061b660c7d7a1494e9a23e5f38851386ab0919a0190f59f429d760fc2ffef"
+  },
+  {
+    "id": "F-SHOE-048",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-048/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-048/teen/back.png",
+    "sha256": "d1216712fde2abd4e1e5179d0a2d1be0165e6a641928348ac2bf836d50f355cf"
+  },
+  {
+    "id": "F-SHOE-048",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-048/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-048/adult/front.png",
+    "sha256": "957c116ddd18fd347d54646f416f0c3e8acdee66f8bfa03ac1eef448bba72916"
+  },
+  {
+    "id": "F-SHOE-048",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-048/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-048/adult/back.png",
+    "sha256": "6d7c866a2e426fa1717d862aa806be5612f489c93ff171f3ff49a7d76ab9f962"
+  },
+  {
+    "id": "F-SHOE-048",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-048/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-048/middle_aged/front.png",
+    "sha256": "6d03fc2bbc63b42d80819e3528aa143d916ba2695663a9430fdc1dc7fe16d162"
+  },
+  {
+    "id": "F-SHOE-048",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-048/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-048/middle_aged/back.png",
+    "sha256": "b7baf0510db368110a675749fdf171a537ddcb351fc47ef37b10e0bd8a650e18"
+  },
+  {
+    "id": "F-SHOE-048",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-048/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-048/elder/front.png",
+    "sha256": "b95995925b049c165f1746e840998072df3a90ed5173e1b5561b3d841e1fc1a1"
+  },
+  {
+    "id": "F-SHOE-048",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-048/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-048/elder/back.png",
+    "sha256": "7f99fa3250df8f1dd07a4c254a2f117412a8d2aa9efb1ccfff6be0f5314f6d9c"
+  },
+  {
+    "id": "F-SHOE-049",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-049/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-049/teen/front.png",
+    "sha256": "6276dc41c01ab87a30a9e16e934fcd1b89101b0f2807883639ff39e038f48515"
+  },
+  {
+    "id": "F-SHOE-049",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-049/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-049/teen/back.png",
+    "sha256": "34ff2c190a04702ae1fee994146ce325fd9a4f82c13d3c27ced1603215241960"
+  },
+  {
+    "id": "F-SHOE-049",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-049/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-049/adult/front.png",
+    "sha256": "cbc726db45a7c87ec4856561f257713f51460eb813330645cd6e90496fbfd3d1"
+  },
+  {
+    "id": "F-SHOE-049",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-049/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-049/adult/back.png",
+    "sha256": "db29ef2966361141e2d9e49602e9fee2df18596f3e34f670979000956eb8b7db"
+  },
+  {
+    "id": "F-SHOE-049",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-049/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-049/middle_aged/front.png",
+    "sha256": "7a4d1e16638eb378be3326118fb53fb0abe740b04572d39abcf2bd929c80b5fc"
+  },
+  {
+    "id": "F-SHOE-049",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-049/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-049/middle_aged/back.png",
+    "sha256": "49a8195687ce3b83833280ca34d718aacd07268674d50b29d081e70b2e98de29"
+  },
+  {
+    "id": "F-SHOE-049",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-049/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-049/elder/front.png",
+    "sha256": "d0fa6fb4ad9516971e8cd07ca0f19ec866f95b87230dd1fe956956af98a9e943"
+  },
+  {
+    "id": "F-SHOE-049",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-049/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-049/elder/back.png",
+    "sha256": "1be8f839eb07ae1fbe316d0f1b76c2890297793dca9e996be8c37efa1c7e83f7"
+  },
+  {
+    "id": "F-SHOE-050",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-050/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-050/teen/front.png",
+    "sha256": "3deae48d2c178e6832e074515de38cd16b935f7a91251a37d33f2fbfac39ce88"
+  },
+  {
+    "id": "F-SHOE-050",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-050/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-050/teen/back.png",
+    "sha256": "576930d584cf8ce4fa181b80900eecde71a1b09f8bb9955962a8befbdc286b58"
+  },
+  {
+    "id": "F-SHOE-050",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-050/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-050/adult/front.png",
+    "sha256": "7c256428e60af54555334a3fb2167009a46778cfe038d2ab0da665daac233d36"
+  },
+  {
+    "id": "F-SHOE-050",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-050/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-050/adult/back.png",
+    "sha256": "090e9f0c79a79c9549fa48814b7084c55053ae3c36058269abafdd130429bea2"
+  },
+  {
+    "id": "F-SHOE-050",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-050/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-050/middle_aged/front.png",
+    "sha256": "9dd90ab01f68c221203e39aa16d4a8674969d2aab19917986ec58c62ac6d4dfa"
+  },
+  {
+    "id": "F-SHOE-050",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-050/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-050/middle_aged/back.png",
+    "sha256": "ff60b83d843e26c56fa0f1857b9a5e735b626866b23fb5f6bfe0e4b9c458b6c4"
+  },
+  {
+    "id": "F-SHOE-050",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-050/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-050/elder/front.png",
+    "sha256": "01babd1bb33049f4ccc30cd5b49c7605a3445bfe60ff316875c0a94baa3030ee"
+  },
+  {
+    "id": "F-SHOE-050",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-050/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-050/elder/back.png",
+    "sha256": "cc7daa8f9d0e772f5edcb642a2ccdf8ab3f51f72e30deb16a54803508c069d4e"
+  },
+  {
+    "id": "F-SHOE-051",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-051/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-051/teen/front.png",
+    "sha256": "1d45edbd07b7ae8407bc42eb454e5e9d435f952e7a13a09fb7375a19a04eff7e"
+  },
+  {
+    "id": "F-SHOE-051",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-051/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-051/teen/back.png",
+    "sha256": "7e30a5bd2ccd6e89fd88fb155513dedb848e865ec1f8e89481625331468e4812"
+  },
+  {
+    "id": "F-SHOE-051",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-051/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-051/adult/front.png",
+    "sha256": "0b4f6bfa16667887640b34a27d245b3774e267afd600eb88d1d2109bc581b568"
+  },
+  {
+    "id": "F-SHOE-051",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-051/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-051/adult/back.png",
+    "sha256": "f6cc2eaba28aff863a3ec9ec5980cbc0de6a5586ba22b9d254f5b0b3ce9aa429"
+  },
+  {
+    "id": "F-SHOE-051",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-051/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-051/middle_aged/front.png",
+    "sha256": "2d1e936a5885f3dbe78937f3609e61c2750089127204940ebc5e6c9c5a27c7ef"
+  },
+  {
+    "id": "F-SHOE-051",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-051/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-051/middle_aged/back.png",
+    "sha256": "782f70fbc6137a59e095e9262794ef32b701499770cc107a8b1dbd078b3906c0"
+  },
+  {
+    "id": "F-SHOE-051",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-051/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-051/elder/front.png",
+    "sha256": "af9b5515f3014f7e5d42e2fdf95fe45e0a16d990d898e3535cea44942693b8db"
+  },
+  {
+    "id": "F-SHOE-051",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-051/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-051/elder/back.png",
+    "sha256": "8de0bfdc47bd8848aaeecb563bf0d2b687c919fd14b30752101439e5e6b8a0fb"
+  },
+  {
+    "id": "F-SHOE-052",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-052/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-052/teen/front.png",
+    "sha256": "6fdd8b74e7da4c01bef77d6f28f1da9047fcdff7eb2b3d75ad640d5fbefc0319"
+  },
+  {
+    "id": "F-SHOE-052",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-052/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-052/teen/back.png",
+    "sha256": "7ad9b23a73ae9efd3bad8733cd9303d2057d529aaf7d66514150a97b9face874"
+  },
+  {
+    "id": "F-SHOE-052",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-052/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-052/adult/front.png",
+    "sha256": "1b3fde50e45124893fb7f1ac98ee589f429bd27fa020d67b57a5a238c5b68ca6"
+  },
+  {
+    "id": "F-SHOE-052",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-052/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-052/adult/back.png",
+    "sha256": "e4524905bc7b703a109ca1ed713475e18ab9883b24df49ec71b232abf44bc1e1"
+  },
+  {
+    "id": "F-SHOE-052",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-052/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-052/middle_aged/front.png",
+    "sha256": "af2e4efa148df2d7ea30f0c544ffb793ed9a89af79cfbae2452a2711337c40e4"
+  },
+  {
+    "id": "F-SHOE-052",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-052/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-052/middle_aged/back.png",
+    "sha256": "cb902b9518ea67bb0ac27eae40c9ddc72a64b287685032edb10a1e32c929b93c"
+  },
+  {
+    "id": "F-SHOE-052",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-052/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-052/elder/front.png",
+    "sha256": "e0de1f2338646e4ffdfe773786c6c78c1d9a40b5d5697d556f33bdde0591ffc2"
+  },
+  {
+    "id": "F-SHOE-052",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-052/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-052/elder/back.png",
+    "sha256": "6f2a9916e4dcb77a4d48d3f8f12059c648c02d437d0ff12a17a885c2d9743235"
+  },
+  {
+    "id": "F-SHOE-053",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-053/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-053/teen/front.png",
+    "sha256": "7c518953580acd2fff1d9dee13989e9ad4ec390a6f52bc31c43650c0e63e264d"
+  },
+  {
+    "id": "F-SHOE-053",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-053/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-053/teen/back.png",
+    "sha256": "c5e36be538f1dadef88b9d9de5a82fbb310c06fdd529205d75db776628bb0bdc"
+  },
+  {
+    "id": "F-SHOE-053",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-053/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-053/adult/front.png",
+    "sha256": "7371216b500064a3b7c73b565eb3ae22df643313a039b249f9c277a175785338"
+  },
+  {
+    "id": "F-SHOE-053",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-053/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-053/adult/back.png",
+    "sha256": "e065f42486b93ac5e1ba6cfdeffae524ef3143450ae78178c7c280ed6cc06f52"
+  },
+  {
+    "id": "F-SHOE-053",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-053/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-053/middle_aged/front.png",
+    "sha256": "d45218d7a1ef3c68fc03d86de4e1ea955ab624b8e03e3dccc75fcb31d921c5c7"
+  },
+  {
+    "id": "F-SHOE-053",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-053/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-053/middle_aged/back.png",
+    "sha256": "47ce87d9de4ab6f0239a05a314be02aff1863acb1be677ff35decc84b82262a3"
+  },
+  {
+    "id": "F-SHOE-053",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-053/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-053/elder/front.png",
+    "sha256": "d34d9fdd380571a5925c46b5015ca6c59dcd75ea93d3eaad6b01687a455e2135"
+  },
+  {
+    "id": "F-SHOE-053",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-053/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-053/elder/back.png",
+    "sha256": "53c7f3c4c8b68caf34b3b76aaf7cad17f4500fd9af534fc846f00feee58dd449"
+  },
+  {
+    "id": "F-SHOE-054",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-054/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-054/teen/front.png",
+    "sha256": "a598c03bcadd701a7c1e50cb2d51f02c6ca144c8faad145a02bac26a30e5c453"
+  },
+  {
+    "id": "F-SHOE-054",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-054/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-054/teen/back.png",
+    "sha256": "c6e3470846ad1d9ab8a2275d81a73c99ae23ecf8ac5145b59c37751c6f489a1d"
+  },
+  {
+    "id": "F-SHOE-054",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-054/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-054/adult/front.png",
+    "sha256": "7a37defbe5ad611bd3081176f5e67e30d70c025a29786b96bf2c78ac424c0f71"
+  },
+  {
+    "id": "F-SHOE-054",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-054/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-054/adult/back.png",
+    "sha256": "afbc67ddbea7f1617deb49f323f8dae7fda49295f3e462c4583cdbadabc2865c"
+  },
+  {
+    "id": "F-SHOE-054",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-054/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-054/middle_aged/front.png",
+    "sha256": "2940e873f808ec06af7374e3c7bd662f7d88e6cd0ded12bd182de0326e71e25f"
+  },
+  {
+    "id": "F-SHOE-054",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-054/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-054/middle_aged/back.png",
+    "sha256": "bcb1fd013bcb3668bec66dcc9dd9c119d7400994bdee6e25af534347a4333306"
+  },
+  {
+    "id": "F-SHOE-054",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-054/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-054/elder/front.png",
+    "sha256": "591320eabd03e2bf0829bee254eb1f04ce36fbbe2a6c4a6a0a3c49136f17048b"
+  },
+  {
+    "id": "F-SHOE-054",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-054/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-054/elder/back.png",
+    "sha256": "d1fca73e3b1266cd3f0c0b61de26a7eb12a183c40ed3a40ca648ba2905135707"
+  },
+  {
+    "id": "F-SHOE-055",
+    "stage": "teen",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-055/teen/front.png",
+    "approved_path": "shoe_layers/F-SHOE-055/teen/front.png",
+    "sha256": "1a03d74669c64208af7c46c73707e72453670d992701ff4c85cd167b37961643"
+  },
+  {
+    "id": "F-SHOE-055",
+    "stage": "teen",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-055/teen/back.png",
+    "approved_path": "shoe_layers/F-SHOE-055/teen/back.png",
+    "sha256": "7dfda1ce105ea948765c54743c06229aad1a5ab8fda615f8da211a09332deb50"
+  },
+  {
+    "id": "F-SHOE-055",
+    "stage": "adult",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-055/adult/front.png",
+    "approved_path": "shoe_layers/F-SHOE-055/adult/front.png",
+    "sha256": "0d9fee05c35da580c77bc4e57657bdfb4637a16008ebb8bb5ae94acd19da964c"
+  },
+  {
+    "id": "F-SHOE-055",
+    "stage": "adult",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-055/adult/back.png",
+    "approved_path": "shoe_layers/F-SHOE-055/adult/back.png",
+    "sha256": "f76f187015cf0d35845abefb0e432c01ff4c0d7239c229e36c040efe4bcdf1db"
+  },
+  {
+    "id": "F-SHOE-055",
+    "stage": "middle_aged",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-055/middle_aged/front.png",
+    "approved_path": "shoe_layers/F-SHOE-055/middle_aged/front.png",
+    "sha256": "0c66375ed20e232aa551e307b026b2f5aa54abe9871baec276061d776415159a"
+  },
+  {
+    "id": "F-SHOE-055",
+    "stage": "middle_aged",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-055/middle_aged/back.png",
+    "approved_path": "shoe_layers/F-SHOE-055/middle_aged/back.png",
+    "sha256": "8977260dc616ea0d98464a1201354943b06a87cde682e105ad561a6dc4c62d6e"
+  },
+  {
+    "id": "F-SHOE-055",
+    "stage": "elder",
+    "view": "front",
+    "path": "assets/characters/female_footwear/F-SHOE-055/elder/front.png",
+    "approved_path": "shoe_layers/F-SHOE-055/elder/front.png",
+    "sha256": "8bbd1d8c7945ad4ba3fee940c4285966877b56233b1a5bbeefb62abe9e6987e5"
+  },
+  {
+    "id": "F-SHOE-055",
+    "stage": "elder",
+    "view": "back",
+    "path": "assets/characters/female_footwear/F-SHOE-055/elder/back.png",
+    "approved_path": "shoe_layers/F-SHOE-055/elder/back.png",
+    "sha256": "5daaae5cb7e1272ed92f25deb813be36a8239135802f758c385e9dd43fc3ea45"
+  }
+]

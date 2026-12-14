@@ -22,3 +22,6 @@ Dubyuchi_Repair_Backup_*/
 build/
 dist/
 exports/
+
+# Locally expanded art and audio are tracked in asset-pack/.
+/assets/

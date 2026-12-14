@@ -1,0 +1,36 @@
+{
+  "status": "IMPLEMENTED after approval of the six-color preview",
+  "sourceLibraryId": "libfile_ec9c87069e0881918cd7da00310c46a1",
+  "sourceVersion": 1,
+  "sourceSha256": "1bbff3225f62b644d46572e6951e7f5af425e3b2491f1ede8298e2daa2000f60",
+  "baseGameVersion": 18,
+  "styles": 67,
+  "classicStyles": 21,
+  "straightStyles": 46,
+  "humanGirlStyles": 37,
+  "elfGirlStyles": 10,
+  "boyStyles": 20,
+  "colors": 6,
+  "nativeLayerPNGs": 1206,
+  "approvedFrontBackCompositesExact": 804,
+  "nativeImportedTextureComparisons": 1206,
+  "runtimeChecks": 9659,
+  "appearanceDiskWriteReopenStyles": 67,
+  "regressions": {
+    "regularWavy": 7931,
+    "straightUpdos": 5901,
+    "wavyUpdos": 10257
+  },
+  "allStyleIndicesRetained": true,
+  "nativePixelScale": 1,
+  "frame": [
+    45,
+    64
+  ],
+  "noResampling": true,
+  "bodyEyesEarsRemainSeparate": true,
+  "originalSourceAssetPNGsModified": false,
+  "actualGodotRenderStyles": 67,
+  "actualGodotRenderColorChecks": 6,
+  "runtimeJSONDependencyAdded": false
+}

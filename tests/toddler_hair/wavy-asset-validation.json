@@ -1,0 +1,11 @@
+{
+  "styles": 20,
+  "variants": 360,
+  "approvedFrontBackComparisons": 720,
+  "allApprovedCompositePixelsPreserved": true,
+  "noBodyFaceEyesInHairAssets": true,
+  "frame": [
+    43,
+    64
+  ]
+}

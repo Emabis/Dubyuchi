@@ -1,0 +1,53 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/furniture/toy_box.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/furniture/toy_box/wooden_bear_closed.png" id="2_closed"]
+[ext_resource type="Texture2D" path="res://assets/furniture/toy_box/wooden_bear_open.png" id="3_open"]
+[ext_resource type="Texture2D" path="res://assets/furniture/toy_box/wooden_bear_contents.png" id="4_contents"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_base"]
+size = Vector2(44, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_interaction"]
+size = Vector2(44, 20)
+
+[node name="ToyBox" type="Area2D"]
+scale = Vector2(4, 4)
+texture_filter = 1
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_script")
+interaction_name = "Toy Box"
+interaction_prompt = "Open Toy Box"
+
+[node name="InteractionCollision" type="CollisionShape2D" parent="."]
+position = Vector2(0, -14)
+shape = SubResource("RectangleShape2D_interaction")
+
+[node name="ClosedSprite" type="Sprite2D" parent="."]
+position = Vector2(-24, -32)
+texture_filter = 1
+texture = ExtResource("2_closed")
+centered = false
+
+[node name="OpenBoxSprite" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-24, -43)
+texture_filter = 1
+texture = ExtResource("3_open")
+centered = false
+
+[node name="ToyContentsSprite" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-19, -33)
+texture_filter = 1
+texture = ExtResource("4_contents")
+centered = false
+
+[node name="SolidBody" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidBody"]
+position = Vector2(0, -3.5)
+shape = SubResource("RectangleShape2D_base")

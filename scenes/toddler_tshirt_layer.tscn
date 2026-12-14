@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="SpriteFrames" path="res://assets/clothing/tshirts/01_red/front_frames.tres" id="1_front_frames"]
+[ext_resource type="SpriteFrames" path="res://assets/clothing/tshirts/01_red/back_frames.tres" id="2_back_frames"]
+
+[node name="OutfitLayer" type="Node2D"]
+
+[node name="Front" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = ExtResource("1_front_frames")
+animation = &"idle"
+
+[node name="Back" type="AnimatedSprite2D" parent="."]
+visible = false
+texture_filter = 1
+sprite_frames = ExtResource("2_back_frames")
+animation = &"idle"

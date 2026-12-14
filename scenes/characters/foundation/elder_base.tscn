@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/foundation/modular_age_base.gd" id="1"]
+
+[ext_resource type="Script" path="res://scripts/characters/shared_hair/age_hair.gd" id="2_hair"]
+
+[ext_resource type="Script" path="res://scripts/characters/body_variants/body_variants.gd" id="3_body"]
+
+[ext_resource type="Script" path="res://scripts/characters/female_clothing/female_clothing.gd" id="female_clothing"]
+
+[ext_resource type="Script" path="res://scripts/characters/male_clothing/male_clothing.gd" id="male_clothing"]
+
+[node name="ElderBase" type="CharacterBody2D"]
+texture_filter = 1
+script = ExtResource("1")
+life_stage = "elder"
+
+[node name="AgeHair" type="Node2D" parent="."]
+script = ExtResource("2_hair")
+
+[node name="BodyVariants" type="Node2D" parent="."]
+script = ExtResource("3_body")
+
+[node name="FemaleClothing" type="Node2D" parent="."]
+script = ExtResource("female_clothing")
+
+[node name="MaleClothing" type="Node2D" parent="."]
+script = ExtResource("male_clothing")

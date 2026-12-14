@@ -1,0 +1,2900 @@
+{
+  "status": "APPROVED \u2014 INSTALLED",
+  "designs": 45,
+  "native_pngs": 360,
+  "ages": [
+    "teen",
+    "adult",
+    "middle_aged",
+    "elder"
+  ],
+  "views": [
+    "front",
+    "back"
+  ],
+  "approval": "User: approved add in the game",
+  "source_pack": "Dubyuchi-Male-45-Shoes-Preview-Pack.zip",
+  "source_pack_sha256": "148afd212cdda1876657fd5a5b170d86a5c1a48ede522a2a4cc83125eaf888b3",
+  "sprites": [
+    {
+      "id": "M-SHOE-001",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-001/teen/front.png",
+      "sha256": "f5d37f1f47cf5d9420e83704d3b6b9047077ad59d6b48b34699a346d39fad0bb",
+      "source_path": "shoe_layers/M-SHOE-001/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-001",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-001/teen/back.png",
+      "sha256": "758d66dbcbdd5379d2b0d37b0520b0ccf47cb9badd3f2d0b4603b1556b367467",
+      "source_path": "shoe_layers/M-SHOE-001/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-001",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-001/adult/front.png",
+      "sha256": "6480ea2d9ef1b01c6df75152845ed67a079ce3c7a99bf656e296dd3c871e030c",
+      "source_path": "shoe_layers/M-SHOE-001/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-001",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-001/adult/back.png",
+      "sha256": "09d656780452ed767e9ae899f211537d85a78db9b7d95af29849e1892b93e647",
+      "source_path": "shoe_layers/M-SHOE-001/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-001",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-001/middle_aged/front.png",
+      "sha256": "9b7502ce322ab3738cb99743faf0f54fbaa8a4c4ebe4e2e7cd2a91b2bc9edaa1",
+      "source_path": "shoe_layers/M-SHOE-001/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-001",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-001/middle_aged/back.png",
+      "sha256": "28bfa90a91363f522d7eda3d10601fb3326b9bee3fbe2ebf344f5067306afe38",
+      "source_path": "shoe_layers/M-SHOE-001/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-001",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-001/elder/front.png",
+      "sha256": "f347c76c89e9ac0f3baf72de59991f6f1eb9f3cb07e8b53075cbc800df4577c9",
+      "source_path": "shoe_layers/M-SHOE-001/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-001",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-001/elder/back.png",
+      "sha256": "d5cb8ef38ac24760f817da9e306fca86750463314985ac2b839803c2d8634423",
+      "source_path": "shoe_layers/M-SHOE-001/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-002",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-002/teen/front.png",
+      "sha256": "18f92643f591910f766b99966fbaee6a082455eb0c9c73b886ab200f5844c881",
+      "source_path": "shoe_layers/M-SHOE-002/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-002",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-002/teen/back.png",
+      "sha256": "529f92a91e3828aefe5cbc366906b6b6bcdf6f272466218e5f83acbd1045c871",
+      "source_path": "shoe_layers/M-SHOE-002/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-002",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-002/adult/front.png",
+      "sha256": "a5204975f40d5c53201bc2671af53ef142e039f44a0329afe00135c78e93bd7b",
+      "source_path": "shoe_layers/M-SHOE-002/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-002",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-002/adult/back.png",
+      "sha256": "08f4629454251eb920be584395820f1f0807ac476b150124e96318a77a0f86d3",
+      "source_path": "shoe_layers/M-SHOE-002/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-002",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-002/middle_aged/front.png",
+      "sha256": "885ecc0d0a2c83f04dce1b3a51e70a02754b930a8dba66821bf00f8590d9bd70",
+      "source_path": "shoe_layers/M-SHOE-002/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-002",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-002/middle_aged/back.png",
+      "sha256": "d8620ec15518b13d7e9dce170966348f9d7a89ba53b43d90b3f367b2f62b39ee",
+      "source_path": "shoe_layers/M-SHOE-002/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-002",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-002/elder/front.png",
+      "sha256": "c5585ac56ba5ccfbfc315b02f0dda8c1d1d4715d5c1a3efe34635c2c4d970389",
+      "source_path": "shoe_layers/M-SHOE-002/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-002",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-002/elder/back.png",
+      "sha256": "f70d39e09d45d3c9be5105a5bdeea5eaf2c8f9378c8f21b1c63dcfe3a88bb510",
+      "source_path": "shoe_layers/M-SHOE-002/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-003",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-003/teen/front.png",
+      "sha256": "3c580bf8c6d78094e8d4d63463c1d16aead283d5aed283b7240663ba488c2143",
+      "source_path": "shoe_layers/M-SHOE-003/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-003",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-003/teen/back.png",
+      "sha256": "a6cdb7e64de100f08b90dbb3aa706d2ded2fe0c330b573d3ce6600bf8c56763a",
+      "source_path": "shoe_layers/M-SHOE-003/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-003",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-003/adult/front.png",
+      "sha256": "eddc25ace251e17279268697b91eb18469c95390e246284b1a3549c81cc6e390",
+      "source_path": "shoe_layers/M-SHOE-003/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-003",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-003/adult/back.png",
+      "sha256": "6b6f0224755e636940c710f7613f2a91c8a65d175c18640a3227cfa4d6cd6949",
+      "source_path": "shoe_layers/M-SHOE-003/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-003",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-003/middle_aged/front.png",
+      "sha256": "d2a99e0450d1d3f23d3f5ee6bd09e29cdcdb8fa79f7a265bec1ff71293dd2fa1",
+      "source_path": "shoe_layers/M-SHOE-003/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-003",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-003/middle_aged/back.png",
+      "sha256": "8f1473a6aed4d2b2c2e225b0dca351613ce8c2639e467f55a398d70d059519ab",
+      "source_path": "shoe_layers/M-SHOE-003/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-003",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-003/elder/front.png",
+      "sha256": "9c0f7bae2e69b261293438d93e4eb2f8ceea9a1be4a59ba571e9850de58840d8",
+      "source_path": "shoe_layers/M-SHOE-003/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-003",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-003/elder/back.png",
+      "sha256": "59214aeda115b976e509026becf075952f4e01481142c90f71750364bdd6172f",
+      "source_path": "shoe_layers/M-SHOE-003/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-004",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-004/teen/front.png",
+      "sha256": "ce3910adf82ada54b6f4ae33775a282112d2b230db8e3ac4a8e403b01549a23f",
+      "source_path": "shoe_layers/M-SHOE-004/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-004",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-004/teen/back.png",
+      "sha256": "533fb567587fcba9e64212fdd3aa958a7f4d529c7752c57961097be6ce8abe5e",
+      "source_path": "shoe_layers/M-SHOE-004/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-004",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-004/adult/front.png",
+      "sha256": "ee87a9c12d9fb6de2c8524229331ca66ca7389ad2cfa4d0e5a0e51657fab7cb7",
+      "source_path": "shoe_layers/M-SHOE-004/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-004",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-004/adult/back.png",
+      "sha256": "771c86b31f529c0c9bc7e5a609d7d739c5c59c8a21d1fd8b745f2c0b3c78f0f4",
+      "source_path": "shoe_layers/M-SHOE-004/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-004",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-004/middle_aged/front.png",
+      "sha256": "ecfd4d9de74cafcb1f43e6941efe9a01f56b70e35ec326bee28454440802d1e1",
+      "source_path": "shoe_layers/M-SHOE-004/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-004",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-004/middle_aged/back.png",
+      "sha256": "b88704caf30cfc673ee2bf3d950d306b620f7983e11aa1c49ba93fbdc2f748f5",
+      "source_path": "shoe_layers/M-SHOE-004/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-004",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-004/elder/front.png",
+      "sha256": "b3774a6c021bfe7669abea80905846a11cb4f74fe6e5f38d9b56998b3bec07c2",
+      "source_path": "shoe_layers/M-SHOE-004/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-004",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-004/elder/back.png",
+      "sha256": "1548fe865aafff8f743fdc632bb48bbf28848935451e7f11cf7c827f38699caa",
+      "source_path": "shoe_layers/M-SHOE-004/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-005",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-005/teen/front.png",
+      "sha256": "bf064e32d6f86b3d7f2a405536efa461b9191ce4642f379499079a3dd866e50f",
+      "source_path": "shoe_layers/M-SHOE-005/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-005",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-005/teen/back.png",
+      "sha256": "02821a73ca0e0cdff81c0155d2d14c3e29de166d72a98689bb57e073bc8fc084",
+      "source_path": "shoe_layers/M-SHOE-005/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-005",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-005/adult/front.png",
+      "sha256": "6b8199a882b83740ef5c702bd29050711f653f566bed980e2e0bb00c441ef814",
+      "source_path": "shoe_layers/M-SHOE-005/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-005",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-005/adult/back.png",
+      "sha256": "1a95ae9cbaef7ba3738d93ebced91530b13525f492736b951d098835f736223c",
+      "source_path": "shoe_layers/M-SHOE-005/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-005",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-005/middle_aged/front.png",
+      "sha256": "ca6b76e6eb09f7b6f6828c77a26aee92a81b5912871bee4a175d6c9fcf3cb1ee",
+      "source_path": "shoe_layers/M-SHOE-005/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-005",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-005/middle_aged/back.png",
+      "sha256": "befa8eb4cd963a7e9db67eb1eab55dc9433df433350ad57f4c06489086587132",
+      "source_path": "shoe_layers/M-SHOE-005/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-005",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-005/elder/front.png",
+      "sha256": "8597b03e37e4d902082e1b29ec1e034b0826fe28b0e74579aa97538ce1f96589",
+      "source_path": "shoe_layers/M-SHOE-005/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-005",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-005/elder/back.png",
+      "sha256": "5f8bb32c2f9841afaa16e4e3d44df4c23ea288b2a3e04a22f393ad0f564c3f40",
+      "source_path": "shoe_layers/M-SHOE-005/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-006",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-006/teen/front.png",
+      "sha256": "bf728d9103d7c9ad4e1f1b271c5e70e7ca5557427f58cdf6eb4889bb490664cc",
+      "source_path": "shoe_layers/M-SHOE-006/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-006",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-006/teen/back.png",
+      "sha256": "0faa3878be3f85493d3687fdda5d0c321fe7a5ebc0c3fd7214d1b9b6d3a4cb2e",
+      "source_path": "shoe_layers/M-SHOE-006/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-006",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-006/adult/front.png",
+      "sha256": "3c590adcb08fa1407dc739a8b0d39baf38bef75a88b6de37aec742cee7422526",
+      "source_path": "shoe_layers/M-SHOE-006/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-006",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-006/adult/back.png",
+      "sha256": "29867a606a65f7e91c8d60b8423bd46731dfd7c955ca00787e691f8a9d151c24",
+      "source_path": "shoe_layers/M-SHOE-006/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-006",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-006/middle_aged/front.png",
+      "sha256": "32f357ad25f38217da5d623ce3f156e26ee95ffc44552f71a1e3489998c5f19c",
+      "source_path": "shoe_layers/M-SHOE-006/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-006",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-006/middle_aged/back.png",
+      "sha256": "c0bc1f12c6740fce582773a5f782a43bc77a25cb04b30fee97f6e140eac125f8",
+      "source_path": "shoe_layers/M-SHOE-006/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-006",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-006/elder/front.png",
+      "sha256": "7ccd7a6754901c1c3c76a6dc2b8337ef42942afbaebb973e471a40533befeb41",
+      "source_path": "shoe_layers/M-SHOE-006/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-006",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-006/elder/back.png",
+      "sha256": "1fd94aae5e47538428f0e3588a503db35f25e1149275160e3bd91df7c14e1db2",
+      "source_path": "shoe_layers/M-SHOE-006/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-007",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-007/teen/front.png",
+      "sha256": "f1ab473d2da948395d0d8f98f77c38312b5ac89e553c170a8775fce726a293ce",
+      "source_path": "shoe_layers/M-SHOE-007/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-007",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-007/teen/back.png",
+      "sha256": "8799c3992bc250b01563540adaf54962706848fe9e0f1a02e45001213baa7003",
+      "source_path": "shoe_layers/M-SHOE-007/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-007",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-007/adult/front.png",
+      "sha256": "8509d25395acc31d4a57e63e94b5cf4084cd3bec508000ca4a6f08167330869e",
+      "source_path": "shoe_layers/M-SHOE-007/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-007",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-007/adult/back.png",
+      "sha256": "df98b9ba37332473cd5dcebad068e8e0ceb999fdd13c719a937746bb3cbcd7f1",
+      "source_path": "shoe_layers/M-SHOE-007/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-007",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-007/middle_aged/front.png",
+      "sha256": "bbb5258146c72b7906f676c39b19e3d04cc00a2ca2c935b9a5c7acc197c083fd",
+      "source_path": "shoe_layers/M-SHOE-007/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-007",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-007/middle_aged/back.png",
+      "sha256": "633635b966f7ce5ba1c0a1ba10440238cbd0bca8f01831a50dd841d2ea45a124",
+      "source_path": "shoe_layers/M-SHOE-007/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-007",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-007/elder/front.png",
+      "sha256": "d3ffb03d2ddf452bdd907a91ad40ef3e282108c1cc26cdabb8313849424c9371",
+      "source_path": "shoe_layers/M-SHOE-007/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-007",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-007/elder/back.png",
+      "sha256": "60b84911f31947caccfebc66effb8b93c3d45677fde08080f1dd48d186ff8cd9",
+      "source_path": "shoe_layers/M-SHOE-007/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-008",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-008/teen/front.png",
+      "sha256": "417f2c86dc467669d9f66e714da3fe503126e6d582d8bd832501771c276648e0",
+      "source_path": "shoe_layers/M-SHOE-008/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-008",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-008/teen/back.png",
+      "sha256": "7c6767d60a3a2003e5a61d5cc7049c09ebaeead14cd01ea5ef50a4a70d1827dc",
+      "source_path": "shoe_layers/M-SHOE-008/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-008",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-008/adult/front.png",
+      "sha256": "f7a31e17514d21c409ed52e1376843b8ece55c588cb4a9922b546b1b56d107ed",
+      "source_path": "shoe_layers/M-SHOE-008/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-008",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-008/adult/back.png",
+      "sha256": "4cb72b9d5f0b1bbe2f56d1c8a67b54b36172c562d1165508bf7b159bba5a00dc",
+      "source_path": "shoe_layers/M-SHOE-008/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-008",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-008/middle_aged/front.png",
+      "sha256": "b10971b503b1c3dba04f4d36608552f17d56f098ca842e2354e6a4622e35defa",
+      "source_path": "shoe_layers/M-SHOE-008/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-008",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-008/middle_aged/back.png",
+      "sha256": "ec615bece58ab6ea5ef5832fa0735512316a6fb3f031e3807f8b322a5b82182e",
+      "source_path": "shoe_layers/M-SHOE-008/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-008",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-008/elder/front.png",
+      "sha256": "67a0e96e5c34176e9ec0b37efa48891b5eb4d8ba438a0baad4afceded2853e53",
+      "source_path": "shoe_layers/M-SHOE-008/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-008",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-008/elder/back.png",
+      "sha256": "9c073bec005a94986394d6c1315a9f2ad57c59615aaa7e6264a3c388c41e8ef6",
+      "source_path": "shoe_layers/M-SHOE-008/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-009",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-009/teen/front.png",
+      "sha256": "b54ce5ec3e947db26cd62705bf1da50cad50493300479cfbff2d95043e229634",
+      "source_path": "shoe_layers/M-SHOE-009/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-009",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-009/teen/back.png",
+      "sha256": "42cf6a69f463705c114dbc1ad6909ed43770c10243b896b106e32c8f96793b4d",
+      "source_path": "shoe_layers/M-SHOE-009/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-009",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-009/adult/front.png",
+      "sha256": "a22dcc25e67aa21aaeee0c348262712e8ad41acf7ec725321b1c2264f7e12775",
+      "source_path": "shoe_layers/M-SHOE-009/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-009",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-009/adult/back.png",
+      "sha256": "2ac97e57a1be283ff3f4d0f54cae8a76b250064f1a2a8030052a4ab707969b85",
+      "source_path": "shoe_layers/M-SHOE-009/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-009",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-009/middle_aged/front.png",
+      "sha256": "2ee6fd755c047f11ed3ef9f94d49721ba27a19c1128b4ed7209e018b3e71483f",
+      "source_path": "shoe_layers/M-SHOE-009/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-009",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-009/middle_aged/back.png",
+      "sha256": "286e3ad03b3fd8345a57ac915231953060a560d63bb587c3806270d4847be6b0",
+      "source_path": "shoe_layers/M-SHOE-009/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-009",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-009/elder/front.png",
+      "sha256": "07480f06bc6d840e27cf151b0a6e163e50431e1fc376b94c652d7b5431976669",
+      "source_path": "shoe_layers/M-SHOE-009/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-009",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-009/elder/back.png",
+      "sha256": "5e384434ccef086816ac81d5b209656ba70d82c4a3f6a449392cc6f7d2d014e5",
+      "source_path": "shoe_layers/M-SHOE-009/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-010",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-010/teen/front.png",
+      "sha256": "8ff091f136d5c01a7df90cef2fbb158dbd245aa1e8ee934a37cb53de77b52971",
+      "source_path": "shoe_layers/M-SHOE-010/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-010",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-010/teen/back.png",
+      "sha256": "55d1c960519b73a6f2a62886f985f41891c65e77b343a4c535c5cbabd4787144",
+      "source_path": "shoe_layers/M-SHOE-010/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-010",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-010/adult/front.png",
+      "sha256": "b174a6f7b3894aa7e6f3bfbe1aeeea6c93e802e188b77c43fc96c9f6d5d56b03",
+      "source_path": "shoe_layers/M-SHOE-010/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-010",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-010/adult/back.png",
+      "sha256": "5fd63ebe03866e5621d9bdb2e2113134a63764d856f5c424422c67c1a8746771",
+      "source_path": "shoe_layers/M-SHOE-010/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-010",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-010/middle_aged/front.png",
+      "sha256": "53adfd40e6c61b4905b4268f5af3273a24932399f62febe7ac9414183b9bb56e",
+      "source_path": "shoe_layers/M-SHOE-010/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-010",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-010/middle_aged/back.png",
+      "sha256": "85f1860b0fbc85360a04a32b134adbe3e2a95140bf4fbf28942002b7d8eb028b",
+      "source_path": "shoe_layers/M-SHOE-010/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-010",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-010/elder/front.png",
+      "sha256": "f80dd506b6fc9bb43d5bf704e20bf48b767b80ee5cfe2e82582db458216d552f",
+      "source_path": "shoe_layers/M-SHOE-010/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-010",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-010/elder/back.png",
+      "sha256": "82875ae50a537aefffa1579382d5a189856fcb198422a3a82bd0096dc6583552",
+      "source_path": "shoe_layers/M-SHOE-010/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-011",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-011/teen/front.png",
+      "sha256": "7c3e72f7f31dadcbd453d43a7e1e3108aca5cc70838d94239e5bd80eafb4abbf",
+      "source_path": "shoe_layers/M-SHOE-011/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-011",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-011/teen/back.png",
+      "sha256": "1e4ae72f99d15c60f8719a393410362e334949669ea62d387a5e6d143be5d339",
+      "source_path": "shoe_layers/M-SHOE-011/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-011",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-011/adult/front.png",
+      "sha256": "6b662d6c9c6ba7c34cab983cb35bffde2821d6d746594d2df06fd43a46c61395",
+      "source_path": "shoe_layers/M-SHOE-011/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-011",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-011/adult/back.png",
+      "sha256": "6fac125917542334973d9bce6b8f0673abe75dff3d2eb23e39e118ab5a7a1855",
+      "source_path": "shoe_layers/M-SHOE-011/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-011",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-011/middle_aged/front.png",
+      "sha256": "880c5aa86e6829c578bf0af724e67dfb0d7744a963b291a361eeb8311dcda879",
+      "source_path": "shoe_layers/M-SHOE-011/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-011",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-011/middle_aged/back.png",
+      "sha256": "585cf198e0171d2713b7dfcef8746c016a8c11c7c0e7b0a339e4fe6f4b15ed28",
+      "source_path": "shoe_layers/M-SHOE-011/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-011",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-011/elder/front.png",
+      "sha256": "9acdd12d7389dc22bb9fce33fb4ca01286383bdfc1d9fadd33c348104f1992f5",
+      "source_path": "shoe_layers/M-SHOE-011/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-011",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-011/elder/back.png",
+      "sha256": "dd2b512c36ffbd7d2ef8c6058f7d958fcb589af0a3612453c8746fc14f3aaf8b",
+      "source_path": "shoe_layers/M-SHOE-011/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-012",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-012/teen/front.png",
+      "sha256": "ac773c99590c39c5985610d1863a15838974e8925880c820ad1f167d7878fbea",
+      "source_path": "shoe_layers/M-SHOE-012/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-012",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-012/teen/back.png",
+      "sha256": "f078de37a8f3948b03ce0cf605b6867c48d21a9479c1499343d46712e49f0132",
+      "source_path": "shoe_layers/M-SHOE-012/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-012",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-012/adult/front.png",
+      "sha256": "b7ff1d0bbbb8f3e3726633d2aa1749f64f977e593d0b2550b5f376217a5f5603",
+      "source_path": "shoe_layers/M-SHOE-012/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-012",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-012/adult/back.png",
+      "sha256": "1107fdc98f93c64e3d30f5d5c521f0c96192fd04b9080e53140ec04132c611e3",
+      "source_path": "shoe_layers/M-SHOE-012/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-012",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-012/middle_aged/front.png",
+      "sha256": "9d8b60e8c0f93fcc97a3d2d7583c78abc4a35c8a50109fa36cb9ea70daced2d5",
+      "source_path": "shoe_layers/M-SHOE-012/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-012",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-012/middle_aged/back.png",
+      "sha256": "6cdce2043dad01c3be922b48b1119428217960e77fba0309dfd558cc5f051f1f",
+      "source_path": "shoe_layers/M-SHOE-012/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-012",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-012/elder/front.png",
+      "sha256": "e924b7e36f2157224abb778aa9d7b0d7429048743fca854c0e6aee44969c4db9",
+      "source_path": "shoe_layers/M-SHOE-012/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-012",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-012/elder/back.png",
+      "sha256": "96108fa0052e652d44cb3c6a8b88fbbf86c9ad8a8973bea2d80f8dbccc35998a",
+      "source_path": "shoe_layers/M-SHOE-012/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-013",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-013/teen/front.png",
+      "sha256": "86a8c0a54139656995318cb23c1d586fedf275f44f4197f055dd38a5d0f023f7",
+      "source_path": "shoe_layers/M-SHOE-013/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-013",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-013/teen/back.png",
+      "sha256": "2102dcb10e008f57f4e804d5d32d30d5df66c509be72a5603145274d25ea6514",
+      "source_path": "shoe_layers/M-SHOE-013/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-013",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-013/adult/front.png",
+      "sha256": "9ba0ee3606518a16f87156137adfaace1d512227928bd99a2bbb040edada23c9",
+      "source_path": "shoe_layers/M-SHOE-013/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-013",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-013/adult/back.png",
+      "sha256": "cbff33a8e483fe09473f0d8a169280dfcda7f4103f6871c3064bfcb145f8888b",
+      "source_path": "shoe_layers/M-SHOE-013/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-013",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-013/middle_aged/front.png",
+      "sha256": "3721d0b75202ad82a8b40f4000fb2bbb82ffc4463279518bb22f18a5be957fce",
+      "source_path": "shoe_layers/M-SHOE-013/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-013",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-013/middle_aged/back.png",
+      "sha256": "5f6e58e1f483f9bd7495eafebeb5f9eefa586bdac693cd9d71bfa70614969af7",
+      "source_path": "shoe_layers/M-SHOE-013/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-013",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-013/elder/front.png",
+      "sha256": "5ecb947e303dacad011f74fd777d551e4dddc383001dfcbf24c0545191ce5c3f",
+      "source_path": "shoe_layers/M-SHOE-013/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-013",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-013/elder/back.png",
+      "sha256": "ab284f0a93119b1acf290cb132d0afadf48590380064d044e29a7afdf70e738f",
+      "source_path": "shoe_layers/M-SHOE-013/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-014",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-014/teen/front.png",
+      "sha256": "af59fc7fb03e87a468d88093e36c2cf96550a380affed0a28e555580b33a1a25",
+      "source_path": "shoe_layers/M-SHOE-014/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-014",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-014/teen/back.png",
+      "sha256": "57447f8089879904e04ec62ef7149b7171dee3371d6e666c01df5a282c04bfab",
+      "source_path": "shoe_layers/M-SHOE-014/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-014",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-014/adult/front.png",
+      "sha256": "7a472ae7344cfaa762b86b0eb31e81d4116981784d7cd9dd0d5299a6ba19d570",
+      "source_path": "shoe_layers/M-SHOE-014/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-014",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-014/adult/back.png",
+      "sha256": "31f576dd2b14c3dcba7935ab4cfbee230101af71d91c13ef915f3078151815d0",
+      "source_path": "shoe_layers/M-SHOE-014/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-014",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-014/middle_aged/front.png",
+      "sha256": "1d2f044acc12d7d0696d2a1d1a2e3ba21a719664c56c60919817a3f544b95b69",
+      "source_path": "shoe_layers/M-SHOE-014/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-014",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-014/middle_aged/back.png",
+      "sha256": "84d3791f5363d87689ebc21f1b4558bd6a84f1380867b3751f45cc106562a77a",
+      "source_path": "shoe_layers/M-SHOE-014/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-014",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-014/elder/front.png",
+      "sha256": "0f8553600c1e200dabba95187a7ec78a827ed4079b8a3ff31bf2b6544d3bf055",
+      "source_path": "shoe_layers/M-SHOE-014/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-014",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-014/elder/back.png",
+      "sha256": "5073eb4821a627d1e91473157326a18e4932b4296e61385947208a4a55aab965",
+      "source_path": "shoe_layers/M-SHOE-014/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-015",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-015/teen/front.png",
+      "sha256": "d34b0ced332e0fee427c033761263ab85da2518ef670c5c9ce895d9c30b8fac5",
+      "source_path": "shoe_layers/M-SHOE-015/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-015",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-015/teen/back.png",
+      "sha256": "d08c78b6a6d7c325e3960b7fa3e17eb8ddf38781898c8c53f099959762c745ba",
+      "source_path": "shoe_layers/M-SHOE-015/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-015",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-015/adult/front.png",
+      "sha256": "33da58f3c9cf940120158fdbe439c355f310aad75b9e7f70d25f6f1ea2f58eb2",
+      "source_path": "shoe_layers/M-SHOE-015/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-015",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-015/adult/back.png",
+      "sha256": "ee1cb294546aac43967323bb684aedc4d574bec6813ce0c8933adac14c49e171",
+      "source_path": "shoe_layers/M-SHOE-015/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-015",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-015/middle_aged/front.png",
+      "sha256": "307252c936918d5791b8f4f1aa7661e7faca63f6c68fa8134af3641e929a6c3f",
+      "source_path": "shoe_layers/M-SHOE-015/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-015",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-015/middle_aged/back.png",
+      "sha256": "9cf233f5471c8d237f78a0b3db07e4b8274e3c19cb0ca2bb3a3cbc2d2be989be",
+      "source_path": "shoe_layers/M-SHOE-015/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-015",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-015/elder/front.png",
+      "sha256": "bb154ec0b2e243a881a41a605bd9609c685de564bb467b45d7bb6c74c8de3836",
+      "source_path": "shoe_layers/M-SHOE-015/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-015",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-015/elder/back.png",
+      "sha256": "bae9e1c32f271a01c5871a344ee9c6ac4383e7caa574f21376378497db1eb2e2",
+      "source_path": "shoe_layers/M-SHOE-015/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-016",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-016/teen/front.png",
+      "sha256": "d25be84b56ce6a67e05b17b33efc6dedac1437d8eb0ebee7998a12c38635ea16",
+      "source_path": "shoe_layers/M-SHOE-016/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-016",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-016/teen/back.png",
+      "sha256": "a8742e72f74b0a27e11aef57c86cd553e706ea131e209a5c39ab38af3abee998",
+      "source_path": "shoe_layers/M-SHOE-016/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-016",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-016/adult/front.png",
+      "sha256": "cd08c81180d3399243909657124a67ea30c44f829bad95b013cf699515cc5851",
+      "source_path": "shoe_layers/M-SHOE-016/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-016",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-016/adult/back.png",
+      "sha256": "0592612d51cf45b07d7c9a0c54067dafa5648365b3ec7ca627b8ff1cbd3f13d9",
+      "source_path": "shoe_layers/M-SHOE-016/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-016",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-016/middle_aged/front.png",
+      "sha256": "a5ef044be4217d3c77585c6fbbf15543137c44763dbbe342cb1dc3f353129054",
+      "source_path": "shoe_layers/M-SHOE-016/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-016",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-016/middle_aged/back.png",
+      "sha256": "a042e271d076c633af3a1c1520a9dd01a88029db5d36ee1a762a69fc8bd7b07d",
+      "source_path": "shoe_layers/M-SHOE-016/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-016",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-016/elder/front.png",
+      "sha256": "4ff97d5bda3087ee1046f793f046632b0668e7e6725e10722dfd77edc43d7cba",
+      "source_path": "shoe_layers/M-SHOE-016/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-016",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-016/elder/back.png",
+      "sha256": "7ad4890fba0ebc9a429b6668db2781fbf88aadac72bf395c94eb0ff0c6ce2651",
+      "source_path": "shoe_layers/M-SHOE-016/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-017",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-017/teen/front.png",
+      "sha256": "025fb5d8e6e0529eb32f6b5fe5bb624e34c04a4b89c4348903ed626e2974f33d",
+      "source_path": "shoe_layers/M-SHOE-017/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-017",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-017/teen/back.png",
+      "sha256": "533347b4ae0f3290f90f5e571a82db77fc41fb0e6515dcb5c2d25564de04d3b8",
+      "source_path": "shoe_layers/M-SHOE-017/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-017",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-017/adult/front.png",
+      "sha256": "a3e60ee33a6dd2fc07f1adcb811df27f136533c4b6af9c088effabfad79adca9",
+      "source_path": "shoe_layers/M-SHOE-017/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-017",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-017/adult/back.png",
+      "sha256": "6efef7110c40fe590b4ab8bc195ac31feb39d51e81318245179a809e2035122d",
+      "source_path": "shoe_layers/M-SHOE-017/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-017",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-017/middle_aged/front.png",
+      "sha256": "02228ea7e372d58591610312a213cccecca9316d9962ed5430aa27cbc3a62289",
+      "source_path": "shoe_layers/M-SHOE-017/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-017",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-017/middle_aged/back.png",
+      "sha256": "c1be4ee1b078ef270324ca44d95701ff6e6ec59c51c11cbba14b34d895224129",
+      "source_path": "shoe_layers/M-SHOE-017/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-017",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-017/elder/front.png",
+      "sha256": "7b275333d278a7b1e28885f43d03d10ec035d513f170e11ad18fef6a1c26ae36",
+      "source_path": "shoe_layers/M-SHOE-017/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-017",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-017/elder/back.png",
+      "sha256": "eb6251d22cfbc2bf5d6f9eaa884c5c1b8b7fbdadcf32e092468aabbe66fe3b3a",
+      "source_path": "shoe_layers/M-SHOE-017/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-018",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-018/teen/front.png",
+      "sha256": "1bd497d3e5e234539484b2b8257010430e8eae1e02acbbce6256aefbdc50e9d2",
+      "source_path": "shoe_layers/M-SHOE-018/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-018",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-018/teen/back.png",
+      "sha256": "7ea8e4bdf78a6d54ceeb898fb5854f04299af361cb9329276fe4eb288660779c",
+      "source_path": "shoe_layers/M-SHOE-018/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-018",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-018/adult/front.png",
+      "sha256": "c25c490db5b67050f22a3af3a4ac4610e0bf40575fc83bac329686cca237262e",
+      "source_path": "shoe_layers/M-SHOE-018/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-018",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-018/adult/back.png",
+      "sha256": "4755333ff65e326657563982cd5ec33d513f61679dbc911d313c07349a41dce8",
+      "source_path": "shoe_layers/M-SHOE-018/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-018",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-018/middle_aged/front.png",
+      "sha256": "6ac309ceef5cf317441a782283db8c92fa149ee426855b94bf61193da570ce23",
+      "source_path": "shoe_layers/M-SHOE-018/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-018",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-018/middle_aged/back.png",
+      "sha256": "e2b617349e1560a4c6aed24024c4c235ef40a24f0c1fbd741b453bca61b40898",
+      "source_path": "shoe_layers/M-SHOE-018/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-018",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-018/elder/front.png",
+      "sha256": "b01a4f6ffe6b83f42b9a84de04ca33062016ef9c2142331a2bf861d368a0f747",
+      "source_path": "shoe_layers/M-SHOE-018/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-018",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-018/elder/back.png",
+      "sha256": "064d8cdfda8097d2be1626ba634d8af951af2ad321e682e9f21a6edb42f6a68a",
+      "source_path": "shoe_layers/M-SHOE-018/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-019",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-019/teen/front.png",
+      "sha256": "ca16197d8d959db047cfd096f61f9db5822cf69973cf8fa50d9e1d921d9b17cf",
+      "source_path": "shoe_layers/M-SHOE-019/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-019",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-019/teen/back.png",
+      "sha256": "cb276c3d47fe1944578451a5588e10e5c711e3677f3af99b555928a09e7283c3",
+      "source_path": "shoe_layers/M-SHOE-019/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-019",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-019/adult/front.png",
+      "sha256": "3ff32e0cfcaa73dbf87f7c8c55ba42abf2a66cfde80087a3881167eb6d5be1ca",
+      "source_path": "shoe_layers/M-SHOE-019/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-019",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-019/adult/back.png",
+      "sha256": "c7de3ad1e01e32c1d4dcfc1841d50b181a50b7c1106e2c7b11369c26992b3e86",
+      "source_path": "shoe_layers/M-SHOE-019/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-019",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-019/middle_aged/front.png",
+      "sha256": "acc5253aaa6b5f9c2fa0d448ed3a45d126eab448d8966bbefbf97e7cb2778560",
+      "source_path": "shoe_layers/M-SHOE-019/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-019",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-019/middle_aged/back.png",
+      "sha256": "14b4177d3427d9855f2e97df10cbd861ff46d58f0bf4ee2d572edd6507d39cbc",
+      "source_path": "shoe_layers/M-SHOE-019/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-019",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-019/elder/front.png",
+      "sha256": "b9c4dde82b95635d608a208324d3ce3ecfeac384e5120808a0430f6b0e1ea3eb",
+      "source_path": "shoe_layers/M-SHOE-019/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-019",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-019/elder/back.png",
+      "sha256": "f1f6518a0e45e4186521a56e7821034149f5d237c6e31198343ca36892ff2793",
+      "source_path": "shoe_layers/M-SHOE-019/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-020",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-020/teen/front.png",
+      "sha256": "e7de62273b9a5733e10975ccb933c717290d560f2dc890796919115b3b04ec1d",
+      "source_path": "shoe_layers/M-SHOE-020/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-020",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-020/teen/back.png",
+      "sha256": "de90bd0ebca8ebf94e3828cc44201e3fb48925d51c38e6552b9abc3601a2306e",
+      "source_path": "shoe_layers/M-SHOE-020/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-020",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-020/adult/front.png",
+      "sha256": "2bd5a90b31338a9d65733b9387fa178531121428eb769815c2933ab691a3b71a",
+      "source_path": "shoe_layers/M-SHOE-020/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-020",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-020/adult/back.png",
+      "sha256": "b151e563c218b3de3925d8a362ff740e4f1ee2cdae1389df70994b53653c26ab",
+      "source_path": "shoe_layers/M-SHOE-020/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-020",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-020/middle_aged/front.png",
+      "sha256": "20f29ce6543918a81f5e0df89685df7a9f8c8cdf6ac379ba018435ec63776504",
+      "source_path": "shoe_layers/M-SHOE-020/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-020",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-020/middle_aged/back.png",
+      "sha256": "9c6fe4141f9d58cc4e28a4d48e171f7922f574e150349cafb3cf36e3b5308d9a",
+      "source_path": "shoe_layers/M-SHOE-020/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-020",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-020/elder/front.png",
+      "sha256": "43316c7da877f96fe2cd6bf61c736ed5b51197ee190250aa8e1ec4972b864592",
+      "source_path": "shoe_layers/M-SHOE-020/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-020",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-020/elder/back.png",
+      "sha256": "d7447dbde5b91e97090ce920535d3bd359a115f6b244e0314c2c79f07ac07a9e",
+      "source_path": "shoe_layers/M-SHOE-020/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-021",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-021/teen/front.png",
+      "sha256": "338add5fdc81fe38a22142c3597e5a316c45fed61e8ee5569ba51b4469604c83",
+      "source_path": "shoe_layers/M-SHOE-021/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-021",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-021/teen/back.png",
+      "sha256": "2bf9df04d5696f0afafb92cc7fd9b39bf116d1c518205a9c111a975c38135888",
+      "source_path": "shoe_layers/M-SHOE-021/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-021",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-021/adult/front.png",
+      "sha256": "2405a9a7a6d4b40e4ed1ee1866fd2bc838383061fb29c9d239f5dca34c0d9bf8",
+      "source_path": "shoe_layers/M-SHOE-021/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-021",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-021/adult/back.png",
+      "sha256": "a92f5b171a40098f264680ccbcc84cec2ead86ae3dac74d0bcea673ed738c516",
+      "source_path": "shoe_layers/M-SHOE-021/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-021",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-021/middle_aged/front.png",
+      "sha256": "fd43d138aa2142cb8eb1ff95f6dcef22bf993e2b554e073885a0d9fcc2394f42",
+      "source_path": "shoe_layers/M-SHOE-021/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-021",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-021/middle_aged/back.png",
+      "sha256": "fdedb9a457f0a1695276a4ee31838f303ae50842c3ecd527d03468e75ae9ee04",
+      "source_path": "shoe_layers/M-SHOE-021/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-021",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-021/elder/front.png",
+      "sha256": "77c7cd8e4a9b7ea1c74d70e8302c34ff8ccaa9739955686df535fd172762ca1b",
+      "source_path": "shoe_layers/M-SHOE-021/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-021",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-021/elder/back.png",
+      "sha256": "af55d391892cd32a147f74187a8dfa4a2b4402868de0c6afa9a84f5728d4c834",
+      "source_path": "shoe_layers/M-SHOE-021/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-022",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-022/teen/front.png",
+      "sha256": "e1ad07a4bf5d441e4981198c3be950265caf94a745d4072e49349abc23d10937",
+      "source_path": "shoe_layers/M-SHOE-022/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-022",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-022/teen/back.png",
+      "sha256": "0c255046eaa732bef6d0e613c031f34698ad91288c44422dbede6526e2218678",
+      "source_path": "shoe_layers/M-SHOE-022/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-022",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-022/adult/front.png",
+      "sha256": "620391406257c7c32e46d698799bdf3941a1d7d2b37c0873c55a2e7da80eb845",
+      "source_path": "shoe_layers/M-SHOE-022/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-022",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-022/adult/back.png",
+      "sha256": "99929690a168c451b1a61339a08631c32a8f33174892035f3c641a2598d26fc2",
+      "source_path": "shoe_layers/M-SHOE-022/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-022",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-022/middle_aged/front.png",
+      "sha256": "c2ca5d3b25872906d2df03ee6ba9f27932852c669a7112e9f1a92c3c47046de2",
+      "source_path": "shoe_layers/M-SHOE-022/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-022",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-022/middle_aged/back.png",
+      "sha256": "91100f188cb54abb61636165732d5e604e14cee1f05ef8ead95068febd1fa375",
+      "source_path": "shoe_layers/M-SHOE-022/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-022",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-022/elder/front.png",
+      "sha256": "5b99c60ff23e2cf629c806996f6b0232c237956cd53c5801116b95352e73c4d6",
+      "source_path": "shoe_layers/M-SHOE-022/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-022",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-022/elder/back.png",
+      "sha256": "f7cbc7715757383f37968c162faf208e4be31712132e1938a6d49774ba30d8fc",
+      "source_path": "shoe_layers/M-SHOE-022/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-023",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-023/teen/front.png",
+      "sha256": "ebafa84832b37600c86863882403eac8058c3e7773c20a31f2fa8878ee9a7541",
+      "source_path": "shoe_layers/M-SHOE-023/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-023",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-023/teen/back.png",
+      "sha256": "df581036072ae14a94d8d96187f7d90098927e07a44d27006d73f54d17409a83",
+      "source_path": "shoe_layers/M-SHOE-023/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-023",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-023/adult/front.png",
+      "sha256": "45fc18ae63ba94191ad6205a7384821b99360c9d1effbcb549c50d3072a8c9e5",
+      "source_path": "shoe_layers/M-SHOE-023/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-023",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-023/adult/back.png",
+      "sha256": "60939792a10baeb7b3ff591dfe5d7d8552ca58cdf60b6e1b94cb27ba9712fc93",
+      "source_path": "shoe_layers/M-SHOE-023/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-023",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-023/middle_aged/front.png",
+      "sha256": "403c5d31d77efbbb71420f4cbb979e04e817ff6c9da6c2652546e878f16d529e",
+      "source_path": "shoe_layers/M-SHOE-023/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-023",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-023/middle_aged/back.png",
+      "sha256": "2ffa42367d9e5f71ff7e0fd5196ecb6743c688aad50cce1af5469c89658a2534",
+      "source_path": "shoe_layers/M-SHOE-023/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-023",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-023/elder/front.png",
+      "sha256": "c63520a5bf50673ce1ffd42c6d83fea42c531db0f691a6f6543383a313f8f8c3",
+      "source_path": "shoe_layers/M-SHOE-023/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-023",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-023/elder/back.png",
+      "sha256": "94339053d6b5221408898db1514c47956bfb951413cdb7357eb067e747e8ae97",
+      "source_path": "shoe_layers/M-SHOE-023/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-024",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-024/teen/front.png",
+      "sha256": "e06ff5d3d477872e6acdd898fb6ed8787e8d75ecbead91acdd572232e476cef8",
+      "source_path": "shoe_layers/M-SHOE-024/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-024",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-024/teen/back.png",
+      "sha256": "cf3de019c1f18ca8a0a98a22f35714e0ea04d29b14f4b723b0ec385209ce620f",
+      "source_path": "shoe_layers/M-SHOE-024/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-024",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-024/adult/front.png",
+      "sha256": "6689e065b4114441fd2f364053ed1229c4dd3f5f8159233732bf45591378002b",
+      "source_path": "shoe_layers/M-SHOE-024/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-024",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-024/adult/back.png",
+      "sha256": "995b8ed4e881135018c33d64332481a493d6c07935139444e8ab16b0558d34ae",
+      "source_path": "shoe_layers/M-SHOE-024/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-024",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-024/middle_aged/front.png",
+      "sha256": "b59a09f7d2a47d0f825679ceef728eafd2a86133533ea6ed3a3183b94627911b",
+      "source_path": "shoe_layers/M-SHOE-024/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-024",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-024/middle_aged/back.png",
+      "sha256": "2c0566ea90ae51abcaa07485a7729492dcbf64a5733e65c7cbb7c10037ea45a4",
+      "source_path": "shoe_layers/M-SHOE-024/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-024",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-024/elder/front.png",
+      "sha256": "f8ff9cc0752b3a5880b5e01796c170b86299b4fc71e37c0dc89cbcfd81821233",
+      "source_path": "shoe_layers/M-SHOE-024/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-024",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-024/elder/back.png",
+      "sha256": "271b6e622def48ef83a7e0a1dd9d57528498ec682f1101d2152d79bff2bbbc09",
+      "source_path": "shoe_layers/M-SHOE-024/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-025",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-025/teen/front.png",
+      "sha256": "27ed8c4ae92e5ac37e7486a80d25eb74f2d43f9dfd250e9ca145c2fdfc1a7c3e",
+      "source_path": "shoe_layers/M-SHOE-025/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-025",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-025/teen/back.png",
+      "sha256": "c5b8d500f6b8faec2483114853bdf159ded4dd3b91f02ada3e7988a4104ef0bf",
+      "source_path": "shoe_layers/M-SHOE-025/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-025",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-025/adult/front.png",
+      "sha256": "219ee71d492c85e27d9548d12381a53ac4c3392c16af991241780af62fd8ef8b",
+      "source_path": "shoe_layers/M-SHOE-025/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-025",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-025/adult/back.png",
+      "sha256": "0af0dc87ceb10aa6f948a87eaf49c2487450a88fe20a755b06d4e4e090dda8cd",
+      "source_path": "shoe_layers/M-SHOE-025/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-025",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-025/middle_aged/front.png",
+      "sha256": "27f3ff812446f08648d457496517b1e0cc880fce476956805aebeff6c58b54b7",
+      "source_path": "shoe_layers/M-SHOE-025/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-025",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-025/middle_aged/back.png",
+      "sha256": "a15b624145522b288730825d86933900507d6d46192835a5389d8bef91c2453e",
+      "source_path": "shoe_layers/M-SHOE-025/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-025",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-025/elder/front.png",
+      "sha256": "5fc2c51555544ffb5efd0c50aa80cd99b9aa77b2d057c00e922119610b32c5fc",
+      "source_path": "shoe_layers/M-SHOE-025/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-025",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-025/elder/back.png",
+      "sha256": "bdec65ceac2349598899bbffbad6d93cc3745307e3fb2a3c59a71c714f6bcfd1",
+      "source_path": "shoe_layers/M-SHOE-025/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-026",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-026/teen/front.png",
+      "sha256": "a5d2d785ffe7e8dfda9516544a96b2b073514187d8fe38cb7fbba75368142890",
+      "source_path": "shoe_layers/M-SHOE-026/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-026",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-026/teen/back.png",
+      "sha256": "24e2cc88a18c2f7519a7e005e3defa6a06d27168f40bbbbe3847570c7921d3f6",
+      "source_path": "shoe_layers/M-SHOE-026/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-026",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-026/adult/front.png",
+      "sha256": "832393807ec6948db48c0d465613df195976c2b5a44a3b28f63da220de0a0a14",
+      "source_path": "shoe_layers/M-SHOE-026/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-026",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-026/adult/back.png",
+      "sha256": "a307c15b411d6f958626c9c200a41a7d33917052a3621641a1667f89270578a1",
+      "source_path": "shoe_layers/M-SHOE-026/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-026",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-026/middle_aged/front.png",
+      "sha256": "b30468bee6b4af5b4792a4fc9e9c0675781e2802caf34fd8da5621c3d8184ea3",
+      "source_path": "shoe_layers/M-SHOE-026/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-026",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-026/middle_aged/back.png",
+      "sha256": "909fbe7464a4a8c2aa124eca24fe982f18fc04e515615aaf1b9e95bd0e590bea",
+      "source_path": "shoe_layers/M-SHOE-026/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-026",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-026/elder/front.png",
+      "sha256": "89c2f575c23f22c93fdc56c1f650c8422f8542641590d86292944cdea0aaadea",
+      "source_path": "shoe_layers/M-SHOE-026/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-026",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-026/elder/back.png",
+      "sha256": "888945d9f2b69b6ed2e4c7ce19e400b3798bea5c3b057607b8ae2b94c1e4db91",
+      "source_path": "shoe_layers/M-SHOE-026/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-027",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-027/teen/front.png",
+      "sha256": "089d2a3504c71f90024346440a6ca2ffc0b13d47291301ed97662dc0b538eb7a",
+      "source_path": "shoe_layers/M-SHOE-027/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-027",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-027/teen/back.png",
+      "sha256": "ea1fffa8c831ac4ed78f098407411e675b517c93a0e07390789991f37c26debf",
+      "source_path": "shoe_layers/M-SHOE-027/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-027",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-027/adult/front.png",
+      "sha256": "7719b4f37ff6e517161ee21ebe73e514b304116ba86f6703cd0f68885d2a2f3f",
+      "source_path": "shoe_layers/M-SHOE-027/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-027",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-027/adult/back.png",
+      "sha256": "569a208f898154c433db88861e5c1c35089124311355b1404e60b1570bf2ba96",
+      "source_path": "shoe_layers/M-SHOE-027/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-027",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-027/middle_aged/front.png",
+      "sha256": "5dc1766cef21d387fa26d6ee104e9a145940528a6b6d948fc5610ad3ad06f412",
+      "source_path": "shoe_layers/M-SHOE-027/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-027",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-027/middle_aged/back.png",
+      "sha256": "560c95467bd04a78f9bb9ecb04704d9c2491b433279ff34e5b703ccf061d47e7",
+      "source_path": "shoe_layers/M-SHOE-027/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-027",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-027/elder/front.png",
+      "sha256": "b52c930d1265455073fbcd0409bbd093d22224a79e149265702055aa3c496231",
+      "source_path": "shoe_layers/M-SHOE-027/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-027",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-027/elder/back.png",
+      "sha256": "4e599be80af58030f84057c2fdac4f6a90271db47d42e849ba8e54d8f064172c",
+      "source_path": "shoe_layers/M-SHOE-027/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-028",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-028/teen/front.png",
+      "sha256": "5aafb1bfc74b8cec92f06c9e2827e69bc361fc0ce88d507f1179cbabb9e2571a",
+      "source_path": "shoe_layers/M-SHOE-028/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-028",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-028/teen/back.png",
+      "sha256": "a69b8659f8262a4e1618f56a17c37cf8bd6f49990aa2318c24eea02221f9d9cd",
+      "source_path": "shoe_layers/M-SHOE-028/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-028",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-028/adult/front.png",
+      "sha256": "6c46643722aa3559907ae3198f24a8b2abf015881b9e8d1ccefdc892fd143d8d",
+      "source_path": "shoe_layers/M-SHOE-028/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-028",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-028/adult/back.png",
+      "sha256": "ad58aab358345518428aeeb8cf7df41e0d4e1b19a88b2b5c0ec6726dfcfd3f71",
+      "source_path": "shoe_layers/M-SHOE-028/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-028",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-028/middle_aged/front.png",
+      "sha256": "c4bda273d76d0647e8e67c8d54062bd2b900bfb987f03d70ed54fbcc1770236a",
+      "source_path": "shoe_layers/M-SHOE-028/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-028",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-028/middle_aged/back.png",
+      "sha256": "3c594a02ca0094e2f8ff59ce1dea44183d39ae9333883d006997cb073b30a974",
+      "source_path": "shoe_layers/M-SHOE-028/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-028",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-028/elder/front.png",
+      "sha256": "3fa9f70f4fef789e282ae7841799f3b561a4ed3daa62641e0c45e8c770b13603",
+      "source_path": "shoe_layers/M-SHOE-028/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-028",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-028/elder/back.png",
+      "sha256": "bd6c74f39390af9ebb23519ae786cfae7e5e2da505ad9303ae35caeb95e0c9a4",
+      "source_path": "shoe_layers/M-SHOE-028/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-029",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-029/teen/front.png",
+      "sha256": "7fca026103e1ba188ee88c6541db532b67760a48fa9e94d0f00c04e27da068bc",
+      "source_path": "shoe_layers/M-SHOE-029/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-029",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-029/teen/back.png",
+      "sha256": "0d0cdd3d7fd375097c6a8d7cb547e9e2d67e01404885abae29dea16964c85b0a",
+      "source_path": "shoe_layers/M-SHOE-029/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-029",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-029/adult/front.png",
+      "sha256": "61b1756974411809a4bcc5d449aefa0035c6372f70b8e7fbd3da447f6107684a",
+      "source_path": "shoe_layers/M-SHOE-029/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-029",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-029/adult/back.png",
+      "sha256": "ba66daff81920efe200b16d97f7ffa9daeb1a38faadbf0c762df3d4f6fb47270",
+      "source_path": "shoe_layers/M-SHOE-029/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-029",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-029/middle_aged/front.png",
+      "sha256": "3263b25c987c8e667fef93a85a768fe54ad3a71746453f37eb704caa8480c39c",
+      "source_path": "shoe_layers/M-SHOE-029/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-029",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-029/middle_aged/back.png",
+      "sha256": "d9ea8fcd98d56f25a8be2e161aa6e53a5f9ffc21fad5a5f04b74a0df16519dfb",
+      "source_path": "shoe_layers/M-SHOE-029/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-029",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-029/elder/front.png",
+      "sha256": "ed2a42f0b5aeb47353bc306727b8362cd27565a36c0675ec4f8767366d008164",
+      "source_path": "shoe_layers/M-SHOE-029/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-029",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-029/elder/back.png",
+      "sha256": "19d87fed3f568f016fdc596bbcd526c625e23dec7e4e26aa081a99eb1e594e85",
+      "source_path": "shoe_layers/M-SHOE-029/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-030",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-030/teen/front.png",
+      "sha256": "b55a2f48e9194838f24b23f05c0d57e8d424c657fc9e03f0d297866ae4b78f4e",
+      "source_path": "shoe_layers/M-SHOE-030/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-030",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-030/teen/back.png",
+      "sha256": "ed4a47bb8f7654bc76acef2024e3b514b9569a8219752fa2326c68d8dc684342",
+      "source_path": "shoe_layers/M-SHOE-030/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-030",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-030/adult/front.png",
+      "sha256": "4c30e4594fe45dc3fe01a4d8c53180638c5091f58e3b232d9ede443379ea9478",
+      "source_path": "shoe_layers/M-SHOE-030/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-030",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-030/adult/back.png",
+      "sha256": "dffde8333ec886ecbae5c2d04432a721c3e62ac6728bed61903eb26ab2b90dd4",
+      "source_path": "shoe_layers/M-SHOE-030/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-030",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-030/middle_aged/front.png",
+      "sha256": "f2500cc1bdaf9abc91538c8f1908c27948794736473a5cafb477ff41380a830d",
+      "source_path": "shoe_layers/M-SHOE-030/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-030",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-030/middle_aged/back.png",
+      "sha256": "35d9ce9a0872de4931479569c2d7107d0d4d510cf8f10028931d20f2249bff2f",
+      "source_path": "shoe_layers/M-SHOE-030/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-030",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-030/elder/front.png",
+      "sha256": "052512c46d6bfc0e252c639b58b07eeb8498e23bf6fc37e1117a90f1814e3b3b",
+      "source_path": "shoe_layers/M-SHOE-030/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-030",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-030/elder/back.png",
+      "sha256": "d84300041fde88a8597b95274ab2f72fc21a288e958cdf4684741330671c76e5",
+      "source_path": "shoe_layers/M-SHOE-030/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-031",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-031/teen/front.png",
+      "sha256": "d3ea2283d43c6502f341201de97b03fdc43cf989b1abb8d632c1a602a12a1bb9",
+      "source_path": "shoe_layers/M-SHOE-031/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-031",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-031/teen/back.png",
+      "sha256": "966ac81d13dec4c9d03b2eb5b219c0c477d195c0cfd3f57902afbf0baf3cac44",
+      "source_path": "shoe_layers/M-SHOE-031/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-031",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-031/adult/front.png",
+      "sha256": "482be30e968d25cd9e4d9488df76fe7eb87db98f52e78f51a8ea3195dd847b3f",
+      "source_path": "shoe_layers/M-SHOE-031/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-031",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-031/adult/back.png",
+      "sha256": "93d46bb23cf6914a63a34207646801b0ee288aedb6653372670a47512878b9e2",
+      "source_path": "shoe_layers/M-SHOE-031/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-031",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-031/middle_aged/front.png",
+      "sha256": "6d94e0389f33cb610edc44647dc0e127e1912e5d9d2f13bc8089d4f6fc2c7091",
+      "source_path": "shoe_layers/M-SHOE-031/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-031",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-031/middle_aged/back.png",
+      "sha256": "5feb2b0e5badd3abf8d63fe41b218c53856859e0718254e7beb942b09873ecb9",
+      "source_path": "shoe_layers/M-SHOE-031/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-031",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-031/elder/front.png",
+      "sha256": "64a658806b0b8f8158af898d1f06d979f8dfd23cf71e1c94300174d888353705",
+      "source_path": "shoe_layers/M-SHOE-031/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-031",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-031/elder/back.png",
+      "sha256": "f6e1f016d1acab5c30096aeabf44a4c13cd68f23bf4b2e2f8a0b93c6654483e8",
+      "source_path": "shoe_layers/M-SHOE-031/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-032",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-032/teen/front.png",
+      "sha256": "1dc5af8e49b342f894bbd4752f5132e4c607803e4d786e7eb35c4dc5dcc5b451",
+      "source_path": "shoe_layers/M-SHOE-032/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-032",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-032/teen/back.png",
+      "sha256": "6ab8b24d3b6afec745b37a15a2636a1260f19fbdbe667fee67e73ac04411b0b1",
+      "source_path": "shoe_layers/M-SHOE-032/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-032",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-032/adult/front.png",
+      "sha256": "89c5a368eca968bf79fcf36e1927549a784490a2acf504a8fb28e3cb4eb93860",
+      "source_path": "shoe_layers/M-SHOE-032/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-032",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-032/adult/back.png",
+      "sha256": "9bd9bde7bd28927628b05a9fa307cf727664b60517ac3a4c32b20deb0100a74b",
+      "source_path": "shoe_layers/M-SHOE-032/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-032",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-032/middle_aged/front.png",
+      "sha256": "0ffac3a582efe7ca1c02c64dc2abb1420acfe42c0ffacd8381f6267c31f5f283",
+      "source_path": "shoe_layers/M-SHOE-032/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-032",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-032/middle_aged/back.png",
+      "sha256": "b0816b62dacac6a6a7731e23b4bab58298c5c2e89b7054938e2c7636a5673dfc",
+      "source_path": "shoe_layers/M-SHOE-032/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-032",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-032/elder/front.png",
+      "sha256": "35dc1872160d30ff2a7f650b5038a0230185f4f668ff4262113615cc0702f7b8",
+      "source_path": "shoe_layers/M-SHOE-032/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-032",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-032/elder/back.png",
+      "sha256": "f49b2784a2117a5575944b5c656f96c8757c2e83246c1725b032d1057f5c4ccd",
+      "source_path": "shoe_layers/M-SHOE-032/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-033",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-033/teen/front.png",
+      "sha256": "b0096366962c41fd67e09dd12287f856f07648ed632cc7edb85244ef63d1c97d",
+      "source_path": "shoe_layers/M-SHOE-033/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-033",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-033/teen/back.png",
+      "sha256": "ca25106c89097e3751638f659e117d22fe5058a72b08cef8b40f42aa79b06d85",
+      "source_path": "shoe_layers/M-SHOE-033/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-033",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-033/adult/front.png",
+      "sha256": "f5c59a155bc3542d1c156bbed1610c1a57ca05302e9f6504ab59c60e0c7b83bf",
+      "source_path": "shoe_layers/M-SHOE-033/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-033",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-033/adult/back.png",
+      "sha256": "f4ee84d616972eabee8702b78478aee502c7350a27e5e65a1407d0acea7fbef4",
+      "source_path": "shoe_layers/M-SHOE-033/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-033",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-033/middle_aged/front.png",
+      "sha256": "caf00bf9362f05548a4bf2ea2248c97765b746c13d96a222eb12df5a989f3923",
+      "source_path": "shoe_layers/M-SHOE-033/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-033",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-033/middle_aged/back.png",
+      "sha256": "f0bef136b0cfcbcaf74acf8871851e3a3cb942c14cdabb89912b278c7c23edb2",
+      "source_path": "shoe_layers/M-SHOE-033/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-033",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-033/elder/front.png",
+      "sha256": "1b2c262ca0849daa948228e7a562fd1a6ea8b301b3d486ac353c893e00571e13",
+      "source_path": "shoe_layers/M-SHOE-033/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-033",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-033/elder/back.png",
+      "sha256": "e3962de503fd0a95fbb52e172b548ddb8e30fc6538154e0cf05d4f5d5df6eeda",
+      "source_path": "shoe_layers/M-SHOE-033/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-034",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-034/teen/front.png",
+      "sha256": "3600dcc149a23d8514da97d9335842ca8349da8d654faa71a0a22a05b0649397",
+      "source_path": "shoe_layers/M-SHOE-034/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-034",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-034/teen/back.png",
+      "sha256": "e79bd8b7eb9ade363d11cf5319f935d754535d08d1aad233409acd6c9d3d4d57",
+      "source_path": "shoe_layers/M-SHOE-034/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-034",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-034/adult/front.png",
+      "sha256": "1ff3381fbc4046c0fdca5d817111e0980d233a5d22f8f5089f065848881ad3f2",
+      "source_path": "shoe_layers/M-SHOE-034/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-034",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-034/adult/back.png",
+      "sha256": "27ed942bd9899195471b720b6a47655893aa462eb835bcf6f2c29a15b11e236b",
+      "source_path": "shoe_layers/M-SHOE-034/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-034",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-034/middle_aged/front.png",
+      "sha256": "131ac850792ad4b21c25521d02ee8da38aa66fb0e4238fe5bf13699836771f89",
+      "source_path": "shoe_layers/M-SHOE-034/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-034",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-034/middle_aged/back.png",
+      "sha256": "5277099436d278ae0cac36a5a371acc26edb5eed61cc788f2b3196a5fc4558d1",
+      "source_path": "shoe_layers/M-SHOE-034/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-034",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-034/elder/front.png",
+      "sha256": "e3afc4a19116bf512e1b05c5214deaad64dbd0dbe64d3aabc145d0e4f71de426",
+      "source_path": "shoe_layers/M-SHOE-034/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-034",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-034/elder/back.png",
+      "sha256": "d90b6170a19b5e71bb95030e19a05ab911753b7e2d4d06bc414981be43598acf",
+      "source_path": "shoe_layers/M-SHOE-034/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-035",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-035/teen/front.png",
+      "sha256": "0442822cceba395bad28fd3f676d1d205fe5bdd001207821481c73c2903acd80",
+      "source_path": "shoe_layers/M-SHOE-035/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-035",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-035/teen/back.png",
+      "sha256": "8b95b372ce3b1ef264010d710f2a5cfc7d79524edb0f29fb75607ecd3aa1a8ca",
+      "source_path": "shoe_layers/M-SHOE-035/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-035",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-035/adult/front.png",
+      "sha256": "3e5caa6fb0f40c5de64790e916c7e2609a5f79d3aaf52a4a37003df8ca83aa3d",
+      "source_path": "shoe_layers/M-SHOE-035/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-035",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-035/adult/back.png",
+      "sha256": "62d0f65a82f1a3752f7d8ecd0ca96edd645516dcbb6fefbf7bf0ba4091947bad",
+      "source_path": "shoe_layers/M-SHOE-035/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-035",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-035/middle_aged/front.png",
+      "sha256": "fbec56e3460fc6995facfc95040e288824e53eca9ff475b574a0fe3e7efa762c",
+      "source_path": "shoe_layers/M-SHOE-035/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-035",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-035/middle_aged/back.png",
+      "sha256": "1050f181147c34bf0f343fa212e66494cbb5cb0207e25e6fa5cf67306b4d673e",
+      "source_path": "shoe_layers/M-SHOE-035/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-035",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-035/elder/front.png",
+      "sha256": "9bca5312ffca078fcd6eb7fb9fe19fd7844ee97e512147e3d791e678f5f2c549",
+      "source_path": "shoe_layers/M-SHOE-035/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-035",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-035/elder/back.png",
+      "sha256": "318afedf6d219f48351e831b58ff563b4f106e292462f0b1b2b5cb8ff2583ae4",
+      "source_path": "shoe_layers/M-SHOE-035/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-036",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-036/teen/front.png",
+      "sha256": "0dcc1268e72eda520870601d5b443f56f6074d8b1e808eb67c0519fc02d98a0e",
+      "source_path": "shoe_layers/M-SHOE-036/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-036",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-036/teen/back.png",
+      "sha256": "a5f18c09b54874ebf6b62cf12d81a19d3080786bf949211478fc0c9f2e017fe2",
+      "source_path": "shoe_layers/M-SHOE-036/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-036",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-036/adult/front.png",
+      "sha256": "4185bd067bc62d67db06f3eda9f78a86c319fe95ace29ba84bf923be1446cd04",
+      "source_path": "shoe_layers/M-SHOE-036/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-036",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-036/adult/back.png",
+      "sha256": "100111d0c7639060836398295bea9cb0b4b0a5e5d47d312b9869ca79b007229c",
+      "source_path": "shoe_layers/M-SHOE-036/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-036",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-036/middle_aged/front.png",
+      "sha256": "6b15fe0c730594636525d63a724ef61e3d6e67891199d4bc87a51daca9aed974",
+      "source_path": "shoe_layers/M-SHOE-036/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-036",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-036/middle_aged/back.png",
+      "sha256": "b0aa8eeb95c71e3b0b86129e7bc418c0a2528ce23cc31ac3b234ddb2fba4fe84",
+      "source_path": "shoe_layers/M-SHOE-036/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-036",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-036/elder/front.png",
+      "sha256": "a30b0b5e834d33c1e877cc60ff18086528b8237ff9eb603dc8aba502c9f563bc",
+      "source_path": "shoe_layers/M-SHOE-036/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-036",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-036/elder/back.png",
+      "sha256": "287190da60572b011e165eccec82626cd61aa0dfef46936b92d16e48fdec6dfe",
+      "source_path": "shoe_layers/M-SHOE-036/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-037",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-037/teen/front.png",
+      "sha256": "929bcd6df8113fecb66dc9268a62c4968368bf56f233a9a4512e1939be8003b3",
+      "source_path": "shoe_layers/M-SHOE-037/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-037",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-037/teen/back.png",
+      "sha256": "b4e936700ecbb825c5117641e429fb8b3492490069c84807f959830fd6671c68",
+      "source_path": "shoe_layers/M-SHOE-037/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-037",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-037/adult/front.png",
+      "sha256": "9cf1431ce9667bad5fa462e609b9e631378d27eef82668165704d4cdb276e75f",
+      "source_path": "shoe_layers/M-SHOE-037/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-037",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-037/adult/back.png",
+      "sha256": "755ddc93feb71b916defded7bca20d860a0f07d3216840575d6aa46ecd459cd6",
+      "source_path": "shoe_layers/M-SHOE-037/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-037",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-037/middle_aged/front.png",
+      "sha256": "a20bfc90630e4179d7ee1c26d11c884662d54437014fcfe2acc8703e925826dc",
+      "source_path": "shoe_layers/M-SHOE-037/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-037",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-037/middle_aged/back.png",
+      "sha256": "7de700408f68fe9a5f50c411ff47be7815f71e6d78c9fc67643edd0a07d214db",
+      "source_path": "shoe_layers/M-SHOE-037/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-037",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-037/elder/front.png",
+      "sha256": "5ee2cbc80b7e69a3ab6be7afff4d85fa95609cd5bb278a681deb4e62e389b3a4",
+      "source_path": "shoe_layers/M-SHOE-037/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-037",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-037/elder/back.png",
+      "sha256": "b9b36c2870c63f3d9f565c2d4abfe5d3743faaad0a4e5a35d16d1164eeaa6d8d",
+      "source_path": "shoe_layers/M-SHOE-037/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-038",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-038/teen/front.png",
+      "sha256": "c8fb539928396bbad6af4e9fa6d5a540c2e655a404a331c41ca48a475553061b",
+      "source_path": "shoe_layers/M-SHOE-038/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-038",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-038/teen/back.png",
+      "sha256": "bc4eec0c33060c0224374baec54c2cbf34f00b34197b1dbff0a4edd6c65eadb1",
+      "source_path": "shoe_layers/M-SHOE-038/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-038",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-038/adult/front.png",
+      "sha256": "154b43b5956d820991f700a4922bc39ae6e267cef761a9af095ee99c9ae4d164",
+      "source_path": "shoe_layers/M-SHOE-038/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-038",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-038/adult/back.png",
+      "sha256": "dafa038fb57c0a4bcc207fab57417c1860a2abf573da388c82d87bfeb15fa448",
+      "source_path": "shoe_layers/M-SHOE-038/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-038",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-038/middle_aged/front.png",
+      "sha256": "3eb8038ebb3da632a617c991415e42f12e47fca45ae90de18b05b6cc69ee82eb",
+      "source_path": "shoe_layers/M-SHOE-038/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-038",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-038/middle_aged/back.png",
+      "sha256": "61a0fada518f56a2dd346e60afacadb951941cec4500aa723893fe94347a5fe8",
+      "source_path": "shoe_layers/M-SHOE-038/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-038",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-038/elder/front.png",
+      "sha256": "61a9f00b110b0d1026b85a24da5986dd36771f9bf2a2b37d5a12b146a9fb0e9b",
+      "source_path": "shoe_layers/M-SHOE-038/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-038",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-038/elder/back.png",
+      "sha256": "3489dac3d396297b02c1f6b9c84172035ab8841b83d2d7ca6e1323b330b3efe2",
+      "source_path": "shoe_layers/M-SHOE-038/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-039",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-039/teen/front.png",
+      "sha256": "557c61cfd2c7d78ad3d147e0e4b220e141fa534c0106ebd5d150bbfffecbc41d",
+      "source_path": "shoe_layers/M-SHOE-039/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-039",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-039/teen/back.png",
+      "sha256": "5c81e927994096482f88fa7e38c02ef571387bdb97c7169f3e1aa7ab6c3f7a2f",
+      "source_path": "shoe_layers/M-SHOE-039/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-039",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-039/adult/front.png",
+      "sha256": "f85988dfac2af6619c2c973dc9c40308a22fa181e0228b562c27b439e1b4aed2",
+      "source_path": "shoe_layers/M-SHOE-039/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-039",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-039/adult/back.png",
+      "sha256": "5c2ee50a01e58ca72ccb0b7514611d916e63f90589d334c7290687fda771a681",
+      "source_path": "shoe_layers/M-SHOE-039/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-039",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-039/middle_aged/front.png",
+      "sha256": "b2c48e5c991744229a3b36fc843b50716e9a04ee54bc2117c3e4250ca7762f77",
+      "source_path": "shoe_layers/M-SHOE-039/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-039",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-039/middle_aged/back.png",
+      "sha256": "92730f128f04f9af00ee8fbe27e13e3d84dd94f1a6c4004bf3ed3a15a0c17276",
+      "source_path": "shoe_layers/M-SHOE-039/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-039",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-039/elder/front.png",
+      "sha256": "51a7cc9fee0c11c456af95470e0016e73fe530be60b872b5daa1b107e1103775",
+      "source_path": "shoe_layers/M-SHOE-039/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-039",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-039/elder/back.png",
+      "sha256": "6baa68ae86e690d8aba2da65905b5add8224c38a5a627a37a994089b51d21ea0",
+      "source_path": "shoe_layers/M-SHOE-039/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-040",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-040/teen/front.png",
+      "sha256": "d158be73fe44b95bbc8983d4ac43d14ff9dc61a2c8e1152a3e102334f66be108",
+      "source_path": "shoe_layers/M-SHOE-040/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-040",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-040/teen/back.png",
+      "sha256": "f53555f0bc9ac58597ef31e4d2ed5e51e6bca96f841eca8b32a97a5144b63e2e",
+      "source_path": "shoe_layers/M-SHOE-040/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-040",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-040/adult/front.png",
+      "sha256": "3fe7c64d4cae599abdb3cb6e1f16157aea9107c97a638d4e4501b20ec78702e5",
+      "source_path": "shoe_layers/M-SHOE-040/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-040",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-040/adult/back.png",
+      "sha256": "bae7915153ac7e954fa78d933c0cb841f382e9fd552d52032a66f90936833504",
+      "source_path": "shoe_layers/M-SHOE-040/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-040",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-040/middle_aged/front.png",
+      "sha256": "42bcf6984f38a006f49e6d37a605ddcf65383cf899f271fae3ab14b087c31081",
+      "source_path": "shoe_layers/M-SHOE-040/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-040",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-040/middle_aged/back.png",
+      "sha256": "a391e061f6bcb367858939524a691f956f7893fdb67d525b95f3896834cc029b",
+      "source_path": "shoe_layers/M-SHOE-040/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-040",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-040/elder/front.png",
+      "sha256": "4449b394432d52c92b8c6bf1eab8bf344fb64e99ea91dcc71f550bd7ecaf2e2e",
+      "source_path": "shoe_layers/M-SHOE-040/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-040",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-040/elder/back.png",
+      "sha256": "f21c4948328bd969b077d0bbe6b20029c9ea26a8dbc01330577a61e7540d622a",
+      "source_path": "shoe_layers/M-SHOE-040/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-041",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-041/teen/front.png",
+      "sha256": "b9adbe923ed618fbf43d5d423664251cc4100fe4bffd1444d6ae82e13cf36e46",
+      "source_path": "shoe_layers/M-SHOE-041/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-041",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-041/teen/back.png",
+      "sha256": "8a74c96faa8b553195044319391ba71cdbed36f3ec96fa8e322c69a12b92bda0",
+      "source_path": "shoe_layers/M-SHOE-041/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-041",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-041/adult/front.png",
+      "sha256": "48b6a67f910b37873219ac63afb6ed7f8252d502bd61c51c458c058eba489734",
+      "source_path": "shoe_layers/M-SHOE-041/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-041",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-041/adult/back.png",
+      "sha256": "641de381b4713e89e08a9c29480f751c47e16d433c3f8b76c4ee435102afe6dd",
+      "source_path": "shoe_layers/M-SHOE-041/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-041",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-041/middle_aged/front.png",
+      "sha256": "b79ae5dd7f0ce6b631d204a74f7c3eef81e95a3eb281544960337f1c784f7521",
+      "source_path": "shoe_layers/M-SHOE-041/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-041",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-041/middle_aged/back.png",
+      "sha256": "202e07b363cd3cdc08ee4eb799038cbdbe6dd82df1de0412dcfa3f8fad19f080",
+      "source_path": "shoe_layers/M-SHOE-041/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-041",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-041/elder/front.png",
+      "sha256": "80f7315f54a38d7b16fccc730541584abec2246f86fe3dc4335a05d952572e4a",
+      "source_path": "shoe_layers/M-SHOE-041/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-041",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-041/elder/back.png",
+      "sha256": "7ae46418bf5bad51b39f41adc84eda1a279ded036f58c79f32f5b37779a57208",
+      "source_path": "shoe_layers/M-SHOE-041/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-042",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-042/teen/front.png",
+      "sha256": "c92ebd9b23288a7a5a705d26819435f6ba42a18602292727f65102677b2fe06a",
+      "source_path": "shoe_layers/M-SHOE-042/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-042",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-042/teen/back.png",
+      "sha256": "6bdd92e68e0497b579cc05c50636ae7ea55dbde8b9796233d277eb737d34b54a",
+      "source_path": "shoe_layers/M-SHOE-042/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-042",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-042/adult/front.png",
+      "sha256": "e5613273d0999699a201aaf3cf2de0e0a6b4e5514fcb5dda00afd143042b7403",
+      "source_path": "shoe_layers/M-SHOE-042/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-042",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-042/adult/back.png",
+      "sha256": "e962c4651bb4956301bed6b6e7754e48c0a8604b9cb06a2c8b254fd00f47b5bd",
+      "source_path": "shoe_layers/M-SHOE-042/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-042",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-042/middle_aged/front.png",
+      "sha256": "2880285ed9e4c1fcf373e2f092c0e62ba127e859a2be4876158738950d9ef8a0",
+      "source_path": "shoe_layers/M-SHOE-042/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-042",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-042/middle_aged/back.png",
+      "sha256": "8015c013fc7adb180e7bbc3c6011ddcedec3617b48f7409201768b89f901b642",
+      "source_path": "shoe_layers/M-SHOE-042/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-042",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-042/elder/front.png",
+      "sha256": "19b479fcaca5e32a1e43542aa5ab4e7796fd19fbd71a9f89c0544007ca74ef94",
+      "source_path": "shoe_layers/M-SHOE-042/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-042",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-042/elder/back.png",
+      "sha256": "404fe80f7499a68c28c377e713ffab76a1af32237883e34b9f37ed8abd3948e8",
+      "source_path": "shoe_layers/M-SHOE-042/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-043",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-043/teen/front.png",
+      "sha256": "ecd00dec1445e945294351e8f03ab8089bffae02cff5222edda2d397cb8c3382",
+      "source_path": "shoe_layers/M-SHOE-043/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-043",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-043/teen/back.png",
+      "sha256": "ca1a6ebd35573ece1c006ae536427caf0f8bc692077fd4501eac8ba6a52491ab",
+      "source_path": "shoe_layers/M-SHOE-043/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-043",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-043/adult/front.png",
+      "sha256": "884db60882672e4737de88aff074b05e5a6682ccd6701f9b8e2cc0c4474d5130",
+      "source_path": "shoe_layers/M-SHOE-043/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-043",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-043/adult/back.png",
+      "sha256": "8f1181c0e076fd2b4a4b7dc7c64fe5c2ace18ab38b735ed01f328be94f35c198",
+      "source_path": "shoe_layers/M-SHOE-043/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-043",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-043/middle_aged/front.png",
+      "sha256": "b1a72cd25dd1b83ed3fe85ee01bdfc2344c0dbd146feb616aceffb78bb5c6955",
+      "source_path": "shoe_layers/M-SHOE-043/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-043",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-043/middle_aged/back.png",
+      "sha256": "863e0ce9d3db88ee346c5a7360d52101454116bb588f945dfcb0301754443868",
+      "source_path": "shoe_layers/M-SHOE-043/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-043",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-043/elder/front.png",
+      "sha256": "470818a0eb404cb0bdb3e94e015760aa250ccd9e7541a1a4a839eda1f7184ab5",
+      "source_path": "shoe_layers/M-SHOE-043/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-043",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-043/elder/back.png",
+      "sha256": "a9f34a5ec7a7d12a37310cafe9f5822826732d37010ce3c3130308a958564db6",
+      "source_path": "shoe_layers/M-SHOE-043/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-044",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-044/teen/front.png",
+      "sha256": "efad132db439d90a18f4110f6aaa3bf865b0627370cf0b0e80ba62a7c4a5df38",
+      "source_path": "shoe_layers/M-SHOE-044/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-044",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-044/teen/back.png",
+      "sha256": "ea81408b1e66363ccc3cce4261a2b69b96d0ee733cc6b1f5e6da190ca49adcb5",
+      "source_path": "shoe_layers/M-SHOE-044/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-044",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-044/adult/front.png",
+      "sha256": "6784f3b498326a8f4f0ab77a6c462451b41141dbee959d3dde5ce4fc904c16cb",
+      "source_path": "shoe_layers/M-SHOE-044/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-044",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-044/adult/back.png",
+      "sha256": "8c7a29c7dfd62d505a840b4e3d78512307732ee462b56ab50bfb06eaf8281300",
+      "source_path": "shoe_layers/M-SHOE-044/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-044",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-044/middle_aged/front.png",
+      "sha256": "12986485f6dbac7cb91f8739dbc9ebc96955dbae829e0354620f561be897b181",
+      "source_path": "shoe_layers/M-SHOE-044/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-044",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-044/middle_aged/back.png",
+      "sha256": "2fc427e50b4fadbf36ac33ec69317779e6bc04c0275872052cb7ab52020355e8",
+      "source_path": "shoe_layers/M-SHOE-044/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-044",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-044/elder/front.png",
+      "sha256": "b68864393e6feaae019b656d4f914a24ca0efe7a2970829720b9ed8b17d0a815",
+      "source_path": "shoe_layers/M-SHOE-044/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-044",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-044/elder/back.png",
+      "sha256": "2f1e1a91f9a8e0a11d3ca4143646e25231844022df3f03b99dcffff522ad1b10",
+      "source_path": "shoe_layers/M-SHOE-044/elder/back.png"
+    },
+    {
+      "id": "M-SHOE-045",
+      "age": "teen",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-045/teen/front.png",
+      "sha256": "6e7bc0f8fb2a8785b9fa872db0b92c9e04f4329be7e7ce0de5fcec5d730bc62d",
+      "source_path": "shoe_layers/M-SHOE-045/teen/front.png"
+    },
+    {
+      "id": "M-SHOE-045",
+      "age": "teen",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-045/teen/back.png",
+      "sha256": "76fd30e5c9353d0b1becfc0c964824f39296ab988edf1a5d7a1ee162aa4337e9",
+      "source_path": "shoe_layers/M-SHOE-045/teen/back.png"
+    },
+    {
+      "id": "M-SHOE-045",
+      "age": "adult",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-045/adult/front.png",
+      "sha256": "ecf7904a08fdba9cb71aa2620dc7feabb1c97586cf3cae843bd410c140aff0b7",
+      "source_path": "shoe_layers/M-SHOE-045/adult/front.png"
+    },
+    {
+      "id": "M-SHOE-045",
+      "age": "adult",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-045/adult/back.png",
+      "sha256": "111aae310f2822a974e516a90468bb3946774cfc684db8870b69ec3be6008755",
+      "source_path": "shoe_layers/M-SHOE-045/adult/back.png"
+    },
+    {
+      "id": "M-SHOE-045",
+      "age": "middle_aged",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-045/middle_aged/front.png",
+      "sha256": "f044d87c96b918ae5960f7d5214b94747c50265b6ea7832f6191811d1fd5bbe0",
+      "source_path": "shoe_layers/M-SHOE-045/middle_aged/front.png"
+    },
+    {
+      "id": "M-SHOE-045",
+      "age": "middle_aged",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-045/middle_aged/back.png",
+      "sha256": "c32aeb23c9fc99b9924ab25651bac772e2d64125598e4d177b6753bd61846986",
+      "source_path": "shoe_layers/M-SHOE-045/middle_aged/back.png"
+    },
+    {
+      "id": "M-SHOE-045",
+      "age": "elder",
+      "view": "front",
+      "path": "assets/characters/male_footwear/M-SHOE-045/elder/front.png",
+      "sha256": "94a648e891ff81302fe2e94f0ad99bc416f3aceabdcaeb94a064fe055fc7d9e0",
+      "source_path": "shoe_layers/M-SHOE-045/elder/front.png"
+    },
+    {
+      "id": "M-SHOE-045",
+      "age": "elder",
+      "view": "back",
+      "path": "assets/characters/male_footwear/M-SHOE-045/elder/back.png",
+      "sha256": "6a3690006bda3853033926c349787c7e321ad1b486f74d9917230fbd5097bb99",
+      "source_path": "shoe_layers/M-SHOE-045/elder/back.png"
+    }
+  ]
+}

@@ -1,0 +1,2518 @@
+{
+  "world_pixel_scale": 4,
+  "objects": [
+    {
+      "id": "DRESSER_01",
+      "label": "COMPACT DRESSER",
+      "section": "BEDROOM",
+      "cell": [
+        0,
+        1
+      ],
+      "kind": "storage",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_01.png",
+          "rect": [
+            384,
+            576,
+            48,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -21,
+        -20,
+        42,
+        20
+      ],
+      "use": [
+        -35,
+        20
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -20
+        ],
+        "ExitPoint": [
+          -35,
+          40
+        ]
+      },
+      "origin": [
+        -24.0,
+        -84
+      ],
+      "visible_size": [
+        48,
+        72
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Optional low storage unit; keep shared chest unchanged",
+        "toddler": "Optional reachable toy storage"
+      },
+      "interactive": true,
+      "world_position": [
+        860,
+        2090
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "bedroom_action": "dresser",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "reach": "UsePoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "reach": "UsePoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "reach": "UsePoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "reach": "UsePoint",
+          "status": "pose_pending"
+        }
+      },
+      "drawer": [
+        4,
+        48,
+        40,
+        12
+      ],
+      "label_at": [
+        650,
+        2280
+      ]
+    },
+    {
+      "id": "NIGHTSTAND_01",
+      "label": "NIGHTSTAND / BEDSIDE TABLE",
+      "section": "BEDROOM",
+      "kind": "storage",
+      "cell": [
+        1,
+        1
+      ],
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_02_Revamped.png",
+          "rect": [
+            96,
+            240,
+            48,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -21,
+        -18,
+        42,
+        18
+      ],
+      "use": [
+        -35,
+        20
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -20
+        ],
+        "ReachPoint": [
+          0,
+          -34
+        ],
+        "ExitPoint": [
+          -35,
+          40
+        ]
+      },
+      "origin": [
+        -25.5,
+        -78
+      ],
+      "visible_size": [
+        45,
+        54
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        2180,
+        2090
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "bedroom_action": "dresser",
+      "drawer": [
+        6,
+        54,
+        36,
+        12
+      ],
+      "label_at": [
+        1970,
+        2280
+      ]
+    },
+    {
+      "id": "BOOKSHELF_01",
+      "label": "BOOKSHELF",
+      "section": "BEDROOM",
+      "cell": [
+        2,
+        1
+      ],
+      "kind": "storage",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Classroom_and_Library_01.png",
+          "rect": [
+            576,
+            192,
+            96,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -43,
+        -24,
+        86,
+        24
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -48
+        ]
+      },
+      "origin": [
+        -48.0,
+        -120
+      ],
+      "visible_size": [
+        96,
+        102
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Separate low book/toy shelf",
+        "toddler": "Separate low toy/book storage"
+      },
+      "interactive": true,
+      "world_position": [
+        3500,
+        2090
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "bedroom_action": "browse",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "reach": "UsePoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "reach": "UsePoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "reach": "UsePoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "reach": "UsePoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        3290,
+        2280
+      ]
+    },
+    {
+      "id": "WARDROBE_01",
+      "label": "WARDROBE / DRAWER UNIT",
+      "section": "BEDROOM",
+      "kind": "storage",
+      "cell": [
+        3,
+        1
+      ],
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_01.png",
+          "rect": [
+            576,
+            144,
+            192,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -91,
+        -27,
+        182,
+        27
+      ],
+      "use": [
+        48,
+        20
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -20
+        ],
+        "ReachPoint": [
+          0,
+          -34
+        ],
+        "ExitPoint": [
+          48,
+          40
+        ]
+      },
+      "origin": [
+        -96.0,
+        -135
+      ],
+      "visible_size": [
+        192,
+        114
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        4820,
+        2090
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child"
+      ],
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "bedroom_action": "dresser",
+      "drawer": [
+        146,
+        51,
+        40,
+        15
+      ],
+      "label_at": [
+        4610,
+        2280
+      ],
+      "review_open_door": [
+        3,
+        66,
+        21,
+        57
+      ]
+    },
+    {
+      "id": "DESK_01",
+      "label": "BEDROOM DESK",
+      "section": "BEDROOM",
+      "cell": [
+        0,
+        2
+      ],
+      "kind": "desk",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Classroom_and_Library_01.png",
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -40,
+        -25,
+        80,
+        25
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "DeskPoint": [
+          0,
+          -28
+        ]
+      },
+      "origin": [
+        -48.0,
+        -96
+      ],
+      "visible_size": [
+        84,
+        75
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Separate child desk paired with child chair",
+        "toddler": "Separate low activity table/chair if required"
+      },
+      "interactive": true,
+      "world_position": [
+        860,
+        3190
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "bedroom_action": "desk_link",
+      "test_ages": [
+        "child"
+      ],
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "use": "DeskPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "use": "DeskPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "use": "DeskPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "use": "DeskPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        500,
+        2750
+      ]
+    },
+    {
+      "id": "DESK_CHAIR_01",
+      "label": "DESK CHAIR",
+      "section": "BEDROOM",
+      "cell": [
+        0,
+        2
+      ],
+      "kind": "chair",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Classroom_and_Library_01.png",
+          "rect": [
+            0,
+            96,
+            48,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -19,
+        -15,
+        38,
+        15
+      ],
+      "use": [
+        38,
+        30
+      ],
+      "anchors": {
+        "SitPoint": [
+          0,
+          -40
+        ],
+        "ExitPoint": [
+          38,
+          46
+        ]
+      },
+      "origin": [
+        -24,
+        -84
+      ],
+      "visible_size": [
+        42,
+        69
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Separate child chair; climb/alignment for shared chair",
+        "toddler": "Separate high chair or toddler chair"
+      },
+      "interactive": true,
+      "world_position": [
+        860,
+        3330
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "label_offset": [
+        44,
+        117
+      ],
+      "bedroom_action": "desk_sit",
+      "test_ages": [
+        "child"
+      ],
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "sit": "SitPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "sit": "SitPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "sit": "SitPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "sit": "SitPoint",
+          "status": "pose_pending"
+        }
+      },
+      "chair_front": [
+        3,
+        27,
+        39,
+        33
+      ],
+      "label_at": [
+        1050,
+        3340
+      ],
+      "toddler_access": "restricted: shared desk/chair lacks suitable toddler support"
+    },
+    {
+      "id": "TOY_STORAGE_01",
+      "label": "TOY STORAGE / LOW CABINET",
+      "section": "BEDROOM",
+      "kind": "storage",
+      "cell": [
+        1,
+        2
+      ],
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_01.png",
+          "rect": [
+            564,
+            600,
+            168,
+            72
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -68,
+        -19,
+        136,
+        19
+      ],
+      "use": [
+        -35,
+        20
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -20
+        ],
+        "ReachPoint": [
+          0,
+          -34
+        ],
+        "ExitPoint": [
+          -35,
+          40
+        ]
+      },
+      "origin": [
+        -84.0,
+        -63
+      ],
+      "visible_size": [
+        144,
+        63
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        2180,
+        3190
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "bedroom_action": "toy_storage",
+      "drawer": [
+        18,
+        24,
+        40,
+        12
+      ],
+      "label_at": [
+        1970,
+        3380
+      ]
+    },
+    {
+      "id": "DRESSER_WIDE_01",
+      "label": "WIDE DRESSER",
+      "section": "BEDROOM",
+      "cell": [
+        3,
+        0
+      ],
+      "kind": "storage",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_02.png",
+          "rect": [
+            384,
+            306,
+            96,
+            78
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -42.0,
+        -18,
+        84,
+        18
+      ],
+      "use": [
+        -28,
+        20
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -48.0,
+        -78
+      ],
+      "visible_size": [
+        96,
+        78
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        4820,
+        990
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "dresser",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "drawer": [
+        9,
+        39,
+        34,
+        12
+      ],
+      "label_at": [
+        4610,
+        1180
+      ],
+      "review_open_drawers": [
+        [
+          6,
+          54,
+          39,
+          12
+        ],
+        [
+          48,
+          54,
+          39,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "DRESSER_LOW_01",
+      "label": "LOW DRAWER STORAGE",
+      "section": "BEDROOM",
+      "cell": [
+        0,
+        3
+      ],
+      "kind": "storage",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_01.png",
+          "rect": [
+            564,
+            600,
+            168,
+            72
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -78.0,
+        -18,
+        156,
+        18
+      ],
+      "use": [
+        -45,
+        20
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -84.0,
+        -72
+      ],
+      "visible_size": [
+        168,
+        72
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        860,
+        4290
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "dresser",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "drawer": [
+        63,
+        24,
+        40,
+        12
+      ],
+      "label_at": [
+        650,
+        4480
+      ],
+      "review_open_drawers": [
+        [
+          15,
+          42,
+          45,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "WARDROBE_CLOSET_01",
+      "label": "WARDROBE / CLOSET",
+      "section": "BEDROOM",
+      "cell": [
+        1,
+        3
+      ],
+      "kind": "storage",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_01.png",
+          "rect": [
+            384,
+            0,
+            96,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -42.0,
+        -18,
+        84,
+        18
+      ],
+      "use": [
+        -30,
+        25
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -48.0,
+        -144
+      ],
+      "visible_size": [
+        96,
+        144
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        2180,
+        4290
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "wardrobe",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "door_regions": [
+        [
+          12,
+          48,
+          30,
+          72
+        ],
+        [
+          45,
+          48,
+          30,
+          72
+        ]
+      ],
+      "label_at": [
+        1970,
+        4480
+      ]
+    },
+    {
+      "id": "BEDROOM_CHAIR_01",
+      "label": "BEDROOM CHAIR",
+      "section": "BEDROOM",
+      "cell": [
+        3,
+        2
+      ],
+      "kind": "chair",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Generic_01.png",
+          "rect": [
+            576,
+            192,
+            48,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -20,
+        -15,
+        40,
+        15
+      ],
+      "use": [
+        36,
+        30
+      ],
+      "anchors": {
+        "SitPoint": [
+          0,
+          -14
+        ],
+        "UsePoint": [
+          0,
+          -20
+        ]
+      },
+      "origin": [
+        -24,
+        -84
+      ],
+      "visible_size": [
+        96,
+        96
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        4820,
+        3190
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "sit",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        4610,
+        3380
+      ]
+    },
+    {
+      "id": "RUG_RECT_01",
+      "label": "RECTANGULAR RUG",
+      "section": "BEDROOM",
+      "cell": [
+        2,
+        2
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_02_Revamped.png",
+          "rect": [
+            0,
+            48,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -42.0,
+        -18,
+        84,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -48.0,
+        -96
+      ],
+      "visible_size": [
+        96,
+        96
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        3500,
+        3250
+      ],
+      "interactive": false,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "walk_over",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        3290,
+        3305
+      ]
+    },
+    {
+      "id": "RUG_ROUND_01",
+      "label": "ROUND RUG",
+      "section": "BEDROOM",
+      "cell": [
+        2,
+        3
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_01.png",
+          "rect": [
+            144,
+            192,
+            192,
+            192
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -90.0,
+        -18,
+        180,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -96.0,
+        -192
+      ],
+      "visible_size": [
+        192,
+        192
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        3500,
+        4290
+      ],
+      "interactive": false,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "walk_over",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        3290,
+        4345
+      ]
+    },
+    {
+      "id": "BEDSIDE_LAMP_01",
+      "label": "BEDSIDE LAMP",
+      "section": "BEDROOM",
+      "cell": [
+        1,
+        1
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_01.png",
+          "rect": [
+            384,
+            696,
+            48,
+            72
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -18.0,
+        -18,
+        36,
+        18
+      ],
+      "use": [
+        -46,
+        20
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ],
+        "ExitPoint": [
+          -46,
+          36
+        ]
+      },
+      "origin": [
+        -24.0,
+        -72
+      ],
+      "visible_size": [
+        48,
+        72
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        2180,
+        1948
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "lamp",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "glow_center": [
+        0,
+        -50
+      ],
+      "label_at": [
+        2350,
+        1800
+      ],
+      "interaction_depth_peer": "NIGHTSTAND_01"
+    },
+    {
+      "id": "FLOOR_LAMP_01",
+      "label": "FLOOR LAMP",
+      "section": "BEDROOM",
+      "cell": [
+        2,
+        2
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_01.png",
+          "rect": [
+            384,
+            312,
+            48,
+            120
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -18.0,
+        -18,
+        36,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -24.0,
+        -120
+      ],
+      "visible_size": [
+        48,
+        120
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        3030,
+        3130
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "lamp",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "glow_center": [
+        0,
+        -93
+      ],
+      "label_at": [
+        2820,
+        3185
+      ]
+    },
+    {
+      "id": "WALL_LIGHT_01",
+      "label": "WALL LIGHT",
+      "section": "BEDROOM",
+      "cell": [
+        2,
+        2
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_03_Revamped.png",
+          "rect": [
+            336,
+            432,
+            48,
+            48
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -18.0,
+        -18,
+        36,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -24.0,
+        -48
+      ],
+      "visible_size": [
+        48,
+        48
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        3870,
+        2810
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "lamp",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "glow_center": [
+        0,
+        -29
+      ],
+      "label_at": [
+        3810,
+        2880
+      ]
+    },
+    {
+      "id": "WALL_PICTURE_01",
+      "label": "FRAMED PICTURE",
+      "section": "BEDROOM",
+      "cell": [
+        2,
+        2
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Generic_01.png",
+          "rect": [
+            60,
+            24,
+            84,
+            60
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -36.0,
+        -18,
+        72,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -42.0,
+        -60
+      ],
+      "visible_size": [
+        84,
+        60
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        3280,
+        2880
+      ],
+      "interactive": false,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "static",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        3070,
+        2630
+      ]
+    },
+    {
+      "id": "WALL_GARLAND_01",
+      "label": "WALL GARLAND",
+      "section": "BEDROOM",
+      "cell": [
+        2,
+        2
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_02_Revamped.png",
+          "rect": [
+            576,
+            48,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -42.0,
+        -18,
+        84,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -48.0,
+        -96
+      ],
+      "visible_size": [
+        96,
+        96
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        3550,
+        2790
+      ],
+      "interactive": false,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "static",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        3440,
+        2470
+      ]
+    },
+    {
+      "id": "WALL_DECOR_01",
+      "label": "WALL PICTURES",
+      "section": "BEDROOM",
+      "cell": [
+        2,
+        2
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_01.png",
+          "rect": [
+            240,
+            384,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -42.0,
+        -18,
+        84,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -48.0,
+        -96
+      ],
+      "visible_size": [
+        96,
+        96
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        3690,
+        3100
+      ],
+      "interactive": false,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "static",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        3680,
+        3150
+      ]
+    },
+    {
+      "id": "MIRROR_01",
+      "label": "STANDING MIRROR",
+      "section": "BEDROOM",
+      "cell": [
+        3,
+        3
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Living_Room_01.png",
+          "rect": [
+            288,
+            480,
+            96,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -42.0,
+        -18,
+        84,
+        18
+      ],
+      "use": [
+        -32,
+        26
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -48.0,
+        -144
+      ],
+      "visible_size": [
+        96,
+        144
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        4380,
+        4290
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "mirror",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        4170,
+        4480
+      ]
+    },
+    {
+      "id": "ROOM_DIVIDER_01",
+      "label": "ROOM DIVIDER",
+      "section": "BEDROOM",
+      "cell": [
+        3,
+        3
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Japanese_Interiors_01.png",
+          "rect": [
+            528,
+            0,
+            144,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -68,
+        -12,
+        136,
+        12
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -72.0,
+        -96
+      ],
+      "visible_size": [
+        144,
+        96
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        4930,
+        4270
+      ],
+      "interactive": true,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "divider",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        4720,
+        4325
+      ]
+    },
+    {
+      "id": "TOY_TRAIN_01",
+      "label": "TOY TRAIN",
+      "section": "BEDROOM",
+      "cell": [
+        1,
+        3
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_02.png",
+          "rect": [
+            96,
+            432,
+            192,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -90.0,
+        -18,
+        180,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -96.0,
+        -96
+      ],
+      "visible_size": [
+        192,
+        96
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        2370,
+        3660
+      ],
+      "interactive": false,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "static",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        2160,
+        3715
+      ]
+    },
+    {
+      "id": "PLUSH_01",
+      "label": "PLUSH TOY",
+      "section": "BEDROOM",
+      "cell": [
+        1,
+        3
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_02.png",
+          "rect": [
+            288,
+            432,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -42.0,
+        -18,
+        84,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -48.0,
+        -96
+      ],
+      "visible_size": [
+        96,
+        96
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        1980,
+        3610
+      ],
+      "interactive": false,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "static",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        1770,
+        3665
+      ]
+    },
+    {
+      "id": "SMALL_TOYS_01",
+      "label": "SMALL TOYS",
+      "section": "BEDROOM",
+      "cell": [
+        1,
+        3
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_02.png",
+          "rect": [
+            576,
+            480,
+            192,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -90.0,
+        -18,
+        180,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -96.0,
+        -96
+      ],
+      "visible_size": [
+        192,
+        96
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        2180,
+        3900
+      ],
+      "interactive": false,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "static",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        1970,
+        3955
+      ]
+    },
+    {
+      "id": "DOLLHOUSE_01",
+      "label": "DOLLHOUSE TOY",
+      "section": "BEDROOM",
+      "cell": [
+        3,
+        2
+      ],
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bedroom_kid_02.png",
+          "rect": [
+            192,
+            0,
+            144,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -66.0,
+        -18,
+        132,
+        18
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "UsePoint": [
+          0,
+          -28
+        ],
+        "ReachPoint": [
+          0,
+          -40
+        ]
+      },
+      "origin": [
+        -72.0,
+        -96
+      ],
+      "visible_size": [
+        144,
+        96
+      ],
+      "pixel_scale": 1,
+      "world_position": [
+        4720,
+        2750
+      ],
+      "interactive": false,
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "static",
+      "future_age_anchors": {
+        "teen": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "adult": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "middle_aged": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        },
+        "elder": {
+          "entry": "StandPoint",
+          "exit": "ExitPoint",
+          "reach": "ReachPoint",
+          "status": "pose_pending"
+        }
+      },
+      "label_at": [
+        4510,
+        2805
+      ]
+    }
+  ]
+}

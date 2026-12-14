@@ -1,0 +1,1152 @@
+{
+  "world_pixel_scale": 4,
+  "objects": [
+    {
+      "id": "TOILET_01",
+      "label": "TOILET \u2014 Standard toilet",
+      "section": "BATHROOM",
+      "cell": [
+        0,
+        2
+      ],
+      "kind": "toilet",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_01.png",
+          "rect": [
+            480,
+            0,
+            48,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -19,
+        -54,
+        38,
+        54
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "StandPoint": [
+          0,
+          48
+        ],
+        "ExitPoint": [
+          0,
+          72
+        ],
+        "ChildUsePoint": [
+          0,
+          -11
+        ],
+        "ToddlerUsePoint": [
+          0,
+          -29
+        ],
+        "UsePoint": [
+          0,
+          -11
+        ],
+        "SitPoint": [
+          0,
+          -30
+        ]
+      },
+      "origin": [
+        -24.0,
+        -123
+      ],
+      "visible_size": [
+        42,
+        102
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Seat/reach aids if needed",
+        "toddler": "Reuse approved potty system"
+      },
+      "interactive": true,
+      "world_position": [
+        700,
+        1000
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "bathroom_action": "toilet",
+      "test_ages": [
+        "child"
+      ]
+    },
+    {
+      "id": "SINK_01",
+      "label": "SINK \u2014 Bathroom vanity",
+      "section": "BATHROOM",
+      "cell": [
+        1,
+        2
+      ],
+      "kind": "sink",
+      "layers": [
+        {
+          "sheet": "Animated_Objects/$Sink.png",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -43,
+        -24,
+        86,
+        24
+      ],
+      "use": [
+        0,
+        28
+      ],
+      "anchors": {
+        "StandPoint": [
+          0,
+          62
+        ],
+        "ExitPoint": [
+          0,
+          82
+        ],
+        "ChildUsePoint": [
+          0,
+          -26
+        ],
+        "ToddlerUsePoint": [
+          0,
+          -26
+        ],
+        "UsePoint": [
+          0,
+          -11
+        ],
+        "SitPoint": [
+          0,
+          -30
+        ],
+        "StoolPoint": [
+          0,
+          -26
+        ],
+        "SinkPoint": [
+          0,
+          -56
+        ],
+        "CabinetPoint": [
+          55,
+          40
+        ],
+        "CabinetExitPoint": [
+          55,
+          65
+        ]
+      },
+      "animation": {
+        "sheet": "Animated_Objects/$Sink.png",
+        "cell": [
+          96,
+          96
+        ],
+        "frames": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "fps": 5
+      },
+      "origin": [
+        -49.5,
+        -84
+      ],
+      "visible_size": [
+        93,
+        84
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Separate step stool if reach requires it",
+        "toddler": "Separate step stool plus toddler anchors, or restricted access"
+      },
+      "interactive": true,
+      "world_position": [
+        1700,
+        1000
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "bathroom_action": "sink",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "static",
+      "door_regions": [
+        [
+          9,
+          51,
+          36,
+          21
+        ],
+        [
+          48,
+          51,
+          36,
+          21
+        ]
+      ]
+    },
+    {
+      "id": "BATHTUB_01",
+      "label": "BATHTUB \u2014 Standard bath",
+      "section": "BATHROOM",
+      "cell": [
+        2,
+        2
+      ],
+      "kind": "bath",
+      "layers": [
+        {
+          "sheet": "Animated_Objects/!$Bathtub.png",
+          "rect": [
+            0,
+            0,
+            96,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "footprint": [
+        -35,
+        -90,
+        70,
+        90
+      ],
+      "use": [
+        59,
+        10
+      ],
+      "anchors": {
+        "StandPoint": [
+          59,
+          10
+        ],
+        "ExitPoint": [
+          65,
+          35
+        ],
+        "ChildUsePoint": [
+          0,
+          -16
+        ],
+        "ToddlerUsePoint": [
+          0,
+          -17
+        ],
+        "UsePoint": [
+          0,
+          -11
+        ],
+        "SitPoint": [
+          0,
+          -30
+        ],
+        "BathPoint": [
+          0,
+          -52
+        ],
+        "EnterPoint": [
+          25,
+          -16
+        ]
+      },
+      "animation": {
+        "sheet": "Animated_Objects/!$Bathtub.png",
+        "cell": [
+          96,
+          144
+        ],
+        "frames": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "fps": 5
+      },
+      "origin": [
+        -49.5,
+        -123
+      ],
+      "visible_size": [
+        81,
+        114
+      ],
+      "pixel_scale": 1,
+      "furniture_group": "shared_world",
+      "scale_reference_ages": [
+        "teen",
+        "adult",
+        "middle_aged",
+        "elder"
+      ],
+      "scale_review_status": "approved_locked",
+      "variant_review": {
+        "child": "Shared tub with child entry/bath/exit",
+        "toddler": "Shared tub with toddler entry/bath/exit"
+      },
+      "interactive": true,
+      "world_position": [
+        2700,
+        1000
+      ],
+      "source_credit": "Modern Interiors by LimeZu (user-supplied licensed artwork)",
+      "bathroom_action": "bath",
+      "test_ages": [
+        "child",
+        "toddler"
+      ]
+    },
+    {
+      "id": "SHOWER_01",
+      "label": "Shower / privacy screen",
+      "section": "BATHROOM",
+      "kind": "shower",
+      "layers": [
+        {
+          "sheet": "Animated_Objects/!$Bathtub2.png",
+          "rect": [
+            0,
+            576,
+            96,
+            192
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        3700,
+        1000
+      ],
+      "origin": [
+        -48,
+        -177
+      ],
+      "footprint": [
+        -37,
+        -65,
+        74,
+        65
+      ],
+      "use": [
+        -89,
+        20
+      ],
+      "anchors": {
+        "StandPoint": [
+          -89,
+          20
+        ],
+        "ExitPoint": [
+          -95,
+          38
+        ],
+        "ChildUsePoint": [
+          0,
+          -10
+        ],
+        "UsePoint": [
+          0,
+          -8
+        ],
+        "ShowerPoint": [
+          0,
+          -8
+        ]
+      },
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "shower",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "static",
+      "screen": {
+        "sheet": "Theme_Sorter_MV/Bathroom_03.png",
+        "rect": [
+          36,
+          624,
+          108,
+          144
+        ],
+        "at": [
+          -54,
+          -142
+        ]
+      }
+    },
+    {
+      "id": "STEP_STOOL_01",
+      "label": "Step stool / sink access",
+      "section": "BATHROOM",
+      "kind": "stool",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Basement_02.png",
+          "rect": [
+            624,
+            288,
+            48,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        1700,
+        1000
+      ],
+      "origin": [
+        -24,
+        -62
+      ],
+      "footprint": [
+        -17,
+        21,
+        34,
+        9
+      ],
+      "use": [
+        0,
+        30
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "stool",
+      "test_ages": [],
+      "bedroom_action": "static"
+    },
+    {
+      "id": "BATH_CABINET_01",
+      "label": "Bathroom cabinet / lower drawer",
+      "section": "BATHROOM",
+      "kind": "cabinet",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_03.png",
+          "rect": [
+            0,
+            0,
+            48,
+            192
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        1700,
+        2240
+      ],
+      "origin": [
+        -24,
+        -180
+      ],
+      "footprint": [
+        -21,
+        -22,
+        42,
+        22
+      ],
+      "use": [
+        45,
+        15
+      ],
+      "anchors": {
+        "StandPoint": [
+          45,
+          15
+        ],
+        "ExitPoint": [
+          45,
+          42
+        ]
+      },
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "storage",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "static",
+      "supplied_open": true
+    },
+    {
+      "id": "MEDICINE_CABINET_01",
+      "label": "Medicine cabinet / wall storage",
+      "section": "BATHROOM",
+      "kind": "cabinet",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_01.png",
+          "rect": [
+            192,
+            0,
+            144,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        2700,
+        2180
+      ],
+      "origin": [
+        -72,
+        -144
+      ],
+      "footprint": [
+        -22,
+        -18,
+        44,
+        18
+      ],
+      "use": [
+        75,
+        15
+      ],
+      "anchors": {
+        "StandPoint": [
+          75,
+          15
+        ],
+        "ExitPoint": [
+          75,
+          42
+        ]
+      },
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "storage",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "static",
+      "door_regions": [
+        [
+          9,
+          39,
+          39,
+          72
+        ]
+      ],
+      "wall": true
+    },
+    {
+      "id": "BATH_MIRROR_01",
+      "label": "Mirror / look",
+      "section": "BATHROOM",
+      "kind": "mirror",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_01.png",
+          "rect": [
+            96,
+            336,
+            96,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        3700,
+        2160
+      ],
+      "origin": [
+        -48,
+        -138
+      ],
+      "footprint": [
+        -27,
+        -16,
+        54,
+        16
+      ],
+      "use": [
+        0,
+        30
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "mirror",
+      "test_ages": [
+        "child",
+        "toddler"
+      ],
+      "bedroom_action": "static",
+      "test_dummy": false
+    },
+    {
+      "id": "VANITY_01",
+      "label": "Vanity / cabinet doors",
+      "section": "BATHROOM",
+      "kind": "cabinet",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_01.png",
+          "rect": [
+            0,
+            576,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        700,
+        3000
+      ],
+      "origin": [
+        -48,
+        -90
+      ],
+      "footprint": [
+        -43,
+        -25,
+        86,
+        25
+      ],
+      "use": [
+        45,
+        15
+      ],
+      "anchors": {
+        "StandPoint": [
+          45,
+          15
+        ],
+        "ExitPoint": [
+          45,
+          42
+        ]
+      },
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "storage",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "static",
+      "door_regions": [
+        [
+          9,
+          54,
+          36,
+          27
+        ],
+        [
+          48,
+          54,
+          36,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "TOWEL_RACK_01",
+      "label": "Towel rack / folded towels",
+      "section": "BATHROOM",
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_03.png",
+          "rect": [
+            528,
+            432,
+            96,
+            144
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        1700,
+        3000
+      ],
+      "origin": [
+        -48,
+        -138
+      ],
+      "footprint": [
+        -40,
+        -18,
+        80,
+        18
+      ],
+      "use": [
+        0,
+        30
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "static",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "static"
+    },
+    {
+      "id": "LAUNDRY_HAMPER_01",
+      "label": "Laundry hamper / inspect",
+      "section": "BATHROOM",
+      "kind": "storage",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_01.png",
+          "rect": [
+            672,
+            144,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        2700,
+        3000
+      ],
+      "origin": [
+        -48,
+        -90
+      ],
+      "footprint": [
+        -39,
+        -24,
+        78,
+        24
+      ],
+      "use": [
+        0,
+        30
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "inspect",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "static"
+    },
+    {
+      "id": "TOILETRIES_01",
+      "label": "Toiletries / wall shelf",
+      "section": "BATHROOM",
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_01.png",
+          "rect": [
+            0,
+            48,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        3700,
+        2920
+      ],
+      "origin": [
+        -48,
+        -100
+      ],
+      "footprint": [
+        -38,
+        -15,
+        76,
+        15
+      ],
+      "use": [
+        0,
+        30
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "static",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "static",
+      "wall": true
+    },
+    {
+      "id": "HANGING_TOWEL_01",
+      "label": "Hanging towel / wall decor",
+      "section": "BATHROOM",
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_03.png",
+          "rect": [
+            288,
+            0,
+            48,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        3400,
+        2920
+      ],
+      "origin": [
+        -24,
+        -100
+      ],
+      "footprint": [
+        -20,
+        -10,
+        40,
+        10
+      ],
+      "use": [
+        0,
+        30
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "static",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "static",
+      "wall": true
+    },
+    {
+      "id": "TOILET_PAPER_01",
+      "label": "Toilet paper / wall holder",
+      "section": "BATHROOM",
+      "kind": "decor",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_01.png",
+          "rect": [
+            144,
+            0,
+            48,
+            48
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        1000,
+        900
+      ],
+      "origin": [
+        -24,
+        -115
+      ],
+      "footprint": [
+        -20,
+        -10,
+        40,
+        10
+      ],
+      "use": [
+        0,
+        30
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "static",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "static",
+      "wall": true
+    },
+    {
+      "id": "SINK_MAT_01",
+      "label": "Sink mat / walk over",
+      "section": "BATHROOM",
+      "kind": "mat",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_02.png",
+          "rect": [
+            384,
+            96,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        1700,
+        1150
+      ],
+      "origin": [
+        -48,
+        -48
+      ],
+      "footprint": [
+        -43,
+        -30,
+        86,
+        60
+      ],
+      "use": [
+        0,
+        30
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "static",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "static"
+    },
+    {
+      "id": "BATH_MAT_01",
+      "label": "Bath mat / walk over",
+      "section": "BATHROOM",
+      "kind": "mat",
+      "layers": [
+        {
+          "sheet": "Theme_Sorter_MV/Bathroom_02.png",
+          "rect": [
+            576,
+            0,
+            96,
+            96
+          ],
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "world_position": [
+        2700,
+        1150
+      ],
+      "origin": [
+        -48,
+        -48
+      ],
+      "footprint": [
+        -43,
+        -30,
+        86,
+        60
+      ],
+      "use": [
+        0,
+        30
+      ],
+      "anchors": {},
+      "pixel_scale": 1,
+      "source_credit": "Modern Interiors supplied pack",
+      "bathroom_action": "static",
+      "test_ages": [
+        "child"
+      ],
+      "bedroom_action": "static"
+    }
+  ],
+  "labels": [
+    [
+      "TOILET + PAPER",
+      [
+        300,
+        350
+      ]
+    ],
+    [
+      "SINK + STEP STOOL + MAT",
+      [
+        1300,
+        350
+      ]
+    ],
+    [
+      "BATHTUB + MAT",
+      [
+        2300,
+        350
+      ]
+    ],
+    [
+      "SHOWER + SCREEN",
+      [
+        3300,
+        350
+      ]
+    ],
+    [
+      "APPROVED TODDLER POTTY",
+      [
+        300,
+        1410
+      ]
+    ],
+    [
+      "BATHROOM CABINET",
+      [
+        1300,
+        1410
+      ]
+    ],
+    [
+      "MEDICINE CABINET",
+      [
+        2300,
+        1410
+      ]
+    ],
+    [
+      "MIRROR",
+      [
+        3300,
+        1410
+      ]
+    ],
+    [
+      "VANITY",
+      [
+        300,
+        2440
+      ]
+    ],
+    [
+      "TOWEL STORAGE",
+      [
+        1300,
+        2440
+      ]
+    ],
+    [
+      "LAUNDRY HAMPER",
+      [
+        2300,
+        2440
+      ]
+    ],
+    [
+      "TOWELS + TOILETRIES",
+      [
+        3300,
+        2440
+      ]
+    ]
+  ]
+}

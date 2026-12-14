@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/interactables/dresser_interactable.tscn" id="1_base"]
+
+[node name="ToddlerDresserCuteBear" instance=ExtResource("1_base")]
+object_id = "test_room.dresser.cute_bear"
+interaction_name = "Cute Bear Dresser"
+dresser_variant = "cute_bear"
+interaction_area_size = Vector2(142, 56)
+interaction_area_position = Vector2(-6, 62)
+physical_footprint_size = Vector2(114, 16)
+physical_footprint_position = Vector2(-6, 80)

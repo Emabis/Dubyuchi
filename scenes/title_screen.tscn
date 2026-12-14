@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://cipe06c26yvoc"]
+
+[ext_resource type="Script" uid="uid://dud6hsnsdff2l" path="res://scripts/title_screen.gd" id="1_title"]
+[ext_resource type="Texture2D" uid="uid://csybuhuvkhr1l" path="res://assets/dubyuchi_intro.png" id="2_bg"]
+[ext_resource type="Shader" uid="uid://bbow58cyk0xeb" path="res://shaders/title_motion.gdshader" id="3_motion"]
+[ext_resource type="Script" uid="uid://bpjqcj0ngdp3e" path="res://scripts/heartbeat_monitor.gd" id="4_heartbeat"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_motion"]
+shader = ExtResource("3_motion")
+shader_parameter/animation_time = 0.0
+
+[node name="TitleScreen" type="Control" unique_id=2085420551]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_title")
+
+[node name="Background" type="TextureRect" parent="." unique_id=375481099]
+material = SubResource("ShaderMaterial_motion")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="HeartbeatMonitor" type="Control" parent="." unique_id=267944404]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("4_heartbeat")
+
+[node name="Fade" type="ColorRect" parent="." unique_id=383950078]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.015, 0.035, 0.075, 0)

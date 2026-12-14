@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/foundation/modular_age_base.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/characters/child/child_hair.gd" id="2_hair"]
+
+[ext_resource type="Script" path="res://scripts/characters/child/child_mouth.gd" id="3_mouth"]
+
+[ext_resource type="Script" path="res://scripts/characters/child/child_appearance_restored.gd" id="4_appearance"]
+
+[ext_resource type="Script" path="res://scripts/characters/child/child_clothing.gd" id="5_clothing"]
+
+[node name="ChildBase" type="CharacterBody2D"]
+texture_filter = 1
+script = ExtResource("1")
+life_stage = "child"
+
+[node name="ChildHair" type="Node2D" parent="."]
+script = ExtResource("2_hair")
+
+[node name="ChildMouth" type="Node2D" parent="."]
+script = ExtResource("3_mouth")
+
+[node name="ChildAppearanceRestored" type="Node2D" parent="."]
+script = ExtResource("4_appearance")
+
+[node name="ChildClothing" type="Node2D" parent="."]
+script = ExtResource("5_clothing")

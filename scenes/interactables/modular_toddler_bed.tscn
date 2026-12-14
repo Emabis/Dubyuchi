@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/interactables/toddler_bed_collection.tscn" id="1_approved"]
+
+[node name="ModularToddlerBed" instance=ExtResource("1_approved")]
+interaction_name = "Cozy Toddler Bed"

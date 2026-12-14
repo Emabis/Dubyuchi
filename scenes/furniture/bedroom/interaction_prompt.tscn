@@ -1,0 +1,79 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/interaction/interaction_prompt.gd" id="1"]
+[ext_resource type="Theme" path="res://assets/ui/complete_ui_essential_pack/yellow/yellow_ui_theme.tres" id="12_yellow_theme"]
+[node name="InteractionUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("12_yellow_theme")
+script = ExtResource("1")
+detector_path = NodePath("../../Player/InteractionDetector")
+
+[node name="PromptPanel" type="PanelContainer" parent="."]
+offset_left = 430.0
+offset_top = 625.0
+offset_right = 850.0
+offset_bottom = 682.0
+mouse_filter = 2
+
+[node name="Margin" type="MarginContainer" parent="PromptPanel"]
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 10
+
+[node name="PromptLabel" type="Label" parent="PromptPanel/Margin"]
+theme_override_colors/font_color = Color(1, 0.92, 0.56, 1)
+theme_override_font_sizes/font_size = 20
+text = "E — Sleep"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ActionPanel" type="PanelContainer" parent="."]
+visible = false
+offset_left = 40.0
+offset_top = 350.0
+offset_right = 360.0
+offset_bottom = 600.0
+
+[node name="Margin" type="MarginContainer" parent="ActionPanel"]
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="Actions" type="VBoxContainer" parent="ActionPanel/Margin"]
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="ActionPanel/Margin/Actions"]
+theme_override_colors/font_color = Color(1, 0.92, 0.56, 1)
+theme_override_font_sizes/font_size = 20
+text = "Bed"
+
+[node name="ActionButtons" type="VBoxContainer" parent="ActionPanel/Margin/Actions"]
+theme_override_constants/separation = 6
+
+[node name="Help" type="Label" parent="ActionPanel/Margin/Actions"]
+theme_override_colors/font_color = Color(0.32, 0.20, 0.08, 1)
+theme_override_font_sizes/font_size = 12
+text = "Press 1–9 or click • Esc closes"
+
+[node name="StatusLabel" type="Label" parent="."]
+visible = false
+offset_left = 430.0
+offset_top = 590.0
+offset_right = 850.0
+offset_bottom = 622.0
+theme_override_colors/font_color = Color(0.16, 0.10, 0.08, 1)
+theme_override_font_sizes/font_size = 16
+text = "Interaction executed"
+horizontal_alignment = 1
+
+[node name="StatusTimer" type="Timer" parent="."]
+wait_time = 1.5
+one_shot = true
+

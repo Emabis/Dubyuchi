@@ -1,0 +1,2194 @@
+{
+  "actor_offset": [
+    -60,
+    -154
+  ],
+  "scale": 1,
+  "approval": "Original hair layers from all 52 approved final updo reviews, unchanged",
+  "styles": {
+    "CH_UPDO_STRAIGHT_BOY_01": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_01/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_01/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_01/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_01/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_01/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_01/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_01/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_01/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_01/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_01/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_BOY_02": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_02/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_02/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_02/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_02/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_02/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_02/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_02/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_02/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_02/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_02/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_BOY_03": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_03/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_03/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_03/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_03/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_03/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_03/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_03/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_03/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_03/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_BOY_03/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_GIRL_01": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_01/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_01/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_01/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_01/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_01/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_01/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_01/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_01/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_01/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_01/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_GIRL_02": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_02/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_02/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_02/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_02/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_02/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_02/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_02/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_02/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_02/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_02/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_GIRL_03": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_03/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_03/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_03/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_03/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_03/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_03/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_03/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_03/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_03/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_03/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_GIRL_04": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_04/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_04/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_04/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_04/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_04/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_04/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_04/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_04/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_04/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_04/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_GIRL_05": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_05/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_05/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_05/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_05/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_05/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_05/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_05/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_05/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_05/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_05/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_GIRL_06": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_06/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_06/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_06/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_06/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_06/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_06/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_06/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_06/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_06/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_06/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_GIRL_07": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_07/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_07/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_07/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_07/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_07/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_07/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_07/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_07/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_07/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_07/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_GIRL_08": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_08/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_08/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_08/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_08/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_08/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_08/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_08/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_08/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_08/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_08/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_GIRL_09": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_09/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_09/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_09/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_09/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_09/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_09/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_09/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_09/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_09/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_09/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_STRAIGHT_GIRL_10": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_10/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_10/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_10/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_10/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_10/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_10/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_10/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_10/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_10/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_STRAIGHT_GIRL_10/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_BOY_01": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_01/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_01/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_01/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_01/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_01/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_01/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_01/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_01/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_01/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_01/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_BOY_02": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_02/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_02/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_02/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_02/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_02/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_02/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_02/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_02/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_02/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_02/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_BOY_03": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_03/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_03/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_03/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_03/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_03/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_03/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_03/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_03/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_03/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_BOY_03/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_GIRL_01": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_01/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_01/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_01/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_01/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_01/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_01/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_01/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_01/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_01/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_01/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_GIRL_02": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_02/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_02/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_02/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_02/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_02/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_02/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_02/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_02/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_02/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_02/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_GIRL_03": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_03/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_03/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_03/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_03/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_03/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_03/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_03/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_03/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_03/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_03/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_GIRL_04": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_04/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_04/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_04/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_04/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_04/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_04/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_04/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_04/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_04/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_04/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_GIRL_05": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_05/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_05/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_05/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_05/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_05/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_05/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_05/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_05/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_05/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_05/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_GIRL_06": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_06/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_06/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_06/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_06/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_06/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_06/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_06/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_06/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_06/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_06/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_GIRL_07": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_07/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_07/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_07/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_07/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_07/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_07/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_07/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_07/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_07/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_07/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_GIRL_08": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_08/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_08/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_08/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_08/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_08/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_08/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_08/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_08/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_08/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_08/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_GIRL_09": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_09/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_09/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_09/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_09/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_09/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_09/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_09/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_09/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_09/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_09/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_WAVY_GIRL_10": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_10/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_10/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_10/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_10/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_10/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_10/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_10/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_10/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_10/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_WAVY_GIRL_10/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_BOY_01": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_01/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_01/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_01/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_01/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_01/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_01/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_01/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_01/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_01/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_01/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_BOY_02": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_02/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_02/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_02/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_02/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_02/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_02/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_02/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_02/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_02/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_02/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_BOY_03": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_03/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_03/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_03/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_03/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_03/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_03/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_03/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_03/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_03/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_BOY_03/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_GIRL_01": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_01/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_01/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_01/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_01/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_01/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_01/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_01/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_01/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_01/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_01/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_GIRL_02": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_02/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_02/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_02/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_02/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_02/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_02/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_02/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_02/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_02/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_02/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_GIRL_03": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_03/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_03/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_03/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_03/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_03/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_03/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_03/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_03/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_03/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_03/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_GIRL_04": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_04/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_04/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_04/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_04/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_04/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_04/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_04/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_04/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_04/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_04/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_GIRL_05": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_05/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_05/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_05/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_05/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_05/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_05/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_05/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_05/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_05/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_05/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_GIRL_06": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_06/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_06/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_06/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_06/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_06/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_06/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_06/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_06/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_06/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_06/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_GIRL_07": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_07/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_07/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_07/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_07/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_07/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_07/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_07/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_07/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_07/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_07/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_GIRL_08": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_08/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_08/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_08/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_08/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_08/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_08/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_08/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_08/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_08/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_08/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_GIRL_09": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_09/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_09/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_09/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_09/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_09/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_09/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_09/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_09/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_09/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_09/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_AFRO_GIRL_10": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_10/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_10/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_10/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_10/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_10/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_10/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_10/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_10/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_10/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_AFRO_GIRL_10/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_BOY_01": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_01/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_01/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_01/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_01/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_01/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_01/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_01/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_01/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_01/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_01/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_BOY_02": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_02/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_02/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_02/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_02/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_02/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_02/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_02/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_02/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_02/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_02/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_BOY_03": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_03/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_03/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_03/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_03/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_03/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_03/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_03/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_03/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_03/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_BOY_03/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_GIRL_01": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_01/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_01/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_01/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_01/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_01/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_01/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_01/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_01/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_01/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_01/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_GIRL_02": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_02/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_02/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_02/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_02/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_02/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_02/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_02/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_02/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_02/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_02/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_GIRL_03": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_03/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_03/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_03/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_03/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_03/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_03/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_03/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_03/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_03/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_03/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_GIRL_04": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_04/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_04/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_04/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_04/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_04/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_04/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_04/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_04/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_04/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_04/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_GIRL_05": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_05/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_05/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_05/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_05/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_05/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_05/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_05/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_05/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_05/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_05/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_GIRL_06": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_06/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_06/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_06/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_06/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_06/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_06/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_06/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_06/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_06/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_06/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_GIRL_07": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_07/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_07/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_07/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_07/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_07/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_07/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_07/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_07/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_07/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_07/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_GIRL_08": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_08/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_08/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_08/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_08/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_08/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_08/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_08/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_08/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_08/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_08/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_GIRL_09": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_09/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_09/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_09/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_09/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_09/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_09/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_09/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_09/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_09/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_09/elder/back_hair.png"
+        }
+      }
+    },
+    "CH_UPDO_CURLY_GIRL_10": {
+      "child": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_10/child/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_10/child/back_hair.png"
+        }
+      },
+      "teen": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_10/teen/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_10/teen/back_hair.png"
+        }
+      },
+      "adult": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_10/adult/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_10/adult/back_hair.png"
+        }
+      },
+      "middle_aged": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_10/middle_aged/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_10/middle_aged/back_hair.png"
+        }
+      },
+      "elder": {
+        "front_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_10/elder/front_hair.png"
+        },
+        "back_hair.png": {
+          "texture": "res://assets/characters/shared_hair/approved_updo_fastening/CH_UPDO_CURLY_GIRL_10/elder/back_hair.png"
+        }
+      }
+    }
+  }
+}
