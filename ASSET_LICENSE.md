@@ -12,3 +12,5 @@ Third-party code, fonts, audio, art and other materials remain governed by their
 
 In particular, check the original terms for LimeZu Modern Interiors before distributing raw assets or archives containing them. Consult the original license and attribution files for the Complete UI Essential Pack and AI Assistant Hub. These references are not a complete third-party inventory or a representation that all included materials may be redistributed.
 
+
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for creator links, attribution, and the remaining legacy archive audit. Obtain Modern Interiors from the creator and install it locally; do not redistribute the raw atlases or archive them for public distribution.
