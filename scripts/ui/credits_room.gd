@@ -188,11 +188,12 @@ func _build_credit_entry(entry: Dictionary) -> PanelContainer:
     store.pressed.connect(_open_url.bind(store_url, "creator store"))
     links.add_child(store)
     var license_url := String(entry.get("license_url", ""))
-    var license_button := _make_button("CC BY 4.0 LICENSE — %s" % license_url)
+    var license_label := "CC BY 4.0 license" if String(entry.get("license", "")).contains("CC BY 4.0") else "license"
+    var license_button := _make_button("%s — %s" % [license_label.to_upper(), license_url])
     license_button.name = "LicenseLink"
     license_button.custom_minimum_size = Vector2(520, 44)
     license_button.tooltip_text = "Open license in your browser"
-    license_button.pressed.connect(_open_url.bind(license_url, "CC BY 4.0 license"))
+    license_button.pressed.connect(_open_url.bind(license_url, license_label))
     links.add_child(license_button)
     return panel
 
