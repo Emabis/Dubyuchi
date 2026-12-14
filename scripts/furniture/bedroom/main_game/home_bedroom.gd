@@ -7,7 +7,11 @@ const MarkingControls = preload("res://scripts/appearance/face_marking_controls.
 const JewelryControls = preload("res://scripts/characters/jewelry/jewelry_controls.gd")
 const Profiles = preload("res://scripts/characters/foundation/base_profiles.gd")
 const MIDDLE_AGED_APPEARANCE_AGE := 40
-const SWADDLED_STAGES := ["newborn", "baby", "infant"]
+const CrawlingBaby = preload("res://scripts/characters/foundation/crawling_baby.gd")
+const CharacterRecord = preload("res://scripts/data/character_data.gd")
+const CRIB_STAGES := ["newborn", "baby", "infant"]
+
+@export var test_baby_movement := false
 
 var actor: CharacterBody2D
 var motor: Node
@@ -25,12 +29,22 @@ var status: Label
 var household_picker: OptionButton
 var marking_picker: PopupPanel
 var face_button: Button
+var baby_turn_button: Button
+var baby_posture_button: Button
 var jewelry_picker: PopupPanel
 var jewelry_button: Button
 
 
 func _ready():
     texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+    if test_baby_movement:
+        var player := CharacterRegistry.get_current_player()
+        if player == null:
+            get_tree().change_scene_to_file.call_deferred("res://scenes/new_life.tscn")
+            return
+        var test_character := CharacterRecord.from_dict(player.to_dict())
+        test_character.set_age(1)
+        restore_characters[test_character.character_id] = test_character
     for item in $Furniture.get_children():
         furniture[item.instance_id] = item
     for rect in [
@@ -97,7 +111,7 @@ func _ready():
         if (
             current
             and member.household_id == current.household_id
-            and (member.life_stage in Profiles.STAGES or member.life_stage in SWADDLED_STAGES or member.life_stage == "toddler")
+            and (member.life_stage in Profiles.STAGES or member.life_stage in CRIB_STAGES or member.life_stage == "toddler")
         ):
             household_picker.add_item(member.given_name + " · " + member.life_stage.capitalize())
             household_picker.set_item_metadata(household_picker.item_count - 1, member.character_id)
@@ -114,6 +128,7 @@ func _ready():
         button.position = Vector2(entry[1], 68)
         button.size = Vector2(74, 32)
         button.pressed.connect(entry[2])
+        button.visible = not test_baby_movement
         interface.add_child(button)
     marking_picker = MarkingControls.new()
     marking_picker.name = "FaceMarkingControls"
@@ -133,17 +148,33 @@ func _ready():
     face_button.hide()
     face_button.pressed.connect(func(): marking_picker.show_features([MarkingControls.feature_target(actor)]))
     interface.add_child(face_button)
+    baby_turn_button = Button.new()
+    baby_turn_button.name = "BabyFacing"
+    baby_turn_button.text = "VIEW BACK"
+    baby_turn_button.position = Vector2(640, 68)
+    baby_turn_button.size = Vector2(218, 32)
+    baby_turn_button.hide()
+    baby_turn_button.focus_mode = Control.FOCUS_NONE
+    baby_turn_button.pressed.connect(_turn_baby)
+    interface.add_child(baby_turn_button)
+    baby_posture_button = Button.new()
+    baby_posture_button.name = "BabyPosture"
+    baby_posture_button.position = Vector2(865, 68)
+    baby_posture_button.size = Vector2(155, 32)
+    baby_posture_button.focus_mode = Control.FOCUS_NONE
+    baby_posture_button.hide()
+    baby_posture_button.pressed.connect(_toggle_baby_posture)
+    interface.add_child(baby_posture_button)
     var id = str(restore_state.get("active_character_id", CharacterRegistry.current_player_id))
     activate_character(id)
     if not restore_compatibility.is_empty():
         var crib = $Furniture/CRIB_01.infant_crib
-        if active_age not in SWADDLED_STAGES:
+        if active_age not in CRIB_STAGES:
             crib.set_character(current, str(restore_compatibility.current_baby_skin))
         var blanket := "res://assets/babies/blankets/blanket_%s.png" % str(restore_compatibility.current_blanket_color)
         if not ResourceLoader.exists(blanket):
             blanket = "res://assets/babies/blankets/blanket_blue.png"
         crib.baby.get_node("BlanketSprite").texture = load(blanket)
-    # Infant is the existing game's assembly, not a replacement character.
     queue_redraw()
 
 
@@ -160,6 +191,8 @@ func activate_character(id: String) -> bool:
     marking_picker.hide()
     jewelry_picker.hide()
     face_button.hide()
+    baby_turn_button.hide()
+    baby_posture_button.hide()
     if actor:
         if prompt:
             prompt.free()
@@ -173,7 +206,22 @@ func activate_character(id: String) -> bool:
     active_age = data.life_stage
     jewelry_button.visible = active_age == "toddler" or active_age in Profiles.STAGES
     _select_active_member()
-    if active_age in SWADDLED_STAGES:
+    var sitting := active_age in ["baby", "infant"] and int(data.age) == 1
+    $Furniture/CRIB_01.infant_crib.baby.visible = not sitting
+    if sitting:
+        var baby := CrawlingBaby.new()
+        actor = baby
+        baby.name = "Player"
+        baby.position = Vector2(1450, 1180)
+        baby.scale = Vector2.ONE * 4
+        baby.bind_character(data)
+        add_child(baby)
+        household_picker.release_focus()
+        baby_turn_button.show()
+        baby_posture_button.show()
+        _update_baby_controls(baby)
+        return true
+    if active_age in CRIB_STAGES:
         _refresh_swaddle(data)
         status.text = "HOME · BEDROOM\nInfant in crib"
         camera.position = $Furniture/CRIB_01.position + Vector2(0, -200)
@@ -293,6 +341,51 @@ func _dress_older_character(data: Resource) -> void:
                 clothing.equip_item(choices[0])
 
 
+func _turn_baby() -> void:
+    var baby := actor as CrawlingBaby
+    if baby != null:
+        baby.set_facing("back" if baby.facing == "front" else "front")
+        _update_baby_controls(baby)
+
+
+func _toggle_baby_posture() -> void:
+    var baby := actor as CrawlingBaby
+    if baby != null:
+        baby.change_posture(not baby.toward_crawl)
+        _update_baby_controls(baby)
+
+
+func _unhandled_key_input(event: InputEvent) -> void:
+    if actor is CrawlingBaby and event.is_action_pressed(&"ui_accept") and event is InputEventKey:
+        var key: int = event.physical_keycode if event.physical_keycode else event.keycode
+        if key == KEY_SPACE:
+            _toggle_baby_posture()
+            get_viewport().set_input_as_handled()
+
+
+func _physics_process(delta: float) -> void:
+    var baby := actor as CrawlingBaby
+    if baby == null:
+        return
+    var direction := Input.get_vector(&"ui_left", &"ui_right", &"ui_up", &"ui_down")
+    var wasd := Vector2(
+        int(Input.is_physical_key_pressed(KEY_D)) - int(Input.is_physical_key_pressed(KEY_A)),
+        int(Input.is_physical_key_pressed(KEY_S)) - int(Input.is_physical_key_pressed(KEY_W))
+    )
+    baby.advance_motion(delta, wasd.normalized() if not wasd.is_zero_approx() else direction)
+    _update_baby_controls(baby)
+
+
+func _update_baby_controls(baby: CrawlingBaby) -> void:
+    baby_turn_button.text = "VIEW FRONT" if baby.facing == "back" else "VIEW BACK"
+    baby_posture_button.text = "SIT" if baby.toward_crawl else "CRAWL"
+    var room_label := "BABY MOVEMENT TEST" if test_baby_movement else "HOME · BEDROOM"
+    var posture := "Sitting" if baby.pose == "sit" else "Crawling"
+    if baby.transitioning:
+        posture = "Getting onto hands and knees" if baby.toward_crawl else "Sitting down"
+    status.text = "%s · %s\nArrows / WASD — move     Space — sit / crawl" % [room_label, posture]
+
+
 func _refresh_swaddle(data: Resource) -> void:
     var legacy_skin := str(restore_compatibility.get("current_baby_skin", GlobalData.current_baby_skin))
     $Furniture/CRIB_01.infant_crib.set_character(data, legacy_skin)
@@ -305,10 +398,12 @@ func _open_jewelry() -> void:
 
 
 func _open_face_markings() -> void:
+    if actor is CrawlingBaby:
+        return
     if actor != null:
         var stage: String = "toddler" if active_age == "toddler" else actor.get("life_stage")
         marking_picker.show_targets([MarkingControls.target(actor, stage)])
-    elif active_age in SWADDLED_STAGES:
+    elif active_age in CRIB_STAGES:
         var data: Resource = character(active_character_id)
         if data != null:
             marking_picker.show_targets([{

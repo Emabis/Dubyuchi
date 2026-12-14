@@ -1,6 +1,7 @@
 extends CharacterBody2D
 ## Shared idle foundation for the five new bases. No age simulation or new motor.
 const Art = preload("res://scripts/characters/foundation/base_art.gd")
+const MermaidWardrobe = preload("res://scripts/characters/merfolk/mermaid_wardrobe.gd")
 const Profiles = preload("res://scripts/characters/foundation/base_profiles.gd")
 const SkinPalettes = preload("res://scripts/appearance/skin_palettes.gd")
 const FaceMarkings = preload("res://scripts/appearance/face_markings.gd")
@@ -110,6 +111,10 @@ func _ready() -> void:
 		hair.changed.connect(_refresh_head_skin)
 	_refresh()
 	JewelryEquipment.attach(self, "foundation").bind_character(character_data)
+	if life_stage in ["child", "teen"]:
+		var wardrobe := MermaidWardrobe.new()
+		wardrobe.name = "MermaidWardrobe"
+		add_child(wardrobe)
 
 
 func point(x: float, y: float) -> Vector2:

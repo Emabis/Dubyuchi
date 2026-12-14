@@ -1,0 +1,3342 @@
+{
+  "origin": [
+    32,
+    56
+  ],
+  "size": [
+    64,
+    64
+  ],
+  "sequences": {
+    "sit": [
+      "sit"
+    ],
+    "idle": [
+      "idle"
+    ],
+    "crawl": [
+      "crawl_00",
+      "crawl_01",
+      "crawl_02",
+      "crawl_03",
+      "crawl_04",
+      "crawl_05",
+      "crawl_06",
+      "crawl_07"
+    ],
+    "down": [
+      "sit",
+      "lean",
+      "brace",
+      "fold",
+      "tuck",
+      "idle"
+    ],
+    "up": [
+      "idle",
+      "tuck",
+      "fold",
+      "brace",
+      "lean",
+      "sit"
+    ]
+  },
+  "views": {
+    "front": {
+      "sit": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "sitting_baby/sit/front/leg_l.png",
+          "leg_r": "sitting_baby/sit/front/leg_r.png",
+          "neck": "sitting_baby/sit/front/neck.png",
+          "torso": "sitting_baby/sit/front/torso.png",
+          "arm_l": "sitting_baby/sit/front/arm_l.png",
+          "arm_r": "sitting_baby/sit/front/arm_r.png",
+          "diaper": "sitting_baby/sit/front/diaper.png",
+          "one_piece": "sitting_baby/sit/front/onesie.png",
+          "hand_l": "sitting_baby/sit/front/hand_l.png",
+          "hand_r": "sitting_baby/sit/front/hand_r.png",
+          "ear_l": "sitting_baby/sit/front/ear_l.png",
+          "ear_r": "sitting_baby/sit/front/ear_r.png",
+          "head": "sitting_baby/sit/front/head.png",
+          "eyebrows": "sitting_baby/sit/front/eyebrows.png",
+          "eyes": "sitting_baby/sit/front/eyes.png",
+          "mouth": "sitting_baby/sit/front/mouth.png",
+          "hair": "sitting_baby/sit/front/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            25
+          ],
+          "hair": [
+            31,
+            13
+          ],
+          "neck": [
+            31,
+            36
+          ],
+          "shoulder_l": [
+            23,
+            38
+          ],
+          "shoulder_r": [
+            39,
+            38
+          ],
+          "torso": [
+            31,
+            42
+          ],
+          "waist": [
+            31,
+            45
+          ],
+          "arm_l": [
+            20,
+            42
+          ],
+          "arm_r": [
+            42,
+            42
+          ],
+          "wrist_l": [
+            19,
+            46
+          ],
+          "wrist_r": [
+            43,
+            46
+          ],
+          "hip_l": [
+            25,
+            46
+          ],
+          "hip_r": [
+            37,
+            46
+          ],
+          "knee_l": [
+            21,
+            49
+          ],
+          "knee_r": [
+            41,
+            49
+          ],
+          "foot_l": [
+            17,
+            52
+          ],
+          "foot_r": [
+            46,
+            53
+          ],
+          "ear_l": [
+            17,
+            28
+          ],
+          "ear_r": [
+            45,
+            28
+          ]
+        },
+        "label": "Sitting"
+      },
+      "lean": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/lean/leg_l.png",
+          "leg_r": "crawling_baby/front/lean/leg_r.png",
+          "neck": "crawling_baby/front/lean/neck.png",
+          "torso": "crawling_baby/front/lean/torso.png",
+          "arm_l": "crawling_baby/front/lean/arm_l.png",
+          "arm_r": "crawling_baby/front/lean/arm_r.png",
+          "diaper": "crawling_baby/front/lean/diaper.png",
+          "one_piece": "crawling_baby/front/lean/onesie.png",
+          "hand_l": "crawling_baby/front/lean/hand_l.png",
+          "hand_r": "crawling_baby/front/lean/hand_r.png",
+          "ear_l": "crawling_baby/front/lean/ear_l.png",
+          "ear_r": "crawling_baby/front/lean/ear_r.png",
+          "head": "crawling_baby/front/lean/head.png",
+          "eyebrows": "crawling_baby/front/lean/eyebrows.png",
+          "eyes": "crawling_baby/front/lean/eyes.png",
+          "mouth": "crawling_baby/front/lean/mouth.png",
+          "hair": "crawling_baby/front/lean/hair.png"
+        },
+        "anchors": {
+          "head": [
+            30,
+            26
+          ],
+          "hair": [
+            30,
+            14
+          ],
+          "ear_l": [
+            16,
+            29
+          ],
+          "ear_r": [
+            44,
+            29
+          ],
+          "neck": [
+            29,
+            37
+          ],
+          "torso": [
+            30,
+            41
+          ],
+          "waist": [
+            30,
+            44
+          ],
+          "shoulder_l": [
+            22,
+            39
+          ],
+          "arm_l": [
+            19,
+            43
+          ],
+          "wrist_l": [
+            19,
+            48
+          ],
+          "hip_l": [
+            25,
+            46
+          ],
+          "knee_l": [
+            23,
+            48
+          ],
+          "foot_l": [
+            17,
+            52
+          ],
+          "shoulder_r": [
+            37,
+            39
+          ],
+          "arm_r": [
+            40,
+            43
+          ],
+          "wrist_r": [
+            40,
+            48
+          ],
+          "hip_r": [
+            34,
+            46
+          ],
+          "knee_r": [
+            36,
+            48
+          ],
+          "foot_r": [
+            42,
+            52
+          ]
+        },
+        "label": "Lean"
+      },
+      "brace": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/brace/leg_l.png",
+          "leg_r": "crawling_baby/front/brace/leg_r.png",
+          "neck": "crawling_baby/front/brace/neck.png",
+          "torso": "crawling_baby/front/brace/torso.png",
+          "arm_l": "crawling_baby/front/brace/arm_l.png",
+          "arm_r": "crawling_baby/front/brace/arm_r.png",
+          "diaper": "crawling_baby/front/brace/diaper.png",
+          "one_piece": "crawling_baby/front/brace/onesie.png",
+          "hand_l": "crawling_baby/front/brace/hand_l.png",
+          "hand_r": "crawling_baby/front/brace/hand_r.png",
+          "ear_l": "crawling_baby/front/brace/ear_l.png",
+          "ear_r": "crawling_baby/front/brace/ear_r.png",
+          "head": "crawling_baby/front/brace/head.png",
+          "eyebrows": "crawling_baby/front/brace/eyebrows.png",
+          "eyes": "crawling_baby/front/brace/eyes.png",
+          "mouth": "crawling_baby/front/brace/mouth.png",
+          "hair": "crawling_baby/front/brace/hair.png"
+        },
+        "anchors": {
+          "head": [
+            30,
+            28
+          ],
+          "hair": [
+            30,
+            16
+          ],
+          "ear_l": [
+            16,
+            31
+          ],
+          "ear_r": [
+            44,
+            31
+          ],
+          "neck": [
+            29,
+            39
+          ],
+          "torso": [
+            30,
+            42
+          ],
+          "waist": [
+            30,
+            45
+          ],
+          "shoulder_l": [
+            22,
+            40
+          ],
+          "arm_l": [
+            19,
+            44
+          ],
+          "wrist_l": [
+            19,
+            50
+          ],
+          "hip_l": [
+            25,
+            47
+          ],
+          "knee_l": [
+            24,
+            48
+          ],
+          "foot_l": [
+            18,
+            52
+          ],
+          "shoulder_r": [
+            37,
+            40
+          ],
+          "arm_r": [
+            40,
+            44
+          ],
+          "wrist_r": [
+            40,
+            50
+          ],
+          "hip_r": [
+            34,
+            47
+          ],
+          "knee_r": [
+            35,
+            48
+          ],
+          "foot_r": [
+            41,
+            52
+          ]
+        },
+        "label": "Hands down"
+      },
+      "fold": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/fold/leg_l.png",
+          "leg_r": "crawling_baby/front/fold/leg_r.png",
+          "neck": "crawling_baby/front/fold/neck.png",
+          "torso": "crawling_baby/front/fold/torso.png",
+          "arm_l": "crawling_baby/front/fold/arm_l.png",
+          "arm_r": "crawling_baby/front/fold/arm_r.png",
+          "diaper": "crawling_baby/front/fold/diaper.png",
+          "one_piece": "crawling_baby/front/fold/onesie.png",
+          "forearm_l": "crawling_baby/front/fold/forearm_l.png",
+          "forearm_r": "crawling_baby/front/fold/forearm_r.png",
+          "hand_l": "crawling_baby/front/fold/hand_l.png",
+          "hand_r": "crawling_baby/front/fold/hand_r.png",
+          "ear_l": "crawling_baby/front/fold/ear_l.png",
+          "ear_r": "crawling_baby/front/fold/ear_r.png",
+          "head": "crawling_baby/front/fold/head.png",
+          "eyebrows": "crawling_baby/front/fold/eyebrows.png",
+          "eyes": "crawling_baby/front/fold/eyes.png",
+          "mouth": "crawling_baby/front/fold/mouth.png",
+          "hair": "crawling_baby/front/fold/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            30
+          ],
+          "hair": [
+            31,
+            18
+          ],
+          "ear_l": [
+            17,
+            33
+          ],
+          "ear_r": [
+            45,
+            33
+          ],
+          "neck": [
+            30,
+            41
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            23,
+            40
+          ],
+          "arm_l": [
+            20,
+            44
+          ],
+          "wrist_l": [
+            20,
+            52
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            25,
+            48
+          ],
+          "foot_l": [
+            19,
+            52
+          ],
+          "shoulder_r": [
+            36,
+            40
+          ],
+          "arm_r": [
+            39,
+            44
+          ],
+          "wrist_r": [
+            39,
+            52
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            34,
+            48
+          ],
+          "foot_r": [
+            40,
+            52
+          ]
+        },
+        "label": "Fold legs"
+      },
+      "tuck": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/tuck/leg_l.png",
+          "leg_r": "crawling_baby/front/tuck/leg_r.png",
+          "neck": "crawling_baby/front/tuck/neck.png",
+          "torso": "crawling_baby/front/tuck/torso.png",
+          "arm_l": "crawling_baby/front/tuck/arm_l.png",
+          "arm_r": "crawling_baby/front/tuck/arm_r.png",
+          "diaper": "crawling_baby/front/tuck/diaper.png",
+          "one_piece": "crawling_baby/front/tuck/onesie.png",
+          "forearm_l": "crawling_baby/front/tuck/forearm_l.png",
+          "forearm_r": "crawling_baby/front/tuck/forearm_r.png",
+          "hand_l": "crawling_baby/front/tuck/hand_l.png",
+          "hand_r": "crawling_baby/front/tuck/hand_r.png",
+          "ear_l": "crawling_baby/front/tuck/ear_l.png",
+          "ear_r": "crawling_baby/front/tuck/ear_r.png",
+          "head": "crawling_baby/front/tuck/head.png",
+          "eyebrows": "crawling_baby/front/tuck/eyebrows.png",
+          "eyes": "crawling_baby/front/tuck/eyes.png",
+          "mouth": "crawling_baby/front/tuck/mouth.png",
+          "hair": "crawling_baby/front/tuck/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            30
+          ],
+          "hair": [
+            31,
+            18
+          ],
+          "ear_l": [
+            17,
+            33
+          ],
+          "ear_r": [
+            45,
+            33
+          ],
+          "neck": [
+            30,
+            41
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            25,
+            40
+          ],
+          "arm_l": [
+            22,
+            44
+          ],
+          "wrist_l": [
+            22,
+            52
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            24,
+            52
+          ],
+          "foot_l": [
+            19,
+            49
+          ],
+          "shoulder_r": [
+            34,
+            40
+          ],
+          "arm_r": [
+            37,
+            44
+          ],
+          "wrist_r": [
+            37,
+            52
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            35,
+            52
+          ],
+          "foot_r": [
+            40,
+            49
+          ]
+        },
+        "label": "Knees under"
+      },
+      "idle": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/idle/leg_l.png",
+          "leg_r": "crawling_baby/front/idle/leg_r.png",
+          "neck": "crawling_baby/front/idle/neck.png",
+          "torso": "crawling_baby/front/idle/torso.png",
+          "arm_l": "crawling_baby/front/idle/arm_l.png",
+          "arm_r": "crawling_baby/front/idle/arm_r.png",
+          "diaper": "crawling_baby/front/idle/diaper.png",
+          "one_piece": "crawling_baby/front/idle/onesie.png",
+          "forearm_l": "crawling_baby/front/idle/forearm_l.png",
+          "forearm_r": "crawling_baby/front/idle/forearm_r.png",
+          "hand_l": "crawling_baby/front/idle/hand_l.png",
+          "hand_r": "crawling_baby/front/idle/hand_r.png",
+          "ear_l": "crawling_baby/front/idle/ear_l.png",
+          "ear_r": "crawling_baby/front/idle/ear_r.png",
+          "head": "crawling_baby/front/idle/head.png",
+          "eyebrows": "crawling_baby/front/idle/eyebrows.png",
+          "eyes": "crawling_baby/front/idle/eyes.png",
+          "mouth": "crawling_baby/front/idle/mouth.png",
+          "hair": "crawling_baby/front/idle/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            30
+          ],
+          "hair": [
+            31,
+            18
+          ],
+          "ear_l": [
+            17,
+            33
+          ],
+          "ear_r": [
+            45,
+            33
+          ],
+          "neck": [
+            30,
+            41
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            25,
+            40
+          ],
+          "arm_l": [
+            22,
+            44
+          ],
+          "wrist_l": [
+            22,
+            52
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            24,
+            50
+          ],
+          "foot_l": [
+            18,
+            47
+          ],
+          "shoulder_r": [
+            34,
+            40
+          ],
+          "arm_r": [
+            37,
+            44
+          ],
+          "wrist_r": [
+            37,
+            52
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            35,
+            50
+          ],
+          "foot_r": [
+            41,
+            47
+          ]
+        },
+        "label": "On all fours"
+      },
+      "crawl_00": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/crawl_00/leg_l.png",
+          "leg_r": "crawling_baby/front/crawl_00/leg_r.png",
+          "neck": "crawling_baby/front/crawl_00/neck.png",
+          "torso": "crawling_baby/front/crawl_00/torso.png",
+          "arm_l": "crawling_baby/front/crawl_00/arm_l.png",
+          "arm_r": "crawling_baby/front/crawl_00/arm_r.png",
+          "diaper": "crawling_baby/front/crawl_00/diaper.png",
+          "one_piece": "crawling_baby/front/crawl_00/onesie.png",
+          "forearm_l": "crawling_baby/front/crawl_00/forearm_l.png",
+          "forearm_r": "crawling_baby/front/crawl_00/forearm_r.png",
+          "hand_l": "crawling_baby/front/crawl_00/hand_l.png",
+          "hand_r": "crawling_baby/front/crawl_00/hand_r.png",
+          "ear_l": "crawling_baby/front/crawl_00/ear_l.png",
+          "ear_r": "crawling_baby/front/crawl_00/ear_r.png",
+          "head": "crawling_baby/front/crawl_00/head.png",
+          "eyebrows": "crawling_baby/front/crawl_00/eyebrows.png",
+          "eyes": "crawling_baby/front/crawl_00/eyes.png",
+          "mouth": "crawling_baby/front/crawl_00/mouth.png",
+          "hair": "crawling_baby/front/crawl_00/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            30
+          ],
+          "hair": [
+            31,
+            18
+          ],
+          "ear_l": [
+            17,
+            33
+          ],
+          "ear_r": [
+            45,
+            33
+          ],
+          "neck": [
+            30,
+            41
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            25,
+            40
+          ],
+          "arm_l": [
+            22,
+            44
+          ],
+          "wrist_l": [
+            22,
+            52
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            24,
+            48
+          ],
+          "foot_l": [
+            18,
+            45
+          ],
+          "shoulder_r": [
+            34,
+            40
+          ],
+          "arm_r": [
+            37,
+            44
+          ],
+          "wrist_r": [
+            36,
+            50
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            35,
+            51
+          ],
+          "foot_r": [
+            42,
+            48
+          ]
+        },
+        "label": "Plant · L"
+      },
+      "crawl_01": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/crawl_01/leg_l.png",
+          "leg_r": "crawling_baby/front/crawl_01/leg_r.png",
+          "neck": "crawling_baby/front/crawl_01/neck.png",
+          "torso": "crawling_baby/front/crawl_01/torso.png",
+          "arm_l": "crawling_baby/front/crawl_01/arm_l.png",
+          "arm_r": "crawling_baby/front/crawl_01/arm_r.png",
+          "diaper": "crawling_baby/front/crawl_01/diaper.png",
+          "one_piece": "crawling_baby/front/crawl_01/onesie.png",
+          "forearm_l": "crawling_baby/front/crawl_01/forearm_l.png",
+          "forearm_r": "crawling_baby/front/crawl_01/forearm_r.png",
+          "hand_l": "crawling_baby/front/crawl_01/hand_l.png",
+          "hand_r": "crawling_baby/front/crawl_01/hand_r.png",
+          "ear_l": "crawling_baby/front/crawl_01/ear_l.png",
+          "ear_r": "crawling_baby/front/crawl_01/ear_r.png",
+          "head": "crawling_baby/front/crawl_01/head.png",
+          "eyebrows": "crawling_baby/front/crawl_01/eyebrows.png",
+          "eyes": "crawling_baby/front/crawl_01/eyes.png",
+          "mouth": "crawling_baby/front/crawl_01/mouth.png",
+          "hair": "crawling_baby/front/crawl_01/hair.png"
+        },
+        "anchors": {
+          "head": [
+            30,
+            31
+          ],
+          "hair": [
+            30,
+            19
+          ],
+          "ear_l": [
+            16,
+            34
+          ],
+          "ear_r": [
+            44,
+            34
+          ],
+          "neck": [
+            29,
+            42
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            25,
+            40
+          ],
+          "arm_l": [
+            22,
+            44
+          ],
+          "wrist_l": [
+            21,
+            52
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            24,
+            47
+          ],
+          "foot_l": [
+            18,
+            44
+          ],
+          "shoulder_r": [
+            35,
+            40
+          ],
+          "arm_r": [
+            38,
+            44
+          ],
+          "wrist_r": [
+            38,
+            48
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            35,
+            51
+          ],
+          "foot_r": [
+            41,
+            48
+          ]
+        },
+        "label": "Load · L"
+      },
+      "crawl_02": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/crawl_02/leg_l.png",
+          "leg_r": "crawling_baby/front/crawl_02/leg_r.png",
+          "neck": "crawling_baby/front/crawl_02/neck.png",
+          "torso": "crawling_baby/front/crawl_02/torso.png",
+          "arm_l": "crawling_baby/front/crawl_02/arm_l.png",
+          "arm_r": "crawling_baby/front/crawl_02/arm_r.png",
+          "diaper": "crawling_baby/front/crawl_02/diaper.png",
+          "one_piece": "crawling_baby/front/crawl_02/onesie.png",
+          "forearm_l": "crawling_baby/front/crawl_02/forearm_l.png",
+          "forearm_r": "crawling_baby/front/crawl_02/forearm_r.png",
+          "hand_l": "crawling_baby/front/crawl_02/hand_l.png",
+          "hand_r": "crawling_baby/front/crawl_02/hand_r.png",
+          "ear_l": "crawling_baby/front/crawl_02/ear_l.png",
+          "ear_r": "crawling_baby/front/crawl_02/ear_r.png",
+          "head": "crawling_baby/front/crawl_02/head.png",
+          "eyebrows": "crawling_baby/front/crawl_02/eyebrows.png",
+          "eyes": "crawling_baby/front/crawl_02/eyes.png",
+          "mouth": "crawling_baby/front/crawl_02/mouth.png",
+          "hair": "crawling_baby/front/crawl_02/hair.png"
+        },
+        "anchors": {
+          "head": [
+            30,
+            30
+          ],
+          "hair": [
+            30,
+            18
+          ],
+          "ear_l": [
+            16,
+            33
+          ],
+          "ear_r": [
+            44,
+            33
+          ],
+          "neck": [
+            29,
+            41
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            25,
+            40
+          ],
+          "arm_l": [
+            22,
+            44
+          ],
+          "wrist_l": [
+            22,
+            52
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            24,
+            48
+          ],
+          "foot_l": [
+            18,
+            45
+          ],
+          "shoulder_r": [
+            35,
+            40
+          ],
+          "arm_r": [
+            38,
+            44
+          ],
+          "wrist_r": [
+            38,
+            48
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            35,
+            50
+          ],
+          "foot_r": [
+            41,
+            47
+          ]
+        },
+        "label": "Pass · L"
+      },
+      "crawl_03": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/crawl_03/leg_l.png",
+          "leg_r": "crawling_baby/front/crawl_03/leg_r.png",
+          "neck": "crawling_baby/front/crawl_03/neck.png",
+          "torso": "crawling_baby/front/crawl_03/torso.png",
+          "arm_l": "crawling_baby/front/crawl_03/arm_l.png",
+          "arm_r": "crawling_baby/front/crawl_03/arm_r.png",
+          "diaper": "crawling_baby/front/crawl_03/diaper.png",
+          "one_piece": "crawling_baby/front/crawl_03/onesie.png",
+          "forearm_l": "crawling_baby/front/crawl_03/forearm_l.png",
+          "forearm_r": "crawling_baby/front/crawl_03/forearm_r.png",
+          "hand_l": "crawling_baby/front/crawl_03/hand_l.png",
+          "hand_r": "crawling_baby/front/crawl_03/hand_r.png",
+          "ear_l": "crawling_baby/front/crawl_03/ear_l.png",
+          "ear_r": "crawling_baby/front/crawl_03/ear_r.png",
+          "head": "crawling_baby/front/crawl_03/head.png",
+          "eyebrows": "crawling_baby/front/crawl_03/eyebrows.png",
+          "eyes": "crawling_baby/front/crawl_03/eyes.png",
+          "mouth": "crawling_baby/front/crawl_03/mouth.png",
+          "hair": "crawling_baby/front/crawl_03/hair.png"
+        },
+        "anchors": {
+          "head": [
+            30,
+            30
+          ],
+          "hair": [
+            30,
+            18
+          ],
+          "ear_l": [
+            16,
+            33
+          ],
+          "ear_r": [
+            44,
+            33
+          ],
+          "neck": [
+            29,
+            41
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            25,
+            40
+          ],
+          "arm_l": [
+            22,
+            44
+          ],
+          "wrist_l": [
+            23,
+            52
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            24,
+            50
+          ],
+          "foot_l": [
+            17,
+            47
+          ],
+          "shoulder_r": [
+            34,
+            40
+          ],
+          "arm_r": [
+            37,
+            44
+          ],
+          "wrist_r": [
+            37,
+            50
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            35,
+            49
+          ],
+          "foot_r": [
+            41,
+            46
+          ]
+        },
+        "label": "Push · L"
+      },
+      "crawl_04": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/crawl_04/leg_l.png",
+          "leg_r": "crawling_baby/front/crawl_04/leg_r.png",
+          "neck": "crawling_baby/front/crawl_04/neck.png",
+          "torso": "crawling_baby/front/crawl_04/torso.png",
+          "arm_l": "crawling_baby/front/crawl_04/arm_l.png",
+          "arm_r": "crawling_baby/front/crawl_04/arm_r.png",
+          "diaper": "crawling_baby/front/crawl_04/diaper.png",
+          "one_piece": "crawling_baby/front/crawl_04/onesie.png",
+          "forearm_l": "crawling_baby/front/crawl_04/forearm_l.png",
+          "forearm_r": "crawling_baby/front/crawl_04/forearm_r.png",
+          "hand_l": "crawling_baby/front/crawl_04/hand_l.png",
+          "hand_r": "crawling_baby/front/crawl_04/hand_r.png",
+          "ear_l": "crawling_baby/front/crawl_04/ear_l.png",
+          "ear_r": "crawling_baby/front/crawl_04/ear_r.png",
+          "head": "crawling_baby/front/crawl_04/head.png",
+          "eyebrows": "crawling_baby/front/crawl_04/eyebrows.png",
+          "eyes": "crawling_baby/front/crawl_04/eyes.png",
+          "mouth": "crawling_baby/front/crawl_04/mouth.png",
+          "hair": "crawling_baby/front/crawl_04/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            30
+          ],
+          "hair": [
+            31,
+            18
+          ],
+          "ear_l": [
+            17,
+            33
+          ],
+          "ear_r": [
+            45,
+            33
+          ],
+          "neck": [
+            30,
+            41
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            25,
+            40
+          ],
+          "arm_l": [
+            22,
+            44
+          ],
+          "wrist_l": [
+            23,
+            50
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            24,
+            51
+          ],
+          "foot_l": [
+            17,
+            48
+          ],
+          "shoulder_r": [
+            34,
+            40
+          ],
+          "arm_r": [
+            37,
+            44
+          ],
+          "wrist_r": [
+            37,
+            52
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            35,
+            48
+          ],
+          "foot_r": [
+            41,
+            45
+          ]
+        },
+        "label": "Plant · R"
+      },
+      "crawl_05": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/crawl_05/leg_l.png",
+          "leg_r": "crawling_baby/front/crawl_05/leg_r.png",
+          "neck": "crawling_baby/front/crawl_05/neck.png",
+          "torso": "crawling_baby/front/crawl_05/torso.png",
+          "arm_l": "crawling_baby/front/crawl_05/arm_l.png",
+          "arm_r": "crawling_baby/front/crawl_05/arm_r.png",
+          "diaper": "crawling_baby/front/crawl_05/diaper.png",
+          "one_piece": "crawling_baby/front/crawl_05/onesie.png",
+          "forearm_l": "crawling_baby/front/crawl_05/forearm_l.png",
+          "forearm_r": "crawling_baby/front/crawl_05/forearm_r.png",
+          "hand_l": "crawling_baby/front/crawl_05/hand_l.png",
+          "hand_r": "crawling_baby/front/crawl_05/hand_r.png",
+          "ear_l": "crawling_baby/front/crawl_05/ear_l.png",
+          "ear_r": "crawling_baby/front/crawl_05/ear_r.png",
+          "head": "crawling_baby/front/crawl_05/head.png",
+          "eyebrows": "crawling_baby/front/crawl_05/eyebrows.png",
+          "eyes": "crawling_baby/front/crawl_05/eyes.png",
+          "mouth": "crawling_baby/front/crawl_05/mouth.png",
+          "hair": "crawling_baby/front/crawl_05/hair.png"
+        },
+        "anchors": {
+          "head": [
+            32,
+            31
+          ],
+          "hair": [
+            32,
+            19
+          ],
+          "ear_l": [
+            18,
+            34
+          ],
+          "ear_r": [
+            46,
+            34
+          ],
+          "neck": [
+            31,
+            42
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            24,
+            40
+          ],
+          "arm_l": [
+            21,
+            44
+          ],
+          "wrist_l": [
+            21,
+            48
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            24,
+            51
+          ],
+          "foot_l": [
+            18,
+            48
+          ],
+          "shoulder_r": [
+            34,
+            40
+          ],
+          "arm_r": [
+            37,
+            44
+          ],
+          "wrist_r": [
+            38,
+            52
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            35,
+            47
+          ],
+          "foot_r": [
+            41,
+            44
+          ]
+        },
+        "label": "Load · R"
+      },
+      "crawl_06": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/crawl_06/leg_l.png",
+          "leg_r": "crawling_baby/front/crawl_06/leg_r.png",
+          "neck": "crawling_baby/front/crawl_06/neck.png",
+          "torso": "crawling_baby/front/crawl_06/torso.png",
+          "arm_l": "crawling_baby/front/crawl_06/arm_l.png",
+          "arm_r": "crawling_baby/front/crawl_06/arm_r.png",
+          "diaper": "crawling_baby/front/crawl_06/diaper.png",
+          "one_piece": "crawling_baby/front/crawl_06/onesie.png",
+          "forearm_l": "crawling_baby/front/crawl_06/forearm_l.png",
+          "forearm_r": "crawling_baby/front/crawl_06/forearm_r.png",
+          "hand_l": "crawling_baby/front/crawl_06/hand_l.png",
+          "hand_r": "crawling_baby/front/crawl_06/hand_r.png",
+          "ear_l": "crawling_baby/front/crawl_06/ear_l.png",
+          "ear_r": "crawling_baby/front/crawl_06/ear_r.png",
+          "head": "crawling_baby/front/crawl_06/head.png",
+          "eyebrows": "crawling_baby/front/crawl_06/eyebrows.png",
+          "eyes": "crawling_baby/front/crawl_06/eyes.png",
+          "mouth": "crawling_baby/front/crawl_06/mouth.png",
+          "hair": "crawling_baby/front/crawl_06/hair.png"
+        },
+        "anchors": {
+          "head": [
+            32,
+            30
+          ],
+          "hair": [
+            32,
+            18
+          ],
+          "ear_l": [
+            18,
+            33
+          ],
+          "ear_r": [
+            46,
+            33
+          ],
+          "neck": [
+            31,
+            41
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            24,
+            40
+          ],
+          "arm_l": [
+            21,
+            44
+          ],
+          "wrist_l": [
+            21,
+            48
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            24,
+            50
+          ],
+          "foot_l": [
+            18,
+            47
+          ],
+          "shoulder_r": [
+            34,
+            40
+          ],
+          "arm_r": [
+            37,
+            44
+          ],
+          "wrist_r": [
+            37,
+            52
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            35,
+            48
+          ],
+          "foot_r": [
+            41,
+            45
+          ]
+        },
+        "label": "Pass · R"
+      },
+      "crawl_07": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "forearm_l",
+          "forearm_r",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "eyebrows",
+          "eyes",
+          "mouth",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/front/crawl_07/leg_l.png",
+          "leg_r": "crawling_baby/front/crawl_07/leg_r.png",
+          "neck": "crawling_baby/front/crawl_07/neck.png",
+          "torso": "crawling_baby/front/crawl_07/torso.png",
+          "arm_l": "crawling_baby/front/crawl_07/arm_l.png",
+          "arm_r": "crawling_baby/front/crawl_07/arm_r.png",
+          "diaper": "crawling_baby/front/crawl_07/diaper.png",
+          "one_piece": "crawling_baby/front/crawl_07/onesie.png",
+          "forearm_l": "crawling_baby/front/crawl_07/forearm_l.png",
+          "forearm_r": "crawling_baby/front/crawl_07/forearm_r.png",
+          "hand_l": "crawling_baby/front/crawl_07/hand_l.png",
+          "hand_r": "crawling_baby/front/crawl_07/hand_r.png",
+          "ear_l": "crawling_baby/front/crawl_07/ear_l.png",
+          "ear_r": "crawling_baby/front/crawl_07/ear_r.png",
+          "head": "crawling_baby/front/crawl_07/head.png",
+          "eyebrows": "crawling_baby/front/crawl_07/eyebrows.png",
+          "eyes": "crawling_baby/front/crawl_07/eyes.png",
+          "mouth": "crawling_baby/front/crawl_07/mouth.png",
+          "hair": "crawling_baby/front/crawl_07/hair.png"
+        },
+        "anchors": {
+          "head": [
+            32,
+            30
+          ],
+          "hair": [
+            32,
+            18
+          ],
+          "ear_l": [
+            18,
+            33
+          ],
+          "ear_r": [
+            46,
+            33
+          ],
+          "neck": [
+            31,
+            41
+          ],
+          "torso": [
+            30,
+            43
+          ],
+          "waist": [
+            30,
+            46
+          ],
+          "shoulder_l": [
+            25,
+            40
+          ],
+          "arm_l": [
+            22,
+            44
+          ],
+          "wrist_l": [
+            22,
+            50
+          ],
+          "hip_l": [
+            25,
+            48
+          ],
+          "knee_l": [
+            24,
+            49
+          ],
+          "foot_l": [
+            18,
+            46
+          ],
+          "shoulder_r": [
+            34,
+            40
+          ],
+          "arm_r": [
+            37,
+            44
+          ],
+          "wrist_r": [
+            36,
+            52
+          ],
+          "hip_r": [
+            34,
+            48
+          ],
+          "knee_r": [
+            35,
+            50
+          ],
+          "foot_r": [
+            42,
+            47
+          ]
+        },
+        "label": "Push · R"
+      }
+    },
+    "back": {
+      "sit": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "sitting_baby/sit/back/leg_l.png",
+          "leg_r": "sitting_baby/sit/back/leg_r.png",
+          "neck": "sitting_baby/sit/back/neck.png",
+          "torso": "sitting_baby/sit/back/torso.png",
+          "arm_l": "sitting_baby/sit/back/arm_l.png",
+          "arm_r": "sitting_baby/sit/back/arm_r.png",
+          "diaper": "sitting_baby/sit/back/diaper.png",
+          "one_piece": "sitting_baby/sit/back/onesie.png",
+          "hand_l": "sitting_baby/sit/back/hand_l.png",
+          "hand_r": "sitting_baby/sit/back/hand_r.png",
+          "ear_l": "sitting_baby/sit/back/ear_l.png",
+          "ear_r": "sitting_baby/sit/back/ear_r.png",
+          "head": "sitting_baby/sit/back/head.png",
+          "hair": "sitting_baby/sit/back/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            25
+          ],
+          "hair": [
+            31,
+            13
+          ],
+          "neck": [
+            31,
+            36
+          ],
+          "shoulder_l": [
+            23,
+            38
+          ],
+          "shoulder_r": [
+            39,
+            38
+          ],
+          "torso": [
+            31,
+            42
+          ],
+          "waist": [
+            31,
+            45
+          ],
+          "arm_l": [
+            20,
+            42
+          ],
+          "arm_r": [
+            42,
+            42
+          ],
+          "wrist_l": [
+            19,
+            46
+          ],
+          "wrist_r": [
+            43,
+            46
+          ],
+          "hip_l": [
+            25,
+            47
+          ],
+          "hip_r": [
+            37,
+            47
+          ],
+          "knee_l": [
+            21,
+            50
+          ],
+          "knee_r": [
+            41,
+            50
+          ],
+          "foot_l": [
+            17,
+            52
+          ],
+          "foot_r": [
+            46,
+            53
+          ],
+          "ear_l": [
+            17,
+            28
+          ],
+          "ear_r": [
+            45,
+            28
+          ]
+        },
+        "label": "Sitting"
+      },
+      "lean": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/back/lean/leg_l.png",
+          "leg_r": "crawling_baby/back/lean/leg_r.png",
+          "neck": "crawling_baby/back/lean/neck.png",
+          "torso": "crawling_baby/back/lean/torso.png",
+          "arm_l": "crawling_baby/back/lean/arm_l.png",
+          "arm_r": "crawling_baby/back/lean/arm_r.png",
+          "diaper": "crawling_baby/back/lean/diaper.png",
+          "one_piece": "crawling_baby/back/lean/onesie.png",
+          "hand_l": "crawling_baby/back/lean/hand_l.png",
+          "hand_r": "crawling_baby/back/lean/hand_r.png",
+          "ear_l": "crawling_baby/back/lean/ear_l.png",
+          "ear_r": "crawling_baby/back/lean/ear_r.png",
+          "head": "crawling_baby/back/lean/head.png",
+          "hair": "crawling_baby/back/lean/hair.png"
+        },
+        "anchors": {
+          "head": [
+            30,
+            26
+          ],
+          "hair": [
+            30,
+            14
+          ],
+          "ear_l": [
+            16,
+            29
+          ],
+          "ear_r": [
+            44,
+            29
+          ],
+          "neck": [
+            29,
+            37
+          ],
+          "torso": [
+            30,
+            41
+          ],
+          "waist": [
+            30,
+            44
+          ],
+          "shoulder_l": [
+            22,
+            39
+          ],
+          "arm_l": [
+            19,
+            43
+          ],
+          "wrist_l": [
+            19,
+            48
+          ],
+          "hip_l": [
+            25,
+            46
+          ],
+          "knee_l": [
+            23,
+            48
+          ],
+          "foot_l": [
+            17,
+            52
+          ],
+          "shoulder_r": [
+            37,
+            39
+          ],
+          "arm_r": [
+            40,
+            43
+          ],
+          "wrist_r": [
+            40,
+            48
+          ],
+          "hip_r": [
+            34,
+            46
+          ],
+          "knee_r": [
+            36,
+            48
+          ],
+          "foot_r": [
+            42,
+            52
+          ]
+        },
+        "label": "Lean"
+      },
+      "brace": {
+        "order": [
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "arm_l",
+          "arm_r",
+          "diaper",
+          "one_piece",
+          "hand_l",
+          "hand_r",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "leg_l": "crawling_baby/back/brace/leg_l.png",
+          "leg_r": "crawling_baby/back/brace/leg_r.png",
+          "neck": "crawling_baby/back/brace/neck.png",
+          "torso": "crawling_baby/back/brace/torso.png",
+          "arm_l": "crawling_baby/back/brace/arm_l.png",
+          "arm_r": "crawling_baby/back/brace/arm_r.png",
+          "diaper": "crawling_baby/back/brace/diaper.png",
+          "one_piece": "crawling_baby/back/brace/onesie.png",
+          "hand_l": "crawling_baby/back/brace/hand_l.png",
+          "hand_r": "crawling_baby/back/brace/hand_r.png",
+          "ear_l": "crawling_baby/back/brace/ear_l.png",
+          "ear_r": "crawling_baby/back/brace/ear_r.png",
+          "head": "crawling_baby/back/brace/head.png",
+          "hair": "crawling_baby/back/brace/hair.png"
+        },
+        "anchors": {
+          "head": [
+            30,
+            27
+          ],
+          "hair": [
+            30,
+            15
+          ],
+          "ear_l": [
+            16,
+            30
+          ],
+          "ear_r": [
+            44,
+            30
+          ],
+          "neck": [
+            29,
+            38
+          ],
+          "torso": [
+            30,
+            42
+          ],
+          "waist": [
+            30,
+            45
+          ],
+          "shoulder_l": [
+            22,
+            40
+          ],
+          "arm_l": [
+            19,
+            44
+          ],
+          "wrist_l": [
+            19,
+            50
+          ],
+          "hip_l": [
+            25,
+            47
+          ],
+          "knee_l": [
+            24,
+            48
+          ],
+          "foot_l": [
+            18,
+            52
+          ],
+          "shoulder_r": [
+            37,
+            40
+          ],
+          "arm_r": [
+            40,
+            44
+          ],
+          "wrist_r": [
+            40,
+            50
+          ],
+          "hip_r": [
+            34,
+            47
+          ],
+          "knee_r": [
+            35,
+            48
+          ],
+          "foot_r": [
+            41,
+            52
+          ]
+        },
+        "label": "Hands down"
+      },
+      "fold": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/fold/arm_l.png",
+          "arm_r": "crawling_baby/back/fold/arm_r.png",
+          "hand_l": "crawling_baby/back/fold/hand_l.png",
+          "hand_r": "crawling_baby/back/fold/hand_r.png",
+          "leg_l": "crawling_baby/back/fold/leg_l.png",
+          "leg_r": "crawling_baby/back/fold/leg_r.png",
+          "neck": "crawling_baby/back/fold/neck.png",
+          "torso": "crawling_baby/back/fold/torso.png",
+          "diaper": "crawling_baby/back/fold/diaper.png",
+          "one_piece": "crawling_baby/back/fold/onesie.png",
+          "ear_l": "crawling_baby/back/fold/ear_l.png",
+          "ear_r": "crawling_baby/back/fold/ear_r.png",
+          "head": "crawling_baby/back/fold/head.png",
+          "hair": "crawling_baby/back/fold/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            27
+          ],
+          "hair": [
+            31,
+            15
+          ],
+          "ear_l": [
+            17,
+            30
+          ],
+          "ear_r": [
+            45,
+            30
+          ],
+          "neck": [
+            30,
+            38
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            21,
+            37
+          ],
+          "arm_l": [
+            18,
+            41
+          ],
+          "wrist_l": [
+            18,
+            49
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            25,
+            48
+          ],
+          "foot_l": [
+            19,
+            52
+          ],
+          "shoulder_r": [
+            38,
+            37
+          ],
+          "arm_r": [
+            41,
+            41
+          ],
+          "wrist_r": [
+            41,
+            49
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            34,
+            48
+          ],
+          "foot_r": [
+            40,
+            52
+          ]
+        },
+        "label": "Fold legs"
+      },
+      "tuck": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/tuck/arm_l.png",
+          "arm_r": "crawling_baby/back/tuck/arm_r.png",
+          "hand_l": "crawling_baby/back/tuck/hand_l.png",
+          "hand_r": "crawling_baby/back/tuck/hand_r.png",
+          "leg_l": "crawling_baby/back/tuck/leg_l.png",
+          "leg_r": "crawling_baby/back/tuck/leg_r.png",
+          "neck": "crawling_baby/back/tuck/neck.png",
+          "torso": "crawling_baby/back/tuck/torso.png",
+          "diaper": "crawling_baby/back/tuck/diaper.png",
+          "one_piece": "crawling_baby/back/tuck/onesie.png",
+          "ear_l": "crawling_baby/back/tuck/ear_l.png",
+          "ear_r": "crawling_baby/back/tuck/ear_r.png",
+          "head": "crawling_baby/back/tuck/head.png",
+          "hair": "crawling_baby/back/tuck/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            26
+          ],
+          "hair": [
+            31,
+            14
+          ],
+          "ear_l": [
+            17,
+            29
+          ],
+          "ear_r": [
+            45,
+            29
+          ],
+          "neck": [
+            30,
+            37
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            21,
+            37
+          ],
+          "arm_l": [
+            18,
+            41
+          ],
+          "wrist_l": [
+            18,
+            48
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            24,
+            52
+          ],
+          "foot_l": [
+            21,
+            54
+          ],
+          "shoulder_r": [
+            38,
+            37
+          ],
+          "arm_r": [
+            41,
+            41
+          ],
+          "wrist_r": [
+            41,
+            48
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            35,
+            52
+          ],
+          "foot_r": [
+            38,
+            54
+          ]
+        },
+        "label": "Knees under"
+      },
+      "idle": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/idle/arm_l.png",
+          "arm_r": "crawling_baby/back/idle/arm_r.png",
+          "hand_l": "crawling_baby/back/idle/hand_l.png",
+          "hand_r": "crawling_baby/back/idle/hand_r.png",
+          "leg_l": "crawling_baby/back/idle/leg_l.png",
+          "leg_r": "crawling_baby/back/idle/leg_r.png",
+          "neck": "crawling_baby/back/idle/neck.png",
+          "torso": "crawling_baby/back/idle/torso.png",
+          "diaper": "crawling_baby/back/idle/diaper.png",
+          "one_piece": "crawling_baby/back/idle/onesie.png",
+          "ear_l": "crawling_baby/back/idle/ear_l.png",
+          "ear_r": "crawling_baby/back/idle/ear_r.png",
+          "head": "crawling_baby/back/idle/head.png",
+          "hair": "crawling_baby/back/idle/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            25
+          ],
+          "hair": [
+            31,
+            13
+          ],
+          "ear_l": [
+            17,
+            28
+          ],
+          "ear_r": [
+            45,
+            28
+          ],
+          "neck": [
+            30,
+            36
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            21,
+            37
+          ],
+          "arm_l": [
+            18,
+            41
+          ],
+          "wrist_l": [
+            18,
+            48
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            24,
+            51
+          ],
+          "foot_l": [
+            22,
+            54
+          ],
+          "shoulder_r": [
+            38,
+            37
+          ],
+          "arm_r": [
+            41,
+            41
+          ],
+          "wrist_r": [
+            41,
+            48
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            35,
+            51
+          ],
+          "foot_r": [
+            37,
+            54
+          ]
+        },
+        "label": "On all fours"
+      },
+      "crawl_00": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/crawl_00/arm_l.png",
+          "arm_r": "crawling_baby/back/crawl_00/arm_r.png",
+          "hand_l": "crawling_baby/back/crawl_00/hand_l.png",
+          "hand_r": "crawling_baby/back/crawl_00/hand_r.png",
+          "leg_l": "crawling_baby/back/crawl_00/leg_l.png",
+          "leg_r": "crawling_baby/back/crawl_00/leg_r.png",
+          "neck": "crawling_baby/back/crawl_00/neck.png",
+          "torso": "crawling_baby/back/crawl_00/torso.png",
+          "diaper": "crawling_baby/back/crawl_00/diaper.png",
+          "one_piece": "crawling_baby/back/crawl_00/onesie.png",
+          "ear_l": "crawling_baby/back/crawl_00/ear_l.png",
+          "ear_r": "crawling_baby/back/crawl_00/ear_r.png",
+          "head": "crawling_baby/back/crawl_00/head.png",
+          "hair": "crawling_baby/back/crawl_00/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            25
+          ],
+          "hair": [
+            31,
+            13
+          ],
+          "ear_l": [
+            17,
+            28
+          ],
+          "ear_r": [
+            45,
+            28
+          ],
+          "neck": [
+            30,
+            36
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            21,
+            37
+          ],
+          "arm_l": [
+            18,
+            41
+          ],
+          "wrist_l": [
+            19,
+            46
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            24,
+            53
+          ],
+          "foot_l": [
+            22,
+            54
+          ],
+          "shoulder_r": [
+            38,
+            37
+          ],
+          "arm_r": [
+            41,
+            41
+          ],
+          "wrist_r": [
+            41,
+            49
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            35,
+            49
+          ],
+          "foot_r": [
+            37,
+            54
+          ]
+        },
+        "label": "Plant · L"
+      },
+      "crawl_01": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/crawl_01/arm_l.png",
+          "arm_r": "crawling_baby/back/crawl_01/arm_r.png",
+          "hand_l": "crawling_baby/back/crawl_01/hand_l.png",
+          "hand_r": "crawling_baby/back/crawl_01/hand_r.png",
+          "leg_l": "crawling_baby/back/crawl_01/leg_l.png",
+          "leg_r": "crawling_baby/back/crawl_01/leg_r.png",
+          "neck": "crawling_baby/back/crawl_01/neck.png",
+          "torso": "crawling_baby/back/crawl_01/torso.png",
+          "diaper": "crawling_baby/back/crawl_01/diaper.png",
+          "one_piece": "crawling_baby/back/crawl_01/onesie.png",
+          "ear_l": "crawling_baby/back/crawl_01/ear_l.png",
+          "ear_r": "crawling_baby/back/crawl_01/ear_r.png",
+          "head": "crawling_baby/back/crawl_01/head.png",
+          "hair": "crawling_baby/back/crawl_01/hair.png"
+        },
+        "anchors": {
+          "head": [
+            30,
+            26
+          ],
+          "hair": [
+            30,
+            14
+          ],
+          "ear_l": [
+            16,
+            29
+          ],
+          "ear_r": [
+            44,
+            29
+          ],
+          "neck": [
+            29,
+            37
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            21,
+            37
+          ],
+          "arm_l": [
+            18,
+            41
+          ],
+          "wrist_l": [
+            19,
+            47
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            24,
+            51
+          ],
+          "foot_l": [
+            22,
+            52
+          ],
+          "shoulder_r": [
+            39,
+            37
+          ],
+          "arm_r": [
+            42,
+            41
+          ],
+          "wrist_r": [
+            42,
+            48
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            35,
+            50
+          ],
+          "foot_r": [
+            37,
+            54
+          ]
+        },
+        "label": "Load · L"
+      },
+      "crawl_02": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/crawl_02/arm_l.png",
+          "arm_r": "crawling_baby/back/crawl_02/arm_r.png",
+          "hand_l": "crawling_baby/back/crawl_02/hand_l.png",
+          "hand_r": "crawling_baby/back/crawl_02/hand_r.png",
+          "leg_l": "crawling_baby/back/crawl_02/leg_l.png",
+          "leg_r": "crawling_baby/back/crawl_02/leg_r.png",
+          "neck": "crawling_baby/back/crawl_02/neck.png",
+          "torso": "crawling_baby/back/crawl_02/torso.png",
+          "diaper": "crawling_baby/back/crawl_02/diaper.png",
+          "one_piece": "crawling_baby/back/crawl_02/onesie.png",
+          "ear_l": "crawling_baby/back/crawl_02/ear_l.png",
+          "ear_r": "crawling_baby/back/crawl_02/ear_r.png",
+          "head": "crawling_baby/back/crawl_02/head.png",
+          "hair": "crawling_baby/back/crawl_02/hair.png"
+        },
+        "anchors": {
+          "head": [
+            30,
+            25
+          ],
+          "hair": [
+            30,
+            13
+          ],
+          "ear_l": [
+            16,
+            28
+          ],
+          "ear_r": [
+            44,
+            28
+          ],
+          "neck": [
+            29,
+            36
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            21,
+            37
+          ],
+          "arm_l": [
+            18,
+            41
+          ],
+          "wrist_l": [
+            18,
+            48
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            24,
+            49
+          ],
+          "foot_l": [
+            22,
+            50
+          ],
+          "shoulder_r": [
+            39,
+            37
+          ],
+          "arm_r": [
+            42,
+            41
+          ],
+          "wrist_r": [
+            42,
+            46
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            35,
+            51
+          ],
+          "foot_r": [
+            37,
+            54
+          ]
+        },
+        "label": "Pass · L"
+      },
+      "crawl_03": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/crawl_03/arm_l.png",
+          "arm_r": "crawling_baby/back/crawl_03/arm_r.png",
+          "hand_l": "crawling_baby/back/crawl_03/hand_l.png",
+          "hand_r": "crawling_baby/back/crawl_03/hand_r.png",
+          "leg_l": "crawling_baby/back/crawl_03/leg_l.png",
+          "leg_r": "crawling_baby/back/crawl_03/leg_r.png",
+          "neck": "crawling_baby/back/crawl_03/neck.png",
+          "torso": "crawling_baby/back/crawl_03/torso.png",
+          "diaper": "crawling_baby/back/crawl_03/diaper.png",
+          "one_piece": "crawling_baby/back/crawl_03/onesie.png",
+          "ear_l": "crawling_baby/back/crawl_03/ear_l.png",
+          "ear_r": "crawling_baby/back/crawl_03/ear_r.png",
+          "head": "crawling_baby/back/crawl_03/head.png",
+          "hair": "crawling_baby/back/crawl_03/hair.png"
+        },
+        "anchors": {
+          "head": [
+            30,
+            25
+          ],
+          "hair": [
+            30,
+            13
+          ],
+          "ear_l": [
+            16,
+            28
+          ],
+          "ear_r": [
+            44,
+            28
+          ],
+          "neck": [
+            29,
+            36
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            21,
+            37
+          ],
+          "arm_l": [
+            18,
+            41
+          ],
+          "wrist_l": [
+            18,
+            49
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            24,
+            48
+          ],
+          "foot_l": [
+            22,
+            52
+          ],
+          "shoulder_r": [
+            38,
+            37
+          ],
+          "arm_r": [
+            41,
+            41
+          ],
+          "wrist_r": [
+            41,
+            45
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            35,
+            52
+          ],
+          "foot_r": [
+            37,
+            54
+          ]
+        },
+        "label": "Push · L"
+      },
+      "crawl_04": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/crawl_04/arm_l.png",
+          "arm_r": "crawling_baby/back/crawl_04/arm_r.png",
+          "hand_l": "crawling_baby/back/crawl_04/hand_l.png",
+          "hand_r": "crawling_baby/back/crawl_04/hand_r.png",
+          "leg_l": "crawling_baby/back/crawl_04/leg_l.png",
+          "leg_r": "crawling_baby/back/crawl_04/leg_r.png",
+          "neck": "crawling_baby/back/crawl_04/neck.png",
+          "torso": "crawling_baby/back/crawl_04/torso.png",
+          "diaper": "crawling_baby/back/crawl_04/diaper.png",
+          "one_piece": "crawling_baby/back/crawl_04/onesie.png",
+          "ear_l": "crawling_baby/back/crawl_04/ear_l.png",
+          "ear_r": "crawling_baby/back/crawl_04/ear_r.png",
+          "head": "crawling_baby/back/crawl_04/head.png",
+          "hair": "crawling_baby/back/crawl_04/hair.png"
+        },
+        "anchors": {
+          "head": [
+            31,
+            25
+          ],
+          "hair": [
+            31,
+            13
+          ],
+          "ear_l": [
+            17,
+            28
+          ],
+          "ear_r": [
+            45,
+            28
+          ],
+          "neck": [
+            30,
+            36
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            21,
+            37
+          ],
+          "arm_l": [
+            18,
+            41
+          ],
+          "wrist_l": [
+            18,
+            49
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            24,
+            49
+          ],
+          "foot_l": [
+            22,
+            54
+          ],
+          "shoulder_r": [
+            38,
+            37
+          ],
+          "arm_r": [
+            41,
+            41
+          ],
+          "wrist_r": [
+            40,
+            46
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            35,
+            53
+          ],
+          "foot_r": [
+            37,
+            54
+          ]
+        },
+        "label": "Plant · R"
+      },
+      "crawl_05": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/crawl_05/arm_l.png",
+          "arm_r": "crawling_baby/back/crawl_05/arm_r.png",
+          "hand_l": "crawling_baby/back/crawl_05/hand_l.png",
+          "hand_r": "crawling_baby/back/crawl_05/hand_r.png",
+          "leg_l": "crawling_baby/back/crawl_05/leg_l.png",
+          "leg_r": "crawling_baby/back/crawl_05/leg_r.png",
+          "neck": "crawling_baby/back/crawl_05/neck.png",
+          "torso": "crawling_baby/back/crawl_05/torso.png",
+          "diaper": "crawling_baby/back/crawl_05/diaper.png",
+          "one_piece": "crawling_baby/back/crawl_05/onesie.png",
+          "ear_l": "crawling_baby/back/crawl_05/ear_l.png",
+          "ear_r": "crawling_baby/back/crawl_05/ear_r.png",
+          "head": "crawling_baby/back/crawl_05/head.png",
+          "hair": "crawling_baby/back/crawl_05/hair.png"
+        },
+        "anchors": {
+          "head": [
+            32,
+            26
+          ],
+          "hair": [
+            32,
+            14
+          ],
+          "ear_l": [
+            18,
+            29
+          ],
+          "ear_r": [
+            46,
+            29
+          ],
+          "neck": [
+            31,
+            37
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            20,
+            37
+          ],
+          "arm_l": [
+            17,
+            41
+          ],
+          "wrist_l": [
+            17,
+            48
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            24,
+            50
+          ],
+          "foot_l": [
+            22,
+            54
+          ],
+          "shoulder_r": [
+            38,
+            37
+          ],
+          "arm_r": [
+            41,
+            41
+          ],
+          "wrist_r": [
+            40,
+            47
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            35,
+            51
+          ],
+          "foot_r": [
+            37,
+            52
+          ]
+        },
+        "label": "Load · R"
+      },
+      "crawl_06": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/crawl_06/arm_l.png",
+          "arm_r": "crawling_baby/back/crawl_06/arm_r.png",
+          "hand_l": "crawling_baby/back/crawl_06/hand_l.png",
+          "hand_r": "crawling_baby/back/crawl_06/hand_r.png",
+          "leg_l": "crawling_baby/back/crawl_06/leg_l.png",
+          "leg_r": "crawling_baby/back/crawl_06/leg_r.png",
+          "neck": "crawling_baby/back/crawl_06/neck.png",
+          "torso": "crawling_baby/back/crawl_06/torso.png",
+          "diaper": "crawling_baby/back/crawl_06/diaper.png",
+          "one_piece": "crawling_baby/back/crawl_06/onesie.png",
+          "ear_l": "crawling_baby/back/crawl_06/ear_l.png",
+          "ear_r": "crawling_baby/back/crawl_06/ear_r.png",
+          "head": "crawling_baby/back/crawl_06/head.png",
+          "hair": "crawling_baby/back/crawl_06/hair.png"
+        },
+        "anchors": {
+          "head": [
+            32,
+            25
+          ],
+          "hair": [
+            32,
+            13
+          ],
+          "ear_l": [
+            18,
+            28
+          ],
+          "ear_r": [
+            46,
+            28
+          ],
+          "neck": [
+            31,
+            36
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            20,
+            37
+          ],
+          "arm_l": [
+            17,
+            41
+          ],
+          "wrist_l": [
+            17,
+            46
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            24,
+            51
+          ],
+          "foot_l": [
+            22,
+            54
+          ],
+          "shoulder_r": [
+            38,
+            37
+          ],
+          "arm_r": [
+            41,
+            41
+          ],
+          "wrist_r": [
+            41,
+            48
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            35,
+            49
+          ],
+          "foot_r": [
+            37,
+            50
+          ]
+        },
+        "label": "Pass · R"
+      },
+      "crawl_07": {
+        "order": [
+          "arm_l",
+          "arm_r",
+          "hand_l",
+          "hand_r",
+          "leg_l",
+          "leg_r",
+          "neck",
+          "torso",
+          "diaper",
+          "one_piece",
+          "ear_l",
+          "ear_r",
+          "head",
+          "hair"
+        ],
+        "paths": {
+          "arm_l": "crawling_baby/back/crawl_07/arm_l.png",
+          "arm_r": "crawling_baby/back/crawl_07/arm_r.png",
+          "hand_l": "crawling_baby/back/crawl_07/hand_l.png",
+          "hand_r": "crawling_baby/back/crawl_07/hand_r.png",
+          "leg_l": "crawling_baby/back/crawl_07/leg_l.png",
+          "leg_r": "crawling_baby/back/crawl_07/leg_r.png",
+          "neck": "crawling_baby/back/crawl_07/neck.png",
+          "torso": "crawling_baby/back/crawl_07/torso.png",
+          "diaper": "crawling_baby/back/crawl_07/diaper.png",
+          "one_piece": "crawling_baby/back/crawl_07/onesie.png",
+          "ear_l": "crawling_baby/back/crawl_07/ear_l.png",
+          "ear_r": "crawling_baby/back/crawl_07/ear_r.png",
+          "head": "crawling_baby/back/crawl_07/head.png",
+          "hair": "crawling_baby/back/crawl_07/hair.png"
+        },
+        "anchors": {
+          "head": [
+            32,
+            25
+          ],
+          "hair": [
+            32,
+            13
+          ],
+          "ear_l": [
+            18,
+            28
+          ],
+          "ear_r": [
+            46,
+            28
+          ],
+          "neck": [
+            31,
+            36
+          ],
+          "torso": [
+            30,
+            39
+          ],
+          "waist": [
+            30,
+            42
+          ],
+          "shoulder_l": [
+            21,
+            37
+          ],
+          "arm_l": [
+            18,
+            41
+          ],
+          "wrist_l": [
+            18,
+            45
+          ],
+          "hip_l": [
+            25,
+            44
+          ],
+          "knee_l": [
+            24,
+            52
+          ],
+          "foot_l": [
+            22,
+            54
+          ],
+          "shoulder_r": [
+            38,
+            37
+          ],
+          "arm_r": [
+            41,
+            41
+          ],
+          "wrist_r": [
+            41,
+            49
+          ],
+          "hip_r": [
+            34,
+            44
+          ],
+          "knee_r": [
+            35,
+            48
+          ],
+          "foot_r": [
+            37,
+            52
+          ]
+        },
+        "label": "Push · R"
+      }
+    }
+  }
+}

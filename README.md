@@ -17,4 +17,6 @@ The installer combines the 17 files in [asset-pack](asset-pack), checks their SH
 - [Resources](resources) contain clothing catalogs, hair fits, and hats.
 - [Tests](tests) and [tools](tools) cover individual systems.
 
-This snapshot includes the v30 toddler Merfolk wardrobe files. The packed assets are a snapshot. To track later art edits, add the changed files explicitly with `git add -f -- assets/path/to/file`. Keep the original pack together.
+This v33 update includes the Merfolk wardrobe, the [sitting Baby](SITTING_BABY_INTEGRATION.md) and the [crawling Baby](BABY_CRAWLING.md). Choose **New Life → Baby Movement Test** to try crawling in the Bedroom. Move with WASD or the arrow keys and press Space to switch between sitting and crawling.
+
+The new files in `assets/` work alongside the original v30 asset pack. The packed assets are a snapshot. To track later art edits, add the changed files explicitly with `git add -f -- assets/path/to/file`. Keep the original pack together.

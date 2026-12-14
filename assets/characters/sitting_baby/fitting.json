@@ -1,0 +1,312 @@
+{
+  "stage": "infant",
+  "pose": "sit",
+  "size": [
+    64,
+    64
+  ],
+  "origin": [
+    32,
+    56
+  ],
+  "slots": {
+    "diaper": "Base diaper",
+    "one_piece": "One-piece clothing"
+  },
+  "items": {
+    "basic_diaper": {
+      "slot": "diaper",
+      "views": {
+        "front": "sit/front/diaper.png",
+        "back": "sit/back/diaper.png"
+      }
+    },
+    "basic_onesie": {
+      "slot": "one_piece",
+      "views": {
+        "front": "sit/front/onesie.png",
+        "back": "sit/back/onesie.png"
+      }
+    }
+  },
+  "layers": [
+    {
+      "id": "leg_l",
+      "label": "Left leg and foot",
+      "kind": "skin"
+    },
+    {
+      "id": "leg_r",
+      "label": "Right leg and foot",
+      "kind": "skin"
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "kind": "skin"
+    },
+    {
+      "id": "torso",
+      "label": "Torso and joined seat",
+      "kind": "skin"
+    },
+    {
+      "id": "arm_l",
+      "label": "Left arm",
+      "kind": "skin"
+    },
+    {
+      "id": "arm_r",
+      "label": "Right arm",
+      "kind": "skin"
+    },
+    {
+      "id": "diaper",
+      "label": "Diaper",
+      "kind": "slot"
+    },
+    {
+      "id": "one_piece",
+      "label": "Short-sleeved onesie",
+      "kind": "slot"
+    },
+    {
+      "id": "hand_l",
+      "label": "Left hand",
+      "kind": "skin"
+    },
+    {
+      "id": "hand_r",
+      "label": "Right hand",
+      "kind": "skin"
+    },
+    {
+      "id": "ear_l",
+      "label": "Left ear",
+      "kind": "skin"
+    },
+    {
+      "id": "ear_r",
+      "label": "Right ear",
+      "kind": "skin"
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "kind": "skin"
+    },
+    {
+      "id": "eyebrows",
+      "label": "Eyebrows",
+      "kind": "face"
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "kind": "face"
+    },
+    {
+      "id": "mouth",
+      "label": "Mouth and adjacent skin pixels",
+      "kind": "skin"
+    },
+    {
+      "id": "hair",
+      "label": "Short infant hair",
+      "kind": "hair"
+    }
+  ],
+  "views": {
+    "front": {
+      "layers": {
+        "leg_l": "sit/front/leg_l.png",
+        "leg_r": "sit/front/leg_r.png",
+        "neck": "sit/front/neck.png",
+        "torso": "sit/front/torso.png",
+        "arm_l": "sit/front/arm_l.png",
+        "arm_r": "sit/front/arm_r.png",
+        "hand_l": "sit/front/hand_l.png",
+        "hand_r": "sit/front/hand_r.png",
+        "ear_l": "sit/front/ear_l.png",
+        "ear_r": "sit/front/ear_r.png",
+        "head": "sit/front/head.png",
+        "eyebrows": "sit/front/eyebrows.png",
+        "eyes": "sit/front/eyes.png",
+        "mouth": "sit/front/mouth.png",
+        "hair": "sit/front/hair.png"
+      },
+      "anchors": {
+        "head": [
+          31,
+          25
+        ],
+        "hair": [
+          31,
+          13
+        ],
+        "neck": [
+          31,
+          36
+        ],
+        "shoulder_l": [
+          23,
+          38
+        ],
+        "shoulder_r": [
+          39,
+          38
+        ],
+        "torso": [
+          31,
+          42
+        ],
+        "waist": [
+          31,
+          45
+        ],
+        "arm_l": [
+          20,
+          42
+        ],
+        "arm_r": [
+          42,
+          42
+        ],
+        "wrist_l": [
+          19,
+          46
+        ],
+        "wrist_r": [
+          43,
+          46
+        ],
+        "hip_l": [
+          25,
+          46
+        ],
+        "hip_r": [
+          37,
+          46
+        ],
+        "knee_l": [
+          21,
+          49
+        ],
+        "knee_r": [
+          41,
+          49
+        ],
+        "foot_l": [
+          17,
+          52
+        ],
+        "foot_r": [
+          46,
+          53
+        ],
+        "ear_l": [
+          17,
+          28
+        ],
+        "ear_r": [
+          45,
+          28
+        ]
+      }
+    },
+    "back": {
+      "layers": {
+        "leg_l": "sit/back/leg_l.png",
+        "leg_r": "sit/back/leg_r.png",
+        "neck": "sit/back/neck.png",
+        "torso": "sit/back/torso.png",
+        "arm_l": "sit/back/arm_l.png",
+        "arm_r": "sit/back/arm_r.png",
+        "hand_l": "sit/back/hand_l.png",
+        "hand_r": "sit/back/hand_r.png",
+        "ear_l": "sit/back/ear_l.png",
+        "ear_r": "sit/back/ear_r.png",
+        "head": "sit/back/head.png",
+        "hair": "sit/back/hair.png"
+      },
+      "anchors": {
+        "head": [
+          31,
+          25
+        ],
+        "hair": [
+          31,
+          13
+        ],
+        "neck": [
+          31,
+          36
+        ],
+        "shoulder_l": [
+          23,
+          38
+        ],
+        "shoulder_r": [
+          39,
+          38
+        ],
+        "torso": [
+          31,
+          42
+        ],
+        "waist": [
+          31,
+          45
+        ],
+        "arm_l": [
+          20,
+          42
+        ],
+        "arm_r": [
+          42,
+          42
+        ],
+        "wrist_l": [
+          19,
+          46
+        ],
+        "wrist_r": [
+          43,
+          46
+        ],
+        "hip_l": [
+          25,
+          47
+        ],
+        "hip_r": [
+          37,
+          47
+        ],
+        "knee_l": [
+          21,
+          50
+        ],
+        "knee_r": [
+          41,
+          50
+        ],
+        "foot_l": [
+          17,
+          52
+        ],
+        "foot_r": [
+          46,
+          53
+        ],
+        "ear_l": [
+          17,
+          28
+        ],
+        "ear_r": [
+          45,
+          28
+        ]
+      }
+    }
+  }
+}

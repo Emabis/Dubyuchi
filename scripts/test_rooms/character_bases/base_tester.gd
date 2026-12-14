@@ -1,10 +1,12 @@
 extends Node2D
 ## One controller for five actual age rooms and the six-stage lineup.
 const Profiles = preload("res://scripts/characters/foundation/base_profiles.gd")
+const MermaidControls = preload("res://scripts/characters/merfolk/mermaid_wardrobe_controls.gd")
 const SkinPalettes = preload("res://scripts/appearance/skin_palettes.gd")
 const MarkingControls = preload("res://scripts/appearance/face_marking_controls.gd")
 const JewelryControls = preload("res://scripts/characters/jewelry/jewelry_controls.gd")
 const SKIN_TONES = SkinPalettes.TONES
+const SittingBaby = preload("res://scripts/characters/foundation/sitting_baby.gd")
 const PLAYER = preload("res://scenes/player_character.tscn")
 const PANEL = preload("res://assets/ui/dubyuchi_needs/panel.png")
 const NORMAL = preload("res://assets/ui/dubyuchi_inventory/button_normal.png")
@@ -14,6 +16,7 @@ const PRESSED = preload("res://assets/ui/dubyuchi_inventory/button_pressed.png")
 @export var lineup: bool = false
 var actors: Array[Node2D] = []
 var toddler: Node2D
+var sitting_baby: SittingBaby
 var status: Label
 var ear_mode := "HUMAN"
 var horn_mode := false
@@ -34,15 +37,20 @@ func _ready() -> void:
 	camera.position = Vector2(0, -100) if lineup else Vector2(100, -75)
 	add_child(camera)
 	if lineup:
+		sitting_baby = SittingBaby.new()
+		sitting_baby.name = "SittingBaby"
+		sitting_baby.position = Vector2(-270, 0)
+		add_child(sitting_baby)
+		sitting_baby.position.y -= visual_floor(sitting_baby)
 		toddler = PLAYER.instantiate()
 		toddler.name = "ApprovedToddler"
 		toddler.sync_age_with_time_manager = false
 		toddler.movement_enabled = false
-		toddler.position = Vector2(-250, 0)
+		toddler.position = Vector2(-180, 0)
 		add_child(toddler)
 		toddler.position.y -= visual_floor(toddler)
 		for i in Profiles.STAGES.size():
-			spawn(Profiles.STAGES[i], Vector2(-150 + i * 100, 0))
+			spawn(Profiles.STAGES[i], Vector2(-90 + i * 90, 0))
 	else:
 		spawn(stage, Vector2.ZERO)
 	build_ui()
@@ -148,6 +156,8 @@ func set_horns(value: bool) -> void:
 
 func set_skin(value: Color) -> void:
 	skin = value
+	if sitting_baby != null:
+		sitting_baby.set_skin(SkinPalettes.palette_id(value))
 	for actor in actors:
 		actor.apply_skin_tone(value)
 	if toddler != null:
@@ -203,8 +213,21 @@ func build_ui() -> void:
 	header.add_theme_constant_override("separation", 15)
 	layout.add_child(header)
 	header.add_child(status)
+	if lineup:
+		button(header, "TURN BABY", _turn_baby)
 	var jewelry_picker := JewelryControls.install(canvas)
 	button(header, "JEWELRY", func(): _open_jewelry(jewelry_picker), 100)
+	var mermaid_wardrobes: Array = []
+	for actor in actors:
+		var wardrobe := actor.get_node_or_null("MermaidWardrobe")
+		if wardrobe != null:
+			mermaid_wardrobes.append(wardrobe)
+	if not mermaid_wardrobes.is_empty():
+		var mermaid_picker := MermaidControls.new()
+		mermaid_picker.name = "MermaidWardrobeControls"
+		canvas.add_child(mermaid_picker)
+		mermaid_picker.setup(mermaid_wardrobes)
+		button(header, "MERMAID WARDROBE", mermaid_picker.open_wardrobe, 175)
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 10)
 	layout.add_child(row)
@@ -262,11 +285,11 @@ func build_ui() -> void:
 			230
 		)
 	if lineup:
-		var labels := ["TODDLER", "CHILD", "TEEN", "ADULT", "MIDDLE-AGED", "ELDER"]
+		var labels := ["BABY", "TODDLER", "CHILD", "TEEN", "ADULT", "MIDDLE-AGED", "ELDER"]
 		for i in labels.size():
 			var label := Label.new()
 			label.text = labels[i]
-			label.position = Vector2(80 + i * 200, 584)
+			label.position = Vector2(20 + i * 180, 584)
 			label.size = Vector2(160, 28)
 			label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 			root.add_child(label)
@@ -306,6 +329,10 @@ func build_ui() -> void:
 		female_controls.setup(self, root, actors[0].get_node("FemaleClothing"))
 		var male_controls = MaleClothingControls.new()
 		male_controls.setup(self, root, actors[0])
+
+
+func _turn_baby() -> void:
+	sitting_baby.set_facing("back" if sitting_baby.facing == "front" else "front")
 
 
 func _open_jewelry(popup: PopupPanel) -> void:
