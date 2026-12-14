@@ -56,6 +56,34 @@
       ],
       "adaptation_note": "UI assets may be resized, cropped, or adapted for use in Dubyuchi.",
       "endorsement_note": "Use of this asset pack does not imply endorsement of Dubyuchi by its creator."
+    },
+    {
+      "category": "THIRD-PARTY ASSETS",
+      "subcategory": "Furniture",
+      "asset_pack": "Modern Interiors",
+      "creator": "LimeZu",
+      "creator_store": "https://limezu.itch.io/moderninteriors",
+      "license": "Proprietary asset license (separate acquisition required)",
+      "license_url": "https://limezu.itch.io/moderninteriors",
+      "used_for": [
+        "Furniture, fixtures and interior atlases"
+      ],
+      "adaptation_note": "Atlases may be cropped and adapted for game use under their separate license; raw redistribution is not permitted.",
+      "endorsement_note": "No endorsement is implied."
+    },
+    {
+      "category": "THIRD-PARTY ASSETS",
+      "subcategory": "Other Assets",
+      "asset_pack": "AI Assistant Hub",
+      "creator": "Flamx Games",
+      "creator_store": "https://github.com/FlamxGames/godot-ai-assistant-hub",
+      "license": "MIT (Copyright 2024-2026 Flamx Games)",
+      "license_url": "https://github.com/FlamxGames/godot-ai-assistant-hub/blob/main/LICENSE",
+      "used_for": [
+        "Godot editor development assistance"
+      ],
+      "adaptation_note": "The plugin retains its upstream license.",
+      "endorsement_note": "No endorsement is implied."
     }
   ]
 }
