@@ -52,6 +52,16 @@ At the same time, the use of AI alone should not determine whether a creative pr
 
 Dubyuchi aims to demonstrate a different approach: iterative, transparent development in which generated work is reviewed, rejected, revised, tested, and integrated into a coherent creative vision. The goal is not to prove that AI can replace artists or programmers. It is to explore what people can create when technical barriers are reduced, and to encourage creative communities to evaluate projects on their actual design, execution, originality, and responsible development rather than on a label alone.
 
+### Learning alongside AI in a changing creative landscape
+
+We are living in an era in which artificial intelligence is developing rapidly. As these tools become more capable and influence how people create software, art, stories, and games, Dubyuchi takes the position that this is an important time to engage with the technology, understand it, and learn how to use it responsibly.
+
+Rather than waiting for AI to mature before exploring its creative possibilities, Dubyuchi is being developed alongside that evolution. The project is a learning experience in itself: discovering what AI can and cannot accomplish, identifying its mistakes, improving how creative ideas are communicated, and learning how to turn generated work into functional, cohesive systems.
+
+This means developing two things at once: the game itself and a better understanding of AI-assisted creation. As AI tools evolve, the project's development methods can evolve with them. The aim is not to accept every technological change uncritically, but to participate in that change with curiosity, critical judgment, and a willingness to learn.
+
+Through open-source development, Dubyuchi hopes to make that learning process accessible to others, especially aspiring artists, writers, game developers, and independent creators who may not know where to begin. By sharing practical experiences, limitations, mistakes, and discoveries, the project aims to help others develop their own creative workflows instead of feeling excluded from the opportunities that emerging technologies may offer.
+
 ### Development principles
 
 - **Accessibility:** Explore how AI-assisted tools can enable beginners and independent creators to pursue projects that might otherwise be beyond their current technical abilities.
