@@ -13,6 +13,12 @@ func check(ok: bool, detail: String) -> void:
 func run() -> void:
     change_scene_to_file(ProjectSettings.get_setting("application/run/main_scene"))
     await scene_changed
+    check(current_scene.scene_file_path == "res://scenes/title_screen.tscn", "Title screen")
+    current_scene._start_game()
+    await scene_changed
+    check(current_scene.get_node("HomeBedroomButton").disabled, "Bedroom must stay closed")
+    current_scene.get_node("BabyMovementTestButton").pressed.emit()
+    await scene_changed
     var room := current_scene
     var baby = room.actor
     var start: Vector2 = baby.position
@@ -66,5 +72,8 @@ func run() -> void:
     room._reset()
     for i in 60: await physics_frame
     check(baby.position == start and baby.pose == "sit" and baby.facing == "front", "Reset")
+    room.get_node("BackToMenu").pressed.emit()
+    await scene_changed
+    check(current_scene.scene_file_path == "res://scenes/new_life.tscn", "Back to menu")
     print("Public baby room failures: ", failures)
     quit(1 if failures else 0)

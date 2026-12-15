@@ -34,3 +34,4 @@ exports/
 /asset-pack/assets.tar.xz.*
 
 /override.godot
+/asset-pack/game.tar.xz.*

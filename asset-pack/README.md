@@ -1,7 +1,7 @@
-# Asset pack withheld
+# Public game assets
 
-The legacy assets.tar.xz split archive was removed from the current public branch because it included 22 Modern Interiors PNGs. Do not restore it to the public repository until its contents have been cleared and restricted assets excluded.
+The 17 files named `game.tar.xz.00` through `game.tar.xz.16` form one archive. Follow the [installation instructions](../README.md#first-launch). The SHA-256 of the combined file is `95e5d1cc1c49a07f042b74dc430705d255718965402dbef554ad29fe72217c41`.
 
-The full private project and locally acquired Modern Interiors assets are unaffected. See [the public demo instructions](../README.md#public-baby-movement-test) and [third-party notices](../THIRD_PARTY_NOTICES.md).
+The archive contains 50,964 files from v33, including characters, clothes, hair, UI, toys, toddler items and xylophone sounds. The baby layers, title image and Merfolk youth overlays are tracked separately. The archive excludes the Modern Interiors directory, the bathroom cabinet sheet, generated imports and preview GIF. The installer never needs an older archive.
 
-Historical Git commits still contain the archive; removing these files from main does not purge Git history.
+The legacy `assets.tar.xz` archive contained 22 LimeZu PNGs. It remains in earlier Git history. Do not restore or redistribute it. See [third-party notices](../THIRD_PARTY_NOTICES.md).

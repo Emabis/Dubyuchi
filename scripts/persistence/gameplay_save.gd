@@ -253,6 +253,8 @@ func load_game() -> bool:
 		if slot.get("gameplay") is Dictionary
 		else ""
 	)
+	if saved_room == BedroomState.ROOM:
+		return _message("BEDROOM UNAVAILABLE", "This save needs the private furniture pack. Your save is unchanged.")
 	var codec = BedroomState.new() if saved_room == BedroomState.ROOM else state_data
 	if not codec.validate(slot.get("gameplay")):
 		return _message("SAVE COULD NOT BE LOADED", codec.error)

@@ -13,7 +13,9 @@ func _ready() -> void:
     actor.scale = Vector2.ONE * 4
     actor.position = START
     add_child(actor)
-    _label("Dubyuchi", Rect2(40, 14, 200, 48), 32)
+    var back := _button("Back to menu", 40, _back)
+    back.position.y = 8
+    back.name = "BackToMenu"
     _label("Baby Movement Test", Rect2(1000, 16, 242, 44), 22, HORIZONTAL_ALIGNMENT_RIGHT)
     _label("Move   WASD / Arrows       Sit or crawl   Space       Turn   F", Rect2(40, 636, 638, 54), 20)
     posture = _button("Crawl", 700, _toggle)
@@ -54,6 +56,9 @@ func _button(caption: String, x: int, action: Callable) -> Button:
     add_child(button)
     return button
 
+func _back() -> void:
+    get_tree().change_scene_to_file("res://scenes/new_life.tscn")
+
 func _toggle() -> void:
     actor.change_posture(not actor.toward_crawl)
 
@@ -68,6 +73,7 @@ func _reset() -> void:
 func _unhandled_key_input(event: InputEvent) -> void:
     if event is InputEventKey and event.pressed and not event.echo:
         match event.keycode:
+            KEY_ESCAPE: _back()
             KEY_SPACE: _toggle()
             KEY_F: _turn()
             KEY_R: _reset()

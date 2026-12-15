@@ -8,6 +8,9 @@ extends Control
 
 
 func _ready() -> void:
+    $HomeBedroomButton.disabled = true
+    $HomeBedroomButton.text = "BEDROOM UNAVAILABLE"
+    $HomeBedroomButton.tooltip_text = "The public version excludes Modern Interiors."
     preview_button.pressed.connect(_open_hospital_preview)
     toddler_button.pressed.connect(_open_toddler_test)
     interaction_button.pressed.connect(_open_interaction_test)
@@ -42,32 +45,55 @@ func _return_to_title() -> void:
     get_tree().change_scene_to_file("res://scenes/title_screen.tscn")
 
 
+func _game_assets_ready() -> bool:
+    if ResourceLoader.exists("res://assets/characters/foundation/approved_bodies.png"):
+        return true
+    var info := AcceptDialog.new()
+    info.title = "Install the game assets"
+    info.dialog_text = "Close Godot and run Install-assets.cmd on Windows or sh Install-assets.sh on macOS or Linux.\nReopen the project after installation. Baby Movement Test works without installation."
+    add_child(info)
+    info.close_requested.connect(info.queue_free)
+    info.confirmed.connect(info.queue_free)
+    info.popup_centered()
+    return false
+
+
 func _open_hospital_preview() -> void:
+    if not _game_assets_ready():
+        return
     if not GlobalData.has_current_life():
         GlobalData.start_new_life()
     get_tree().change_scene_to_file("res://scenes/hospital_scene.tscn")
 
 
 func _open_toddler_test() -> void:
+    if not _game_assets_ready():
+        return
     get_tree().change_scene_to_file("res://scenes/player_test.tscn")
 
 
 func _open_interaction_test() -> void:
+    if not _game_assets_ready():
+        return
     get_tree().change_scene_to_file("res://scenes/universal_interaction_test_room.tscn")
 
 
 func _open_character_base_test() -> void:
+    if not _game_assets_ready():
+        return
     get_tree().change_scene_to_file(
         "res://scenes/test_rooms/character_bases/life_stage_lineup.tscn"
     )
 
 
 func _open_child_movement_test() -> void:
+    if not _game_assets_ready():
+        return
     get_tree().change_scene_to_file("res://scenes/test_rooms/child_gameplay_test_room.tscn")
 
 
 func _open_home_bedroom() -> void:
-    get_tree().change_scene_to_file("res://scenes/homes/home_bedroom.tscn")
+    return # The public release excludes the licensed Bedroom.
 
 
 func _open_baby_movement_test() -> void:

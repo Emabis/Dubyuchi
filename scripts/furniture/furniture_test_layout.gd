@@ -9,7 +9,11 @@ var labels: Array[Label] = []
 var debug_visible := false
 
 
+var include_fixtures := true
+
 func _ready() -> void:
+    if not include_fixtures:
+        return
     texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
     var data: Dictionary = JSON.parse_string(
         FileAccess.get_file_as_string("res://resources/furniture/phase4_catalog.json")

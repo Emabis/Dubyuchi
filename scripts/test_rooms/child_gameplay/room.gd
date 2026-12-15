@@ -111,6 +111,8 @@ func _ready() -> void:
 func _build_room() -> void:
 	furniture_layout = FURNITURE.new()
 	furniture_layout.name = "FurnitureTestLayout"
+	# Keep the empty layout for movement sorting and age switching.
+	furniture_layout.include_fixtures = false
 	add_child(furniture_layout)
 	for rect in [
 		Rect2(-24, -24, ROOM_SIZE.x + 48, 24),
@@ -172,11 +174,11 @@ func _build_ui() -> void:
 	layer.name = "DevelopmentHUD"
 	add_child(layer)
 	var p = _panel(layer, Vector2(18, 16), Vector2(540, 140))
-	_label(p, "PHASE 4 · FURNITURE INTERACTION REVIEW", Vector2(20, 14), 16, Color("49382c"))
+	_label(p, "CHILD MOVEMENT TEST ROOM", Vector2(20, 14), 16, Color("49382c"))
 	debug_label = _label(p, "", Vector2(20, 42), 14, Color("49382c"))
 	_label(
 		p,
-		"WASD / arrows: move · E: use · F4: Child / Toddler",
+		"WASD / arrows: move · F4: Child / Toddler",
 		Vector2(20, 105),
 		14,
 		Color("49382c")
@@ -184,7 +186,7 @@ func _build_ui() -> void:
 	var note = _panel(layer, Vector2(18, 650), Vector2(1244, 54))
 	demo_label = _label(
 		note,
-		"Preview only · Chair / bed / sink / fridge / bathtub · F3: anchors · F4: age",
+		"Movement preview · F4 to switch age · Esc to return to New Life",
 		Vector2(18, 15),
 		16,
 		Color("49382c")

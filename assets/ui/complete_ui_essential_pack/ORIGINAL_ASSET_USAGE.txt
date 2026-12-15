@@ -1,0 +1,25 @@
+Complete UI Essential Pack Free - original asset usage in this project
+
+Original archive source supplied by the user:
+Complete_UI_Essential_Pack_Free (1)(2).7z
+
+UNCHANGED ORIGINAL SPRITESHEET COPIED INTO PROJECT:
+res://assets/ui/complete_ui_essential_pack/Spritesheet_UI_Flat.png
+SHA-256: af3e7c4d29e70657d46a94f91c2b408eb46713559c76838930847d70efddd673
+
+The following project PNGs are exact pixel-for-pixel regions from that original spritesheet, not redrawn/recolored artwork:
+- res://assets/ui/complete_ui_essential_pack/yellow/UI_Flat_Banner01a.png
+  spritesheet region: x=288, y=102, width=64, height=20
+- res://assets/ui/complete_ui_essential_pack/yellow/UI_Flat_Banner02a.png
+  spritesheet region: x=288, y=134, width=64, height=20
+- res://assets/ui/complete_ui_essential_pack/yellow/UI_Flat_InputField01a.png
+  spritesheet region: x=320, y=32, width=64, height=32
+
+Godot usage:
+- Banner01a: normal button artwork
+- Banner02a: hover/pressed button artwork
+- InputField01a: panel / container artwork
+- nearest-neighbor texture filtering is enabled by project.godot
+
+No UI PNG above is redrawn, recolored, traced, or generated.
+No Unicode arrow is used as a replacement back-arrow asset.
