@@ -98,3 +98,6 @@ func _open_home_bedroom() -> void:
 
 func _open_baby_movement_test() -> void:
     get_tree().change_scene_to_file("res://scenes/test_rooms/baby_movement_test_room.tscn")
+
+func _open_baby_foundation() -> void:
+    get_tree().change_scene_to_file("res://scenes/test_rooms/baby_foundation.tscn")

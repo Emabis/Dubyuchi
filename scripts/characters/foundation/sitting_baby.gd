@@ -110,7 +110,9 @@ func _variant(filename: String, uses_skin: bool, colors: Dictionary) -> Texture2
         return _textures[key]
     var path := ART_ROOT + filename
     var image: Image
-    if ResourceLoader.exists(path, "Texture2D"):
+    if filename.begins_with("../resting_baby/") and has_method("rest_png"):
+        image = call("rest_png", filename.trim_prefix("../"))
+    elif ResourceLoader.exists(path, "Texture2D"):
         var source := load(path) as Texture2D
         if source != null:
             image = source.get_image()

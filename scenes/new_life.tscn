@@ -178,6 +178,25 @@ theme_override_styles/hover = SubResource("style_hover")
 theme_override_styles/pressed = SubResource("style_pressed")
 text = "BABY MOVEMENT TEST"
 
+[node name="BabyFoundationButton" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -312.0
+offset_top = 122.0
+offset_right = -16.0
+offset_bottom = 154.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_hover_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_pressed_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("style_normal")
+theme_override_styles/hover = SubResource("style_hover")
+theme_override_styles/pressed = SubResource("style_pressed")
+text = "BABY FOUNDATION"
+
 [node name="HomeBedroomButton" type="Button" parent="."]
 texture_filter = 1
 layout_mode = 1
@@ -197,3 +216,5 @@ text = "ENTER HOME — BEDROOM"
 [connection signal="pressed" from="HomeBedroomButton" to="." method="_open_home_bedroom"]
 
 [connection signal="pressed" from="BabyMovementTestButton" to="." method="_open_baby_movement_test"]
+
+[connection signal="pressed" from="BabyFoundationButton" to="." method="_open_baby_foundation"]

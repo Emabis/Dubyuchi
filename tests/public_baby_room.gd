@@ -24,6 +24,7 @@ func run() -> void:
     var start: Vector2 = baby.position
     check(baby.pose == "sit" and not room.has_node("Furniture"), "Start")
     for facing in ["front", "back"]:
+        baby.show_pose("sit")
         baby.set_facing(facing)
         for frame in baby.clips.views[facing]:
             baby.show_pose(frame)
