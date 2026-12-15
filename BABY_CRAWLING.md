@@ -1,11 +1,10 @@
-# Baby crawling
+# Baby Movement Test
 
-Run the Godot project, enter **New Life**, and select **Baby Movement Test** to try crawling in the Bedroom immediately. The test uses a temporary copy of your character at age one. In the regular Bedroom, select a household member who is one year old to use the same movement.
+Open the root project in Godot 4.7 and press F5. The public room starts with a seated baby and uses no bedroom scene, furniture, game menus or save data.
 
-- **Arrows or WASD** move. Hold a direction while sitting to get onto hands and knees, then crawl. Release the keys to stop on all fours.
-- **Space** or the **Crawl / Sit** button changes posture.
-- **View Back / View Front** turns the Baby while stationary. Vertical movement also updates facing.
+- Hold WASD or an arrow key to start crawling. Release to stop on hands and knees.
+- Press Space or use the posture button to switch between sitting and crawling.
+- Press F or use the view button to turn. Moving up or down also changes the view.
+- Press R or click Reset to return to the center and sit down.
 
-The Baby starts seated on room entry. The existing Bedroom save records the world position. Loading restores that position and starts the Baby seated.
-
-The new artwork is in `assets/characters/crawling_baby`. The Bedroom uses `scripts/characters/foundation/crawling_baby.gd` for layered poses and collision-aware movement. The approved sitting PNGs supply the seated pose and transition endpoint.
+The test uses the sitting and crawling layers in `assets/characters/` and the original movement code in `scripts/characters/foundation/crawling_baby.gd`.

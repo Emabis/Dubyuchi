@@ -1,5 +1,7 @@
 # Dubyuchi v32 · Sitting Baby
 
+For the public [baby room](BABY_CRAWLING.md), press F5. The integration notes below describe the private full game only.
+
 Open `yes/project.godot` in Godot. From New Life, open **Character Base Test Room** to see Baby in the life-stage lineup. Use **Turn Baby** to see the back. In **Enter Home — Bedroom**, select a one-year-old in the household picker to use the sitting Baby. The bedroom’s **View Back** and **View Front** buttons turn the seated character. The approved short hair, diaper, and onesie are equipped by default.
 
 The sitting Baby uses the existing `infant` stage, character skin tone, and bedroom save data. The 64 × 64 PNG layers come directly from the approved revision 3 kit.

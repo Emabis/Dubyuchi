@@ -23,7 +23,7 @@ build/
 dist/
 exports/
 
-# Locally expanded art and audio are tracked in asset-pack/.
+# Keep local art and audio private. Existing tracked baby layers remain available.
 /assets/
 
 # Restricted third-party source assets: local use only; never force-add
@@ -32,3 +32,5 @@ exports/
 /asset-pack-local/
 # Ignore new archive parts by default; existing tracked parts require separate cleanup.
 /asset-pack/assets.tar.xz.*
+
+/override.godot

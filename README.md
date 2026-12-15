@@ -1,6 +1,12 @@
 # Dubyuchi
 
-Dubyuchi is a pixel-art life simulation built in Godot 4.7. The project opens at [the title screen](scenes/title_screen.tscn).
+## Public baby movement test
+
+Download the [current ZIP](https://github.com/Emabis/Dubyuchi/archive/refs/heads/main.zip), extract it and import the root `project.godot` in Godot 4.7. Press **F5** to open the playroom directly. No installer, furniture pack, account or saved character is needed.
+
+Move with **WASD** or the **arrow keys**. Press **Space** to sit or crawl, **F** to turn and **R** to reset. The room uses the layered Dubyuchi baby sprites and a play mat drawn in Godot. It has no exit into the full game and never loads household saves.
+
+For an automated check after import, run `godot --headless --fixed-fps 60 --script res://tests/public_baby_room.gd`.
 
 ## Licensing
 
@@ -10,24 +16,8 @@ Original artwork, sprites, character designs, clothing, hairstyles, music, audio
 
 Third-party code and assets, including materials in `addons/`, `assets/` and `asset-pack/`, retain their respective licenses and copyright notices. This repository's MIT license does not grant additional rights to third-party material or permission to redistribute restricted assets. See [asset licensing](ASSET_LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md) for details.
 
-## First launch (source-only checkout)
+## Full project source
 
-The public repository does not ship the legacy split asset archive. It was withheld because its third-party redistribution rights have not been verified. This checkout is not a standalone playable build until the required art and audio have been installed locally.
+The full game source remains available for review. Its title screen, autoloads, furniture rooms and editor plugin are disabled in the public launch configuration. The old split archive contained Modern Interiors artwork. It has been removed from the current branch but remains in older Git history. Use the current ZIP for testing and sharing.
 
-1. Clone this repository. On Windows, use a short path such as `C:\Games\Dubyuchi`.
-2. If you already have an authorized full local Dubyuchi project, copy its locally authorized `assets/` directory into the checkout without overwriting newer files. Never publish restricted assets or an archive containing them.
-3. Obtain Modern Interiors separately from [LimeZu](https://limezu.itch.io/moderninteriors) under its own terms. Install the required atlases with `python tools/install_local_modern_interiors.py /path/to/licensed-pack.zip`.
-4. Once all required local assets are available, import `project.godot` into Godot 4.7 and press F5.
-
-There is currently no cleared replacement for the legacy full asset pack. The public source remains available for development and review. The owner's complete private project is unaffected.
-
-## Project files
-
-- [Scripts](scripts) include character behavior, needs, wardrobe, time, and persistence.
-- [Scenes](scenes) include the title screen, furniture, and test rooms.
-- [Resources](resources) contain clothing catalogs, hair fits, and hats.
-- [Tests](tests) and [tools](tools) cover individual systems.
-
-This v33 update includes the Merfolk wardrobe, the [sitting Baby](SITTING_BABY_INTEGRATION.md) and the [crawling Baby](BABY_CRAWLING.md). Choose **New Life → Baby Movement Test** to try crawling in the Bedroom. Move with WASD or the arrow keys and press Space to switch between sitting and crawling.
-
-Only explicitly approved, redistributable original art may be force-added. Never force-add licensed third-party atlases or archive files containing them.
+For maintenance in a separate, authorized private copy only, the previous startup settings and Bedroom test scene are preserved in `tools/private-project.godot.example` and `tools/private-bedroom.tscn.example`. They correspond to `project.godot` and `scenes/test_rooms/baby_movement_test_room.tscn`. The full game needs separately acquired assets. See [third-party notices](THIRD_PARTY_NOTICES.md). Keep restricted artwork and archives out of public commits.

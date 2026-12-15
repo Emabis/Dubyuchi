@@ -25,7 +25,7 @@ Dubyuchi's root MIT license covers original project code only. The following com
 - Local source atlases: assets/modern_interiors/licensed/Animated_Objects/ and assets/modern_interiors/licensed/Theme_Sorter_MV/.
 - Furniture catalogs reference the licensed atlases. Cropped or otherwise derived artwork requires its own redistribution review.
 - Each developer should acquire their own licensed copy and install the required files locally. Do not commit those atlases, their imported copies, or archive files containing them.
-- The 17-part legacy split asset archive has been removed from the current public branch as a precaution because its redistribution rights have not been verified. This does not erase previous Git commits or other copies. Do not redistribute the legacy archive pending a contents audit and replacement. Historical access still requires remediation.
+- The 17-part legacy split asset archive has been removed from the current public branch because it included 22 Modern Interiors PNGs. The public baby room uses none of these files. This does not erase previous Git commits or other copies. Do not redistribute the legacy archive pending a contents audit and replacement. Historical access still requires remediation.
 
 ## Remaining verification
 
