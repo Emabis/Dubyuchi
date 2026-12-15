@@ -1,6 +1,50 @@
 # Dubyuchi
 
-Dubyuchi opens at the original title screen in Godot 4.7. Press a key or click to start a new life.
+**An early-development 2D pixel-art fantasy life simulator built with Godot.**
+
+Dubyuchi explores what it means to live a life in a world that does not revolve around the player. The long-term goal is a persistent open world in which characters grow older, form relationships, build families, pursue education and careers, and experience the consequences of living in different societies. The player controls their current character; other inhabitants are intended to have lives of their own, and the world's history is intended to continue beyond the player's lifetime.
+
+The game combines everyday household life with an original fantasy setting, distinct nations, cultures and supernatural clans.
+
+**Development status:** Early development / experimental test rooms. PC is the first release target. There is no announced release date.
+
+## Current development
+
+The repository contains gameplay foundations and experimental systems, including:
+
+- Layered pixel-art character bases, body variants, facial customization, hairstyles, clothing, footwear and accessories.
+- Baby sitting and crawling prototypes, including pose changes and directional movement ([sitting baby](SITTING_BABY_INTEGRATION.md), [crawling baby](BABY_CRAWLING.md)).
+- Toddler and child movement and age-stage character previews.
+- Character data, needs, inventory, clothing equipment, object pickup and storage foundations.
+- Household interaction and furniture systems, toddler toys and minigames.
+- Save/load foundations, test rooms and development tests.
+- Early Merfolk clothing assets and modular wardrobe development.
+
+These are development features, not a finished continuous life simulation. Individual systems vary in maturity and are not all available in the public test build.
+
+## Development roadmap
+
+The internal master roadmap contains 39 phases and 82 major development tasks. The following is a condensed overview of the intended direction, not a completion checklist or a release promise.
+
+| Stage | Planned work |
+| --- | --- |
+| Current foundations | Expand life-stage artwork and animations, including baby sleeping, lying and waking transitions; refine movement, clothing and household interactions. |
+| Next systems | Age system, world calendar, birthdays, life-stage transitions, skills, hobbies and cooking. |
+| Social simulation | Relationships, memories, family formation, households, autonomous NPC behavior and off-screen simulation. |
+| Everyday life | Education, careers, money, shopping, housing, transportation and health. |
+| Fantasy world | Nine nations, thirteen supernatural clans, cultures, languages, neighborhoods, cities and migration. |
+| Society and generations | Law and justice, government, politics, economic and demographic simulation, persistent family history and a world that continues across generations. |
+| Release preparation | Integration, performance testing, accessibility, balancing, bug fixes and PC release preparation. |
+
+Development priorities may change as features are tested and integrated. Future systems listed here should not be interpreted as already playable.
+
+## AI-assisted development and community
+
+Dubyuchi is an AI-assisted independent game project. AI is used extensively to generate and revise code and artwork, troubleshoot problems and help implement game systems. The project owner directs the game design, reviews outputs, approves assets and maintains the project.
+
+The public source offers a work-in-progress reference for Godot developers interested in layered pixel-art characters, clothing systems, needs, household interactions and life-simulation mechanics. These systems are not yet packaged as standalone plugins.
+
+Feedback, reproducible bug reports and suggestions are welcome. Use [GitHub Issues](https://github.com/Emabis/Dubyuchi/issues) to report a problem, including the Godot version, steps to reproduce it and relevant errors or screenshots. Contributions to the code are welcome; please discuss substantial changes before submitting a pull request and do not include assets that cannot legally be redistributed.
 
 ## First launch
 
