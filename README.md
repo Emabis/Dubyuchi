@@ -99,7 +99,7 @@ Feedback, reproducible bug reports and suggestions are welcome. Use [GitHub Issu
 
 ## Support Dubyuchi
 
-Help sustain the development of Dubyuchi through [GitHub Sponsors](https://github.com/sponsors/Emabis). Contributions support development tools, AI-assisted programming, testing, documentation and ongoing maintenance. The initial funding goal is $100 per month.
+Help sustain the development of Dubyuchi through [GitHub Sponsors](https://github.com/sponsors/Emabis). Contributions support development tools, AI-assisted programming, testing, documentation and ongoing maintenance. Contributions of any amount are welcome.
 
 Sponsorship is optional and does not grant ownership of the game or guarantee release dates or specific features. Feedback, bug reports and code contributions are also welcome.
 
