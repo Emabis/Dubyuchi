@@ -101,7 +101,27 @@ Feedback, reproducible bug reports and suggestions are welcome. Use [GitHub Issu
 
 Help sustain the development of Dubyuchi through [GitHub Sponsors](https://github.com/sponsors/Emabis). Contributions support development tools, AI-assisted programming, testing, documentation and ongoing maintenance. Contributions of any amount are welcome.
 
-Sponsorship is optional and does not grant ownership of the game or guarantee release dates or specific features. Feedback, bug reports and code contributions are also welcome.
+### Sponsorship tiers
+
+These are the planned monthly sponsorship tiers. Benefits will become available as the sponsorship setup and relevant game features are ready. Early access means packaged playable development builds, when available, rather than restricted access to the public source code.
+
+| Monthly contribution | Tier | Benefits |
+| --- | --- | --- |
+| $1 | Community Supporter | Early access to development builds when available, sponsor-only development updates and community polls. |
+| $3 | Dubyuchi Supporter | All previous benefits, optional permanent recognition in the game's supporter credits and experimental gameplay previews when available. |
+| $5 | Development Supporter | All previous benefits, recognition under Development Supporters in the game credits and opportunities to participate in feature testing and provide feedback. |
+| $10 | Project Sponsor | All previous benefits, permanent recognition under Project Sponsors in the game credits, optional recognition in this README and opportunities to submit future feature suggestions. |
+
+### Fair sponsorship policies
+
+- **No pay-to-win:** Sponsorship does not provide unfair gameplay advantages.
+- **No permanent gameplay exclusivity:** Early-access gameplay is intended to become available to everyone when ready.
+- **Permanent credits:** One paid month at an eligible tier ($3 or above) qualifies for optional permanent recognition in the corresponding game credits, even after cancellation. Supporters may choose a display name, username or pseudonym, or remain anonymous. Higher-tier recognition replaces the lower-tier listing.
+- **No pressure:** Sponsorship is voluntary and can be canceled at any time.
+- **Open-source commitment:** Public source code remains accessible without sponsorship.
+- **Equal consideration:** Larger contributions do not purchase ownership, voting control over creative direction, guaranteed features or release dates.
+
+Dubyuchi is in early development. Build availability, testing opportunities and credit implementation depend on development progress. Feedback, bug reports and code contributions are welcome from everyone, regardless of sponsorship.
 
 ## First launch
 
