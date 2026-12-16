@@ -516,7 +516,7 @@ func _physics_process(delta: float) -> void:
 
     var input_direction := _get_movement_input()
     var speed_multiplier: float = 1.0
-    if Input.is_key_pressed(KEY_SHIFT) and age >= 6:
+    if Input.is_key_pressed(KEY_SHIFT) and age >= 5:
         speed_multiplier = RUN_MULTIPLIER
 
     velocity = input_direction * current_speed * speed_multiplier
@@ -729,7 +729,7 @@ func _on_birthday_arrived(new_age: int) -> void:
 
 
 func update_movement_for_age() -> void:
-    # Explicit playable mode, independent of the unfinished age system.
+    # Fixed-age sandbox rooms keep their explicit movement mode.
     if uses_toddler_movement:
         current_speed = TODDLER_WALK_SPEED
         return
@@ -738,7 +738,7 @@ func update_movement_for_age() -> void:
             current_speed = 0.0
         1:
             current_speed = CRAWL_SPEED
-        2, 3, 4, 5:
+        2, 3, 4:
             current_speed = TODDLER_WALK_SPEED
         _:
             current_speed = WALK_SPEED_BASE

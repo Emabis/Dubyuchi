@@ -59,7 +59,7 @@ func start_new_life(seed_value: int = -1) -> CharacterData:
 	current_blanket_color = _pick(BLANKET_OPTIONS)
 	current_health_note = _pick(HEALTH_NOTES)
 	_sync_compatibility_fields(player)
-	TimeManager.set_age(player.age)
+	TimeManager.sync_player()
 	new_life_started.emit(player.character_id)
 	return player
 
@@ -120,7 +120,7 @@ func get_birth_summary() -> String:
 		+ "Character ID: %s\n" % player.character_id
 		+ (
             "Birthday: %s | Age: %d | Stage: %s\n"
-			% [birthday_text, player.age, player.life_stage.capitalize()]
+			% [birthday_text, player.age, player.AgeStages.label(player.life_stage)]
 		)
 		+ (
             "Sex/Gender: %s/%s | IQ: %d\n"

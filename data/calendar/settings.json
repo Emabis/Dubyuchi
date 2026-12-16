@@ -1,0 +1,56 @@
+{
+  "clans": {
+    "dragon": "Dragon Clans",
+    "witch_wizard": "Witch & Wizard Clans",
+    "angel": "Angel Clans",
+    "monster": "Monster Clans",
+    "skeleton": "Skeleton Clans",
+    "mermaid_merman": "Mermaid & Merman Clans",
+    "vampire": "Vampire Clans",
+    "human_animal": "Human Animal Clans",
+    "crow_horn": "Crow Horn Clans",
+    "fairy": "Fairy Clans",
+    "elf": "Elf Clans",
+    "giant": "Giant Clans",
+    "human": "Human Clans"
+  },
+  "nations": [
+    "ina_outna",
+    "hupt",
+    "itu_oin",
+    "laisuf",
+    "myaxa",
+    "mucy",
+    "neri",
+    "sootaena",
+    "tepu"
+  ],
+  "season_starts": {
+    "Spring": [
+      3,
+      1
+    ],
+    "Summer": [
+      6,
+      1
+    ],
+    "Autumn": [
+      9,
+      1
+    ],
+    "Winter": [
+      12,
+      1
+    ]
+  },
+  "start_date": {},
+  "minute": 480,
+  "pause_on_open": true,
+  "daily_turn": false,
+  "tables": {
+    "easter": {}
+  },
+  "event_overrides": {},
+  "nation_effects": {},
+  "filters": []
+}

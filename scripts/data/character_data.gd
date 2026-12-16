@@ -5,9 +5,27 @@ class_name CharacterData
 @export var name: String = ""
 @export var given_name: String = ""
 @export var family_name: String = ""
-@export var birthday: Dictionary = {"year": 0, "month": 1, "day": 1}
-@export_range(0, 160, 1) var age: int = 0
-@export var life_stage: String = "newborn"
+const AgeStages = preload("res://scripts/aging/life_stages.gd")
+signal stage_will_change(previous: String, current: String)
+var _locked := false
+var _birth: Dictionary = {}
+var _years := 0
+var _stage := "newborn"
+@export var birthday: Dictionary:
+    get: return _birth.duplicate(true) if _locked else _birth
+    set(value):
+        if not _locked:
+            _birth = value.duplicate(true)
+@export var age: int:
+    get: return _years
+    set(value):
+        if not _locked:
+            _years = maxi(0,value)
+@export var life_stage: String:
+    get: return _stage
+    set(value):
+        if not _locked:
+            _stage = value
 @export var sex: String = ""
 @export var gender: String = ""
 @export_range(1, 200, 1) var iq: int = 100
@@ -31,20 +49,18 @@ var ear_type: String:
 
 
 static func life_stage_for_age(value: int) -> String:
-    var safe_age := maxi(value, 0)
-    if safe_age == 0:
-        return "newborn"
-    if safe_age == 1:
-        return "infant"
-    if safe_age <= 4:
-        return "toddler"
-    if safe_age <= 11:
-        return "child"
-    if safe_age <= 17:
-        return "teen"
-    if safe_age <= 64:
-        return "adult"
-    return "elder"
+    return AgeStages.stage(value)
+
+
+func bind_world_date(birth: Dictionary, completed_years: int) -> void:
+    # Only the registry can initialize a birth. Refreshes never replace it.
+    if not _locked:
+        _birth = birth.duplicate(true)
+        _locked = true
+    elif _birth != birth:
+        return
+    _years = maxi(0,completed_years)
+    _stage = life_stage_for_age(_years)
 
 
 static func from_dict(data: Dictionary) -> CharacterData:
@@ -73,6 +89,9 @@ static func from_dict(data: Dictionary) -> CharacterData:
 
 
 func set_age(new_age: int) -> void:
+    # Generation and isolated appearance mannequins only.
+    if _locked:
+        return
     age = maxi(new_age, 0)
     life_stage = life_stage_for_age(age)
 

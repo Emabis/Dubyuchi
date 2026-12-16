@@ -81,7 +81,7 @@ func run():
         verify(decoded.age == snapshot[key].age and decoded.life_stage == snapshot[key].life_stage and decoded.character_id == snapshot[key].character_id, "disk save "+key)
     DirAccess.remove_absolute(ProjectSettings.globalize_path(save_path))
     verify(ids.size()==9 and b.character_data.life_stage=="infant","nine identities")
-    for item in [[0,"newborn"],[1,"infant"],[2,"toddler"],[5,"child"],[12,"teen"],[18,"adult"],[50,"adult"],[65,"elder"]]:
+    for item in [[0,"newborn"],[1,"infant"],[2,"toddler"],[5,"child"],[12,"child"],[13,"teen"],[18,"teen"],[19,"teen"],[20,"adult"],[40,"middle_aged"],[50,"middle_aged"],[65,"elder"]]:
         verify(Data.life_stage_for_age(item[0]) == item[1],"age "+str(item[0]))
     var old: Dictionary = b.character_data.to_dict()
     old.erase("life_stage")

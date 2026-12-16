@@ -1,0 +1,1062 @@
+{
+  "terms": [
+    {
+      "name": "Autumn Term",
+      "period": "Mid-August → Mid-November · 16 Weeks"
+    },
+    {
+      "name": "Winter Term",
+      "period": "Late November → Early April · 16 Weeks"
+    },
+    {
+      "name": "Spring Term",
+      "period": "Mid-April → Early May · 8 Weeks"
+    },
+    {
+      "name": "Summer Term",
+      "period": "Mid-May → Mid-June · 8 Weeks"
+    }
+  ],
+  "levels": {
+    "pre_k": [
+      {
+        "date": [
+          8,
+          15
+        ],
+        "name": "First Day of School & Assembly Orientation",
+        "link": "knowledge"
+      },
+      {
+        "date": [
+          8,
+          16
+        ],
+        "name": "Campus Tour for New Students"
+      },
+      {
+        "date": [
+          8,
+          28
+        ],
+        "name": "Parent-Teacher Meet & Greet"
+      },
+      {
+        "date": [
+          9,
+          5
+        ],
+        "name": "Back-to-School Picnic"
+      },
+      {
+        "date": [
+          9,
+          25
+        ],
+        "name": "School Photo Day"
+      },
+      {
+        "date": [
+          10,
+          15
+        ],
+        "name": "Pre-K Fall Festival"
+      },
+      {
+        "date": [
+          10,
+          28
+        ],
+        "name": "Teacher Development Day — No Classes"
+      },
+      {
+        "date": [
+          11,
+          12
+        ],
+        "name": "Thanksgiving Celebration & Half-Day",
+        "conflict": true,
+        "review": "Older school observance absent from annual list"
+      },
+      {
+        "date": [
+          11,
+          15
+        ],
+        "name": "Last Day of Autumn Term"
+      },
+      {
+        "date": [
+          11,
+          27
+        ],
+        "name": "First Day of Winter Term"
+      },
+      {
+        "date": [
+          12,
+          12
+        ],
+        "name": "Holiday Concert for Families"
+      },
+      {
+        "date": [
+          12,
+          18
+        ],
+        "name": "Winter Break Begins — School Closed"
+      },
+      {
+        "date": [
+          1,
+          3
+        ],
+        "name": "School Resumes After Winter Break"
+      },
+      {
+        "date": [
+          1,
+          20
+        ],
+        "name": "Snow Day Fun Activity"
+      },
+      {
+        "date": [
+          2,
+          14
+        ],
+        "name": "Valentine's Day Celebration",
+        "link": "valentine"
+      },
+      {
+        "date": [
+          2,
+          20
+        ],
+        "name": "Mid-Winter Break — School Closed"
+      },
+      {
+        "date": [
+          3,
+          10
+        ],
+        "name": "Parent Workshop on Early Learning Strategies"
+      },
+      {
+        "date": [
+          3,
+          25
+        ],
+        "name": "Midterm Review and Fun Quiz"
+      },
+      {
+        "date": [
+          4,
+          3
+        ],
+        "name": "Last Day of Winter Term"
+      },
+      {
+        "date": [
+          4,
+          15
+        ],
+        "name": "First Day of Spring Term"
+      },
+      {
+        "date": [
+          4,
+          20
+        ],
+        "name": "Earth Day Planting Event",
+        "conflict": true,
+        "review": "School activity on a different date from the annual observance"
+      },
+      {
+        "date": [
+          4,
+          28
+        ],
+        "name": "Storytelling Day with Grandparents"
+      },
+      {
+        "date": [
+          5,
+          1
+        ],
+        "name": "Spring Break — School Closed"
+      },
+      {
+        "date": [
+          5,
+          5
+        ],
+        "name": "School Festival & Art Show"
+      },
+      {
+        "date": [
+          5,
+          10
+        ],
+        "name": "Last Day of Spring Term"
+      },
+      {
+        "date": [
+          5,
+          15
+        ],
+        "name": "First Day of Summer Term"
+      },
+      {
+        "date": [
+          5,
+          25
+        ],
+        "name": "Parent-Child Sports Day"
+      },
+      {
+        "date": [
+          6,
+          5
+        ],
+        "name": "Outdoor Water Play Activity"
+      },
+      {
+        "date": [
+          6,
+          15
+        ],
+        "name": "Graduation & Moving-Up Ceremony"
+      },
+      {
+        "date": [
+          6,
+          16
+        ],
+        "name": "Last Day of School & End-of-Year Party"
+      }
+    ],
+    "elementary": [
+      {
+        "date": [
+          8,
+          1
+        ],
+        "name": "Teacher Training & Curriculum Planning Day"
+      },
+      {
+        "date": [
+          8,
+          5
+        ],
+        "name": "School Grounds Cleanup — Volunteer Event"
+      },
+      {
+        "date": [
+          8,
+          10
+        ],
+        "name": "Parent Orientation Night"
+      },
+      {
+        "date": [
+          8,
+          12
+        ],
+        "name": "Student Supply Drop-Off & Classroom Preview"
+      },
+      {
+        "date": [
+          8,
+          14
+        ],
+        "name": "Welcome Back BBQ for Families"
+      },
+      {
+        "date": [
+          8,
+          15
+        ],
+        "name": "First Day of School & Assembly Orientation",
+        "link": "knowledge"
+      },
+      {
+        "date": [
+          8,
+          22
+        ],
+        "name": "Safety Drill Week Begins"
+      },
+      {
+        "date": [
+          9,
+          7
+        ],
+        "name": "Grandparents Day Celebration",
+        "conflict": true,
+        "review": "School activity on a different date from the annual observance"
+      },
+      {
+        "date": [
+          9,
+          19
+        ],
+        "name": "Teacher Professional Development — No Classes"
+      },
+      {
+        "date": [
+          10,
+          3
+        ],
+        "name": "Parent-Teacher Conferences Begin"
+      },
+      {
+        "date": [
+          10,
+          15
+        ],
+        "name": "Fall Harvest Festival"
+      },
+      {
+        "date": [
+          10,
+          9
+        ],
+        "name": "Fall Break — School Closed"
+      },
+      {
+        "date": [
+          11,
+          1
+        ],
+        "name": "Halloween Parade & Costume Contest",
+        "conflict": true,
+        "review": "School activity on a different date from the annual observance"
+      },
+      {
+        "date": [
+          11,
+          10
+        ],
+        "name": "Veterans Day Assembly",
+        "conflict": true,
+        "review": "Older school observance absent from annual list"
+      },
+      {
+        "date": [
+          11,
+          15
+        ],
+        "name": "Last Day of Autumn Term & Early Dismissal"
+      },
+      {
+        "date": [
+          11,
+          27
+        ],
+        "name": "First Day of Winter Term"
+      },
+      {
+        "date": [
+          12,
+          8
+        ],
+        "name": "Winter Concert & Art Show"
+      },
+      {
+        "date": [
+          12,
+          20
+        ],
+        "name": "Holiday Break Begins — School Closed"
+      },
+      {
+        "date": [
+          1,
+          5
+        ],
+        "name": "Classes Resume After Holiday Break"
+      },
+      {
+        "date": [
+          1,
+          16
+        ],
+        "name": "Math & Science Fair"
+      },
+      {
+        "date": [
+          2,
+          14
+        ],
+        "name": "Valentine's Day Card Exchange",
+        "link": "valentine"
+      },
+      {
+        "date": [
+          2,
+          20
+        ],
+        "name": "Presidents' Day — School Closed",
+        "conflict": true,
+        "review": "Older school observance absent from annual list"
+      },
+      {
+        "date": [
+          3,
+          1
+        ],
+        "name": "Read Across America Week",
+        "conflict": true,
+        "review": "Older school observance absent from annual list"
+      },
+      {
+        "date": [
+          3,
+          25
+        ],
+        "name": "Midterm Exams Begin"
+      },
+      {
+        "date": [
+          4,
+          2
+        ],
+        "name": "Last Day of Winter Term"
+      },
+      {
+        "date": [
+          4,
+          1
+        ],
+        "name": "Spring Break — School Closed",
+        "conflict": true,
+        "review": "School break coincides with the generally open April Fools’ Day"
+      },
+      {
+        "date": [
+          4,
+          15
+        ],
+        "name": "First Day of Spring Term"
+      },
+      {
+        "date": [
+          4,
+          22
+        ],
+        "name": "Earth Day Clean-Up Challenge",
+        "link": "earth"
+      },
+      {
+        "date": [
+          5,
+          3
+        ],
+        "name": "Talent Show Night"
+      },
+      {
+        "date": [
+          5,
+          10
+        ],
+        "name": "Last Day of Spring Term"
+      },
+      {
+        "date": [
+          5,
+          15
+        ],
+        "name": "First Day of Summer Term"
+      },
+      {
+        "date": [
+          5,
+          25
+        ],
+        "name": "Field Day & Picnic"
+      },
+      {
+        "date": [
+          6,
+          1
+        ],
+        "name": "Schoolwide Spelling Bee"
+      },
+      {
+        "date": [
+          6,
+          12
+        ],
+        "name": "Graduation Ceremony for 6th Graders"
+      },
+      {
+        "date": [
+          6,
+          14
+        ],
+        "name": "Last Day of School & End-of-Year Celebration"
+      }
+    ],
+    "middle": [
+      {
+        "date": [
+          7,
+          25
+        ],
+        "name": "Teacher Curriculum Workshop & Planning"
+      },
+      {
+        "date": [
+          8,
+          2
+        ],
+        "name": "Parent Orientation & Information Night"
+      },
+      {
+        "date": [
+          8,
+          7
+        ],
+        "name": "Student Locker Assignments & Schedule Pick-Up"
+      },
+      {
+        "date": [
+          8,
+          10
+        ],
+        "name": "Peer Mentoring Day for New 7th Graders"
+      },
+      {
+        "date": [
+          8,
+          12
+        ],
+        "name": "Back-to-School Pep Rally"
+      },
+      {
+        "date": [
+          8,
+          15
+        ],
+        "name": "First Day of School & Assembly",
+        "link": "knowledge"
+      },
+      {
+        "date": [
+          8,
+          22
+        ],
+        "name": "Math Placement Tests Begin"
+      },
+      {
+        "date": [
+          9,
+          5
+        ],
+        "name": "Extracurricular Clubs Fair"
+      },
+      {
+        "date": [
+          9,
+          18
+        ],
+        "name": "Mid-Autumn Cultural Festival"
+      },
+      {
+        "date": [
+          9,
+          22
+        ],
+        "name": "Teacher Workshop Day — No Classes"
+      },
+      {
+        "date": [
+          10,
+          2
+        ],
+        "name": "Parent-Teacher Conferences Begin"
+      },
+      {
+        "date": [
+          10,
+          13
+        ],
+        "name": "Schoolwide Science Experiment Showcase"
+      },
+      {
+        "date": [
+          10,
+          27
+        ],
+        "name": "Halloween Dance & Costume Contest",
+        "conflict": true,
+        "review": "School activity on a different date from the annual observance"
+      },
+      {
+        "date": [
+          11,
+          1
+        ],
+        "name": "Fall Break — School Closed"
+      },
+      {
+        "date": [
+          11,
+          10
+        ],
+        "name": "Veterans Day Presentation & Art Display",
+        "conflict": true,
+        "review": "Older school observance absent from annual list"
+      },
+      {
+        "date": [
+          11,
+          15
+        ],
+        "name": "Autumn Term Exams Begin"
+      },
+      {
+        "date": [
+          11,
+          18
+        ],
+        "name": "Last Day of Autumn Term"
+      },
+      {
+        "date": [
+          11,
+          28
+        ],
+        "name": "First Day of Winter Term"
+      },
+      {
+        "date": [
+          12,
+          6
+        ],
+        "name": "Winter Concert Featuring 7th–9th Grade Choirs"
+      },
+      {
+        "date": [
+          12,
+          20
+        ],
+        "name": "Holiday Break Begins — School Closed"
+      },
+      {
+        "date": [
+          1,
+          4
+        ],
+        "name": "Classes Resume After Holiday Break"
+      },
+      {
+        "date": [
+          1,
+          15
+        ],
+        "name": "Mock Midterm Exams — Practice"
+      },
+      {
+        "date": [
+          2,
+          14
+        ],
+        "name": "Valentine's Day Card Exchange & Fundraiser",
+        "link": "valentine"
+      },
+      {
+        "date": [
+          2,
+          19
+        ],
+        "name": "Presidents' Day — School Closed",
+        "conflict": true,
+        "review": "Older school observance absent from annual list"
+      },
+      {
+        "date": [
+          2,
+          22
+        ],
+        "name": "7th-Grade Outdoor Education Field Trip"
+      },
+      {
+        "date": [
+          3,
+          10
+        ],
+        "name": "Regional History Competition Finals"
+      },
+      {
+        "date": [
+          3,
+          25
+        ],
+        "name": "Winter Term Final Exams Begin"
+      },
+      {
+        "date": [
+          4,
+          5
+        ],
+        "name": "Last Day of Winter Term"
+      },
+      {
+        "date": [
+          4,
+          3
+        ],
+        "name": "Spring Break — School Closed"
+      },
+      {
+        "date": [
+          4,
+          17
+        ],
+        "name": "First Day of Spring Term"
+      },
+      {
+        "date": [
+          4,
+          20
+        ],
+        "name": "Earth Day Volunteer Project",
+        "conflict": true,
+        "review": "School activity on a different date from the annual observance"
+      },
+      {
+        "date": [
+          4,
+          30
+        ],
+        "name": "Middle School Talent Show"
+      },
+      {
+        "date": [
+          5,
+          10
+        ],
+        "name": "Last Day of Spring Term & Fun Run Event"
+      },
+      {
+        "date": [
+          5,
+          15
+        ],
+        "name": "First Day of Summer Term"
+      },
+      {
+        "date": [
+          5,
+          20
+        ],
+        "name": "8th-Grade Class Trip to Science Center"
+      },
+      {
+        "date": [
+          6,
+          1
+        ],
+        "name": "Middle School Academic Awards Night"
+      },
+      {
+        "date": [
+          6,
+          12
+        ],
+        "name": "9th-Grade Graduation & Farewell Ceremony"
+      },
+      {
+        "date": [
+          6,
+          14
+        ],
+        "name": "Last Day of School & Year-End Celebration"
+      }
+    ],
+    "high": [
+      {
+        "date": [
+          7,
+          15
+        ],
+        "name": "Teacher Strategy Workshop & New Curriculum Planning"
+      },
+      {
+        "date": [
+          7,
+          20
+        ],
+        "name": "Student Leaders Orientation — Club Presidents & Sports Captains"
+      },
+      {
+        "date": [
+          7,
+          25
+        ],
+        "name": "Parent Information Night on College Prep (12th Grade)"
+      },
+      {
+        "date": [
+          8,
+          1
+        ],
+        "name": "High School Schedule Release & Locker Assignments"
+      },
+      {
+        "date": [
+          8,
+          8
+        ],
+        "name": "Peer Mentoring Day for New 10th Graders"
+      },
+      {
+        "date": [
+          8,
+          12
+        ],
+        "name": "Pre-School Academic Bootcamp — Optional but Recommended"
+      },
+      {
+        "date": [
+          8,
+          15
+        ],
+        "name": "First Day of School & Assembly on Academic Expectations",
+        "link": "knowledge"
+      },
+      {
+        "date": [
+          8,
+          18
+        ],
+        "name": "Senior Thesis Orientation — 12th Grade"
+      },
+      {
+        "date": [
+          8,
+          28
+        ],
+        "name": "Club Recruitment Fair & Elections"
+      },
+      {
+        "date": [
+          9,
+          12
+        ],
+        "name": "SAT/ACT Prep Seminar for 11th–12th Grades"
+      },
+      {
+        "date": [
+          9,
+          19
+        ],
+        "name": "Mid-Autumn Exam Week Begins"
+      },
+      {
+        "date": [
+          9,
+          25
+        ],
+        "name": "Teacher Workshop Day — No Classes"
+      },
+      {
+        "date": [
+          10,
+          1
+        ],
+        "name": "Parent-Teacher Conferences Begin"
+      },
+      {
+        "date": [
+          10,
+          10
+        ],
+        "name": "Advanced Placement (AP) Mock Exams Begin"
+      },
+      {
+        "date": [
+          10,
+          25
+        ],
+        "name": "Stress Management Workshop for Students"
+      },
+      {
+        "date": [
+          11,
+          3
+        ],
+        "name": "Fall Break — Half Day Only"
+      },
+      {
+        "date": [
+          11,
+          10
+        ],
+        "name": "Veterans Day Assembly Hosted by 11th Grade",
+        "conflict": true,
+        "review": "Older school observance absent from annual list"
+      },
+      {
+        "date": [
+          11,
+          15
+        ],
+        "name": "Autumn Term Final Exams Begin"
+      },
+      {
+        "date": [
+          11,
+          18
+        ],
+        "name": "Last Day of Autumn Term"
+      },
+      {
+        "date": [
+          11,
+          21
+        ],
+        "name": "First Day of Winter Term"
+      },
+      {
+        "date": [
+          12,
+          15
+        ],
+        "name": "Holiday Break Begins — School Closed"
+      },
+      {
+        "date": [
+          12,
+          26
+        ],
+        "name": "Classes Resume After Short Holiday Break"
+      },
+      {
+        "date": [
+          1,
+          10
+        ],
+        "name": "Mid-Year Progress Reports Distributed"
+      },
+      {
+        "date": [
+          2,
+          10
+        ],
+        "name": "All-Grade Science Fair"
+      },
+      {
+        "date": [
+          2,
+          20
+        ],
+        "name": "Presidents' Day — School Closed",
+        "conflict": true,
+        "review": "Older school observance absent from annual list"
+      },
+      {
+        "date": [
+          2,
+          28
+        ],
+        "name": "Junior Research Symposium — 11th Grade"
+      },
+      {
+        "date": [
+          3,
+          5
+        ],
+        "name": "Winter Term Exam Preparation Week"
+      },
+      {
+        "date": [
+          3,
+          15
+        ],
+        "name": "Winter Term Final Exams Begin"
+      },
+      {
+        "date": [
+          4,
+          5
+        ],
+        "name": "Last Day of Winter Term"
+      },
+      {
+        "date": [
+          4,
+          10
+        ],
+        "name": "First Day of Spring Term"
+      },
+      {
+        "date": [
+          4,
+          20
+        ],
+        "name": "Earth Day Leadership Panel",
+        "conflict": true,
+        "review": "School activity on a different date from the annual observance"
+      },
+      {
+        "date": [
+          4,
+          30
+        ],
+        "name": "High School Talent Show & Art Exhibition"
+      },
+      {
+        "date": [
+          5,
+          5
+        ],
+        "name": "Spring Term Exams Begin"
+      },
+      {
+        "date": [
+          5,
+          10
+        ],
+        "name": "Last Day of Spring Term"
+      },
+      {
+        "date": [
+          5,
+          15
+        ],
+        "name": "First Day of Summer Term"
+      },
+      {
+        "date": [
+          5,
+          18
+        ],
+        "name": "AP Exam Review Sessions Begin"
+      },
+      {
+        "date": [
+          6,
+          1
+        ],
+        "name": "Senior Awards Night & Banquet"
+      },
+      {
+        "date": [
+          6,
+          10
+        ],
+        "name": "Graduation Ceremony for 12th Graders"
+      },
+      {
+        "date": [
+          6,
+          14
+        ],
+        "name": "Last Day of School & Final Grade Reports"
+      }
+    ]
+  }
+}

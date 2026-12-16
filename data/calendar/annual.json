@@ -1,0 +1,693 @@
+[
+  {
+    "id": "summer_bank",
+    "name": "Summer Bank Holiday",
+    "recurrence": {
+      "type": "nth",
+      "month": 8,
+      "weekday": 0,
+      "ordinal": 1
+    },
+    "icon": "bank",
+    "category": "national",
+    "effects": {
+      "banks": "closed",
+      "government": "closed"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "A completely ordinary, non-political three-day weekend right before the school year starts. Banks and government offices close, and everyone hits the coast, parks, or family cookouts.",
+    "aliases": [
+      "Civic Holiday"
+    ]
+  },
+  {
+    "id": "august_3",
+    "name": "August 3 · Federal holiday",
+    "recurrence": {
+      "type": "fixed",
+      "month": 8,
+      "day": 3
+    },
+    "icon": "scroll",
+    "category": "history",
+    "effects": {},
+    "source": "annual",
+    "scope": "unspecified",
+    "official_name": null,
+    "description": "Commemorates August 3, 1815, when Spain arrived, killed Chief Naomi Robins and her husband, and the islanders hid her child to keep the bloodline alive. August 3 is a federal holiday.",
+    "classification": "Federal holiday"
+  },
+  {
+    "id": "youth",
+    "name": "International Youth Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 8,
+      "day": 12
+    },
+    "icon": "star",
+    "category": "international",
+    "effects": {
+      "free_admission": "Concerts"
+    },
+    "source": "annual",
+    "scope": "continent",
+    "description": "Focuses on young people across all nations with youth sports tournaments, student showcases, and free concerts."
+  },
+  {
+    "id": "knowledge",
+    "name": "Knowledge Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 8,
+      "day": 15
+    },
+    "icon": "book",
+    "category": "national",
+    "effects": {
+      "school_opening": true
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Marks the first day of the school year and honors the Ancient Law of Free Education; students bring flowers or small gifts to teachers, and schools hold opening assemblies."
+  },
+  {
+    "id": "dragon",
+    "name": "Festival of the Flight of the Dragon",
+    "recurrence": {
+      "type": "fixed",
+      "month": 8,
+      "day": 17
+    },
+    "icon": "dragon",
+    "category": "cultural",
+    "effects": {
+      "clan_attire": true,
+      "food_stalls": "open",
+      "activities": "Ceremonial flights and competitions"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "provisional": true,
+    "attendance": "undecided",
+    "associated_clans": [
+      "dragon"
+    ],
+    "description": "The Festival of the Flight of the Dragon is an annual gathering celebrating the heritage, traditions and identities of the different dragon clans. Dragons clans gather for aerial performances, flying competitions and demonstrations of traditional flying techniques. Throughout the festival, clans gather at a large public park, where they prepare traditional foods, wear cultural clothing, display handcrafted goods and participate in clan-specific activities. Each clan has its own designated area. The main attraction takes place in the center of the park. Members of the participating clans gather and sit together to watch their chosen dragon representatives perform. Each representative transforms into their dragon form and performs a ceremonial flight representing their clan. Annual traditions:\n• Traditional clan food stalls.\n• Cultural clothing and jewelry.\n• Clan-specific music and performances.\n• Selection of dragon representatives.\n• Ceremonial dragon flights.\n• Gatherings between families and different clans. The festival is primarily a cultural celebration rather than a federal holiday. Its exact date, duration, representative selection process and whether attendance is exclusive to dragon clans remain undecided.",
+    "duration_confirmed": false
+  },
+  {
+    "id": "heritage",
+    "name": "National Heritage Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 8,
+      "day": 21
+    },
+    "icon": "thread",
+    "category": "national",
+    "effects": {
+      "clan_attire": true
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Celebrates traditional clothing, languages, cuisine, music and cultural customs."
+  },
+  {
+    "id": "labor",
+    "name": "Labor Day",
+    "recurrence": {
+      "type": "nth",
+      "month": 9,
+      "weekday": 0,
+      "ordinal": 1
+    },
+    "icon": "tools",
+    "category": "national",
+    "effects": {
+      "schools": "closed",
+      "government": "closed"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "A federal holiday recognizing work and the labor movement. School and government close.",
+    "classification": "Federal holiday"
+  },
+  {
+    "id": "grandparents",
+    "name": "Grandparents’ Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 9,
+      "day": 9
+    },
+    "icon": "tea",
+    "category": "cultural",
+    "effects": {},
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Celebrates grandparents and their contributions to families and society."
+  },
+  {
+    "id": "peace",
+    "name": "National Peace Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 9,
+      "day": 21
+    },
+    "icon": "dove",
+    "category": "national",
+    "effects": {},
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Promotes peaceful relations between nations, communities and clans."
+  },
+  {
+    "id": "autumn",
+    "name": "Autumn Festival",
+    "recurrence": {
+      "type": "fixed",
+      "month": 9,
+      "day": 23
+    },
+    "icon": "leaf",
+    "category": "seasonal",
+    "effects": {
+      "schools": "closed",
+      "workplaces": "closed",
+      "government": "closed",
+      "shops": "most closed",
+      "food_stalls": "open",
+      "clan_attire": true,
+      "evening": "Fireworks",
+      "entertainment": "Music, cultural performances and evening show",
+      "activities": "Market booths, festival games and family gatherings"
+    },
+    "source": "annual",
+    "scope": "national",
+    "description": "The Autumn Festival is a nationwide celebration marking the beginning of autumn. It is one of the major annual festivals in Dubyuchi and is observed across many communities and clans. On this day, people wear their traditional clan outfits and gather in towns, cities, and public festival grounds to celebrate. Streets, parks, and open squares are filled with food stalls, games, vendors, music, and community activities. Families and friends spend the day walking around the festival, eating seasonal foods, playing festival games, and enjoying clan-based cultural displays. The celebration continues into the evening with a large public show, followed by fireworks to close the festival.\n\nCommon traditions\n• Wearing traditional clan clothing\n• Visiting food stalls and market booths\n• Playing festival games\n• Watching performances and public entertainment\n• Spending time with family and community\n• Ending the night with a show and fireworks\n\nA national autumn holiday where people wear traditional clan outfits, attend public festivals, enjoy games and food stalls, and end the day with a show and fireworks.",
+    "classification": "National public holiday"
+  },
+  {
+    "id": "teachers",
+    "name": "Teacher’s Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 10,
+      "day": 5
+    },
+    "icon": "pencil",
+    "category": "national",
+    "effects": {},
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Recognizes teachers through school celebrations, gifts and appreciation ceremonies."
+  },
+  {
+    "id": "clan",
+    "name": "National Clan Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 10,
+      "day": 15
+    },
+    "icon": "banner",
+    "category": "national",
+    "effects": {
+      "clan_attire": true
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Celebrates the history, languages, traditional clothing and customs of different clans."
+  },
+  {
+    "id": "halloween",
+    "name": "Halloween",
+    "recurrence": {
+      "type": "fixed",
+      "month": 10,
+      "day": 31
+    },
+    "icon": "pumpkin",
+    "category": "cultural",
+    "effects": {
+      "decorations": "Home decorations and carved pumpkins"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "People dress in costumes, decorate their homes, carve pumpkins, attend costume parties, visit haunted attractions and go trick-or-treating."
+  },
+  {
+    "id": "spirits",
+    "name": "Festival of Spirits",
+    "recurrence": {
+      "type": "fixed",
+      "month": 10,
+      "day": 31
+    },
+    "icon": "candle",
+    "category": "history",
+    "effects": {},
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "A traditional observance commemorating the assassination of Snezhana Tartgaryen, the first Crow Horn, on October 31, 1672. The festival honors the deceased and is observed by both the living and the dead. Both traditions coexist on the same date while retaining their distinct historical and cultural meanings. Characters can participate in either or both celebrations."
+  },
+  {
+    "id": "children",
+    "name": "World Children’s Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 11,
+      "day": 20
+    },
+    "icon": "kite",
+    "category": "international",
+    "effects": {
+      "school_levels": {
+        "elementary": "closed"
+      },
+      "free_admission": "Children at zoos, museums and parks"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "A holiday dedicated to children’s rights, welfare and free education. Elementary schools close. Zoos, museums and parks offer children free admission, and families celebrate with a day out."
+  },
+  {
+    "id": "union",
+    "name": "Union Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 11,
+      "day": 30
+    },
+    "icon": "flag",
+    "category": "history",
+    "effects": {},
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Commemorates the formation of the union in 1950 following twelve years of war."
+  },
+  {
+    "id": "winter",
+    "name": "Winter Festival",
+    "recurrence": {
+      "type": "fixed",
+      "month": 12,
+      "day": 4
+    },
+    "icon": "lantern",
+    "category": "seasonal",
+    "effects": {
+      "schools": "closed",
+      "shops": "closed",
+      "food_stalls": "open",
+      "food": "Warm seasonal foods",
+      "evening": "Lantern releases",
+      "activities": "Winter activities, lantern-making and family gatherings"
+    },
+    "source": "annual",
+    "scope": "national",
+    "description": "The Winter Festival is a major national winter celebration centered around seasonal activities, public gathering, and nighttime lantern traditions. Throughout the day, festival grounds, streets, and public spaces fill with food stalls, winter attractions, and family activities. People spend the holiday walking around, eating warm seasonal foods, enjoying the winter atmosphere, and taking part in festival traditions. One of the main parts of the holiday is lantern-making. Families, friends, and children make lanterns during the day, then at night they release them into the sky as part of the festival’s closing celebration. The evening sky filled with floating lanterns is one of the most important and recognizable parts of the holiday.\n\nCommon traditions No school Shops closed Food stalls set up across towns and cities Winter festival activities in public spaces Lantern-making during the day Releasing lanterns into the sky at night Family and community gatherings.",
+    "classification": "National public holiday"
+  },
+  {
+    "id": "solstice",
+    "name": "Winter Solstice",
+    "recurrence": {
+      "type": "fixed",
+      "month": 12,
+      "day": 22
+    },
+    "icon": "snow",
+    "category": "seasonal",
+    "effects": {
+      "food": "Warm spiced drinks"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Marks the shortest day of the year with outdoor winter markets, bonfires, warm spiced drinks, and family meals."
+  },
+  {
+    "id": "christmas_eve",
+    "name": "Christmas Eve",
+    "recurrence": {
+      "type": "fixed",
+      "month": 12,
+      "day": 24
+    },
+    "icon": "gift",
+    "category": "religious",
+    "effects": {},
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Families prepare Christmas meals, exchange gifts, attend religious services and decorate their homes."
+  },
+  {
+    "id": "christmas",
+    "name": "Christmas",
+    "recurrence": {
+      "type": "fixed",
+      "month": 12,
+      "day": 25
+    },
+    "icon": "tree",
+    "category": "religious",
+    "effects": {
+      "schools": "closed",
+      "workplaces": "closed",
+      "shops": "most closed"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Families celebrate Christmas through religious services, gift exchanges and family gatherings. Schools, workplaces and most shops close."
+  },
+  {
+    "id": "eve",
+    "name": "New Year’s Eve",
+    "recurrence": {
+      "type": "fixed",
+      "month": 12,
+      "day": 31
+    },
+    "icon": "spark",
+    "category": "cultural",
+    "effects": {
+      "evening": "Countdowns and fireworks"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Communities hold public concerts, parties, countdowns and midnight fireworks to welcome the new year."
+  },
+  {
+    "id": "newyear",
+    "name": "New Year’s Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 1,
+      "day": 1
+    },
+    "icon": "firework",
+    "category": "national",
+    "effects": {
+      "schools": "closed",
+      "workplaces": "closed",
+      "government": "closed",
+      "shops": "most closed"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Families celebrate the beginning of a new year. Schools, workplaces, government offices and most shops are closed."
+  },
+  {
+    "id": "valentine",
+    "name": "Valentine’s Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 2,
+      "day": 14
+    },
+    "icon": "heart",
+    "category": "cultural",
+    "effects": {},
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Couples exchange gifts, flowers, chocolates and love letters. Romantic confessions, dates and marriage proposals are common."
+  },
+  {
+    "id": "youth_carnival",
+    "name": "Youth Carnival",
+    "recurrence": {
+      "type": "fixed",
+      "month": 2,
+      "day": 22
+    },
+    "icon": "balloon",
+    "category": "cultural",
+    "effects": {
+      "food_stalls": "open"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Public parks host puppet shows, games, amusement rides, competitions, food stalls and activities for Youth."
+  },
+  {
+    "id": "women",
+    "name": "International Women’s Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 3,
+      "day": 8
+    },
+    "icon": "tulip",
+    "category": "international",
+    "effects": {},
+    "source": "annual",
+    "scope": "continent",
+    "description": "Widely celebrated across all nine nations to recognize women’s achievements and advocate for equal rights; people give flowers to mothers, sisters, and coworkers, while civic groups hold public panels and marches."
+  },
+  {
+    "id": "family",
+    "name": "National Family Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 3,
+      "day": 16
+    },
+    "icon": "family",
+    "category": "national",
+    "effects": {
+      "schools": "closed",
+      "workplaces": "closed"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Schools and workplaces close so families can spend time together, visit relatives and participate in community activities."
+  },
+  {
+    "id": "spring",
+    "name": "Spring Festival",
+    "recurrence": {
+      "type": "fixed",
+      "month": 3,
+      "day": 20
+    },
+    "icon": "flower",
+    "category": "seasonal",
+    "effects": {
+      "schools": "closed",
+      "workplaces": "closed",
+      "government": "closed",
+      "shops": "closed",
+      "food_stalls": "open",
+      "clan_attire": true,
+      "evening": "Fireworks",
+      "decorations": "Flowers and banners",
+      "activities": "Kite flying, gardening, flower crafts, parades and games",
+      "entertainment": "Clan performances and flower parades"
+    },
+    "source": "annual",
+    "scope": "national",
+    "description": "The Spring Festival celebrates the arrival of spring and the return of warmer weather. Parks, streets and public squares are decorated with flowers, colorful banners and traditional decorations. People wear traditional clan outfits and spend the day participating in seasonal activities, visiting food stalls and enjoying outdoor entertainment.\n\nFestival activities\nFlower crown and flower bracelet making. Kite making and kite flying. Flower picking and gardening. Spring-themed food and dessert stalls. Traditional clan dances and musical performances. Outdoor festival games and competitions. Painting and decorating flowerpots. Picnics with family and friends. Traditional clothing displays. Flower parade featuring different clans. Evening performances and fireworks.",
+    "classification": "National public holiday"
+  },
+  {
+    "id": "fools",
+    "name": "April Fools’ Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 4,
+      "day": 1
+    },
+    "icon": "mask",
+    "category": "cultural",
+    "effects": {
+      "schools": "open",
+      "offices": "open"
+    },
+    "source": "annual",
+    "scope": "continent",
+    "description": "An informal, non-public holiday observed across all nine nations with harmless pranks, jokes, and satirical headlines in local newspapers; schools and offices remain open as usual."
+  },
+  {
+    "id": "spring_bank",
+    "name": "Spring Bank Holiday",
+    "recurrence": {
+      "type": "nth",
+      "month": 4,
+      "weekday": 0,
+      "ordinal": 1
+    },
+    "icon": "bank",
+    "category": "national",
+    "effects": {
+      "banks": "closed",
+      "government": "closed"
+    },
+    "source": "annual",
+    "scope": "continent",
+    "description": "A continent-wide three-day weekend falling during the break between the Winter and Spring school terms; banks and government offices close while families take short trips or spend the weekend outdoors."
+  },
+  {
+    "id": "earth",
+    "name": "Earth Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 4,
+      "day": 22
+    },
+    "icon": "earth",
+    "category": "international",
+    "effects": {},
+    "source": "annual",
+    "scope": "continent",
+    "description": "Widely observed across the continent with community cleanups, treeplanting events, and environmental panels in schools and town halls."
+  },
+  {
+    "id": "easter",
+    "name": "Easter",
+    "recurrence": {
+      "type": "variable",
+      "table": "easter"
+    },
+    "icon": "egg",
+    "category": "religious",
+    "effects": {},
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Christian families attend church services, organize egg hunts, decorate eggs and gather for traditional meals."
+  },
+  {
+    "id": "workers",
+    "name": "International Workers’ Day",
+    "recurrence": {
+      "type": "fixed",
+      "month": 5,
+      "day": 1
+    },
+    "icon": "tools",
+    "category": "international",
+    "effects": {
+      "workplaces": "most closed",
+      "schools": "most closed"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "A major global public holiday honoring laborers, trade unions, and working families; most workplaces and schools close for rallies, community picnics, and spring markets.",
+    "aliases": [
+      "May Day"
+    ]
+  },
+  {
+    "id": "mother",
+    "name": "Mother’s Day",
+    "recurrence": {
+      "type": "nth",
+      "month": 5,
+      "weekday": 6,
+      "ordinal": 2
+    },
+    "icon": "bouquet",
+    "category": "international",
+    "effects": {},
+    "source": "annual",
+    "scope": "continent",
+    "description": "Widely observed across all nine nations to honor mothers and maternal figures with flowers, cards, and family meals."
+  },
+  {
+    "id": "maritime",
+    "name": "Maritime Festival",
+    "recurrence": {
+      "type": "fixed",
+      "month": 5,
+      "day": 30
+    },
+    "icon": "boat",
+    "category": "cultural",
+    "effects": {
+      "food": "Seafood stalls"
+    },
+    "source": "annual",
+    "scope": "coastal",
+    "description": "Coastal communities celebrate maritime traditions through boat parades, fishing competitions, seafood stalls and water activities."
+  },
+  {
+    "id": "market",
+    "name": "Night Market Festival",
+    "recurrence": {
+      "type": "fixed",
+      "month": 6,
+      "day": 13
+    },
+    "icon": "stall",
+    "category": "cultural",
+    "effects": {
+      "food_stalls": "open",
+      "evening": "Street performances"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Streets remain open late into the night with food stalls, traditional crafts, street performances and outdoor games."
+  },
+  {
+    "id": "father",
+    "name": "Father’s Day",
+    "recurrence": {
+      "type": "nth",
+      "month": 6,
+      "weekday": 6,
+      "ordinal": 3
+    },
+    "icon": "tie",
+    "category": "cultural",
+    "effects": {},
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "Families celebrate fathers and paternal figures through gifts, meals and family activities."
+  },
+  {
+    "id": "summer",
+    "name": "Summer Festival",
+    "recurrence": {
+      "type": "fixed",
+      "month": 6,
+      "day": 21
+    },
+    "icon": "wave",
+    "category": "seasonal",
+    "effects": {
+      "schools": "closed",
+      "workplaces": "closed",
+      "government": "closed",
+      "shops": "closed",
+      "food_stalls": "open",
+      "clan_attire": true,
+      "evening": "Fireworks",
+      "food": "Ice cream, cold drinks and barbecues",
+      "activities": "Swimming, diving, fishing, water games and amusement rides"
+    },
+    "source": "annual",
+    "scope": "national",
+    "description": "The Summer Festival celebrates the beginning of summer. Parks, beaches, waterfronts and public squares are filled with food stalls, outdoor games, amusement rides and seasonal attractions. People wear lightweight traditional clan outfits or casual summer clothing while spending the day with family and friends.\n\nFestival activities\nWater balloon fights and water gun battles. Swimming and diving competitions. Beach volleyball and outdoor sports. Sandcastle-building competitions. Fishing competitions. Ice cream, frozen desserts and cold drink stalls. Traditional summer food stalls and barbecues. Amusement rides and carnival games. Traditional clan dances and outdoor concerts. Outdoor picnics and family gatherings. Evening performances and fireworks.",
+    "classification": "National public holiday"
+  },
+  {
+    "id": "summer_night",
+    "name": "Summer Night Carnival",
+    "recurrence": {
+      "type": "fixed",
+      "month": 7,
+      "day": 31
+    },
+    "icon": "wheel",
+    "category": "cultural",
+    "effects": {
+      "evening": "Rides and live music",
+      "decorations": "Illuminated decorations"
+    },
+    "source": "annual",
+    "scope": "unspecified",
+    "description": "An evening carnival featuring amusement rides, illuminated decorations, street food, live music and nighttime entertainment."
+  }
+]

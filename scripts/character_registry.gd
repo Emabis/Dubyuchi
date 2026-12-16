@@ -19,12 +19,17 @@ var manual_slot: Dictionary = {}
 var persistence_read_failed := false
 var gameplay_persistence: Node
 
+const Ages = preload("res://scripts/calendar/world_calendar.gd")
+var age_system := Ages.new()
+var world_calendar: Ages:
+	get: return age_system
 var characters: Dictionary = {}
 var households: Dictionary = {}
 var current_player_id: String = ""
 
 
 func _ready() -> void:
+	current_player_changed.connect(func(id): world_calendar.observe(characters,id))
 	gameplay_persistence = preload("res://scripts/persistence/gameplay_save.gd").new()
 	gameplay_persistence.name = "ManualGameplaySave"
 	add_child(gameplay_persistence)
@@ -73,6 +78,26 @@ func start_new_random_life(seed_value: int = -1) -> CharacterData:
 	if not (generated_characters is Array):
 		push_error("Random birth result did not contain a character array.")
 		return null
+	# The first newborn defines the epoch. Later births use today's date.
+	if characters.is_empty():
+		var initial := Ages.Dates.normalize(world_calendar.settings.start_date)
+		var first := world_calendar.snapshot()
+		first.date = result.player.birthday if initial.is_empty() else initial
+		if not world_calendar.restore(first):
+			return null
+	var now := age_system.current_date
+	for person in generated_characters:
+		if person is CharacterData:
+			var dob: Dictionary = person.birthday
+			if person.age == 0:
+				dob = now.duplicate()
+			else:
+				dob.year = now.year - person.age
+				if Ages.Dates.key(dob) > Ages.Dates.key(now):
+					dob.year -= 1
+			person.birthday = dob
+			if not age_system.bind(person):
+				return null
 	for character_value in generated_characters:
 		if character_value is CharacterData:
 			_register_character_internal(character_value)
@@ -95,6 +120,8 @@ func register_character(character: CharacterData, save_immediately: bool = true)
 	if character == null:
 		return false
 	if character.character_id.is_empty() or characters.has(character.character_id):
+		return false
+	if not age_system.bind(character):
 		return false
 	_register_character_internal(character)
 	if save_immediately:
@@ -160,15 +187,23 @@ func get_siblings(character_id: String) -> Array[CharacterData]:
 
 
 func set_character_age(character_id: String, new_age: int) -> bool:
+	# Compatibility call cannot fabricate a birthday or rewrite a registered age.
 	var character := get_character(character_id)
-	if character == null:
+	return character != null and character.age == new_age
+
+
+func advance_to(date: Dictionary, persist := true) -> bool:
+	if not age_system.advance_to(date, characters):
 		return false
-	character.set_age(new_age)
-	save_to_disk()
-	return true
+	return not persist or characters.is_empty() or save_to_disk()
 
 
 func registry_snapshot() -> Dictionary:
+	# Temporary actors keep some worn items locally in the v35 Bedroom.
+	if is_inside_tree():
+		var room := get_tree().current_scene
+		if room != null and room.has_method("capture_age_equipment"):
+			room.capture_age_equipment()
 	var character_data: Array[Dictionary] = []
 	var character_ids: Array = characters.keys()
 	character_ids.sort()
@@ -187,6 +222,7 @@ func registry_snapshot() -> Dictionary:
 
 	return {
 		"schema_version": SAVE_SCHEMA_VERSION,
+		"world_clock": age_system.snapshot(),
 		"current_player_id": current_player_id,
 		"characters": character_data,
 		"households": household_data,
@@ -240,6 +276,8 @@ func load_from_disk() -> bool:
 	characters = decoded.characters
 	households = decoded.households
 	current_player_id = payload.current_player_id
+	world_calendar.observe(characters,current_player_id)
+	age_system.restore(decoded.clock)
 	return true
 
 
@@ -277,6 +315,7 @@ func validate_integrity() -> PackedStringArray:
 func get_registry_summary() -> Dictionary:
 	return {
 		"schema_version": SAVE_SCHEMA_VERSION,
+		"world_clock": age_system.snapshot(),
 		"current_player_id": current_player_id,
 		"character_count": characters.size(),
 		"household_count": households.size(),

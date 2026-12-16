@@ -1,0 +1,14 @@
+{
+ "people": [
+  ["mira","Mira",2016,10,31,"Girl","tan_gold","Brown","Green","HUMAN"],
+  ["tao","Tao",2012,10,8,"Boy","brown_warm","Black","Brown","ELF"],
+  ["liv","Liv",2018,10,19,"Girl","fair_cool","Blonde","Blue","ELF"]
+ ],
+ "events":[
+ {"id":"reception","name":"Wedding reception","start":{"year":2026,"month":10,"day":31},"icon":"rings","kind":"wedding","start_minute":960,"location":"Garden","description":"Sample invitation for a late afternoon reception.","participants":["mira","tao"]},
+ {"id":"clinic","name":"Check-up","start":{"year":2026,"month":10,"day":12},"icon":"medical","category":"medical","start_minute":570,"location":"Clinic","description":"Routine visit."},
+ {"id":"class","name":"History exam","start":{"year":2026,"month":10,"day":22},"icon":"exam","category":"school","start_minute":645,"location":"Room 3","description":"Bring two pencils."},
+ {"id":"outing","name":"Family trip","start":{"year":2026,"month":10,"day":24},"end":{"year":2026,"month":10,"day":25},"icon":"vacation","location":"Coast","description":"Overnight trip with the family."},
+ {"id":"interview","name":"Job interview","start":{"year":2026,"month":10,"day":2},"icon":"briefcase","category":"work","start_minute":840,"location":"Office","description":"Afternoon interview."}
+ ]
+}

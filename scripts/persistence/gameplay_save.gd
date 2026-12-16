@@ -2,6 +2,7 @@ extends Node
 ## Adapter owned by the existing CharacterRegistry, not a second SaveManager.
 ## No item, clothing, capacity, Needs, or animation authority lives here.
 signal operation_finished(message: String, detail: String)
+const SaveDates = preload("res://scripts/aging/save_dates.gd")
 const AtomicJSON = preload("res://scripts/persistence/atomic_json.gd")
 const StateData = preload("res://scripts/persistence/gameplay_state.gd")
 const ROOM := "res://scenes/universal_interaction_test_room.tscn"
@@ -308,10 +309,21 @@ func load_game() -> bool:
 	var global := get_node("/root/GlobalData")
 	for key in slot.compatibility:
 		global.set(key, slot.compatibility[key])
-	get_node("/root/TimeManager").current_age = registry.get_current_player().age
+	registry.world_calendar.observe(registry.characters,registry.current_player_id)
+	registry.age_system.restore(decoded.clock)
 	if old != null:
 		get_tree().root.remove_child(old)
 		old.queue_free()
+	# During staging both adapters coexist. Godot gives the second root
+	# observer a temporary name. Transfer the name only on a committed load.
+	var adapter := staged.get_node_or_null("NeedsIntegration")
+	if adapter != null:
+		var listener: Node = adapter.get("_debug_input")
+		var prior := get_tree().root.get_node_or_null("NeedsDebugInput")
+		if is_instance_valid(listener):
+			if prior != null and prior != listener and prior.is_queued_for_deletion():
+				prior.name = "RetiringNeedsInput"
+			listener.name = "NeedsDebugInput"
 	get_tree().current_scene = staged
 	staged.process_mode = Node.PROCESS_MODE_INHERIT
 	_prioritize_keys()
@@ -328,15 +340,23 @@ func _decode_registry(data: Dictionary, resolve_legacy_nations := false) -> Dict
 		or not data.get("current_player_id") is String
 	):
 		return {}
+	var clock := SaveDates.clock_for(data)
+	if clock.is_empty():
+		return {}
 	var candidate = get_parent().get_script().new()
+	if not candidate.age_system.restore(clock):
+		candidate.free()
+		return {}
 	var valid := true
-	for row in data.characters:
+	for source in data.characters:
+		var row := SaveDates.prepare(source,clock,not data.has("world_clock"))
 		if not _typed_record(row, candidate.CharacterDataScript.new().to_dict()):
 			valid = false
 			break
 		var character = candidate.CharacterDataScript.from_dict(row)
 		if (
-			not _json_equal(character.to_dict(), row)
+			not candidate.age_system.bind(character)
+			or not _json_equal(character.to_dict(), row)
 			or not character.validate().is_empty()
 			or candidate.characters.has(character.character_id)
 		):
@@ -378,7 +398,7 @@ func _decode_registry(data: Dictionary, resolve_legacy_nations := false) -> Dict
 			if not candidate.characters.has(id) or id not in household.member_ids:
 				valid = false
 	var result := (
-		{"characters": candidate.characters, "households": candidate.households} if valid else {}
+		{"characters": candidate.characters, "households": candidate.households, "clock":clock} if valid else {}
 	)
 	candidate.free()
 	return result

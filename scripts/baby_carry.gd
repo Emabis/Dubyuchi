@@ -16,6 +16,7 @@ var textures := {}
 var sprites: Array[Sprite2D] = []
 var actor: CharacterBody2D
 var character_data: CharacterData
+var _watching: Array[Resource] = []
 var anchor := Marker2D.new()
 var is_attached := false
 var anchor_history: Array[String] = []
@@ -79,6 +80,11 @@ func interact() -> void:
         return
     if not actor.claim(self):
         return
+    # A reserved carrier or Baby must release before either foundation swaps.
+    for record in [actor.character_data,character_data]:
+        if record and not record.stage_will_change.is_connected(_before_growth):
+            record.stage_will_change.connect(_before_growth)
+            _watching.append(record)
     var pose: String = lying if lying != "" else ("idle" if actor.toward_crawl else "sit")
     actor.clear_rest()
     actor.velocity = Vector2.ZERO
@@ -169,6 +175,7 @@ func display_frame(id: String, alone := false) -> void:
         sprites[i].hide()
 
 func _finish_drop() -> void:
+    _stop_watching()
     actor.relinquish(self)
     actor.position = walk_position.round()
     lying = "" if drop == "place" else DROP[drop]
@@ -242,7 +249,18 @@ func advance(delta: float, direction: Vector2) -> void:
 static func point(pair: Array) -> Vector2:
     return Vector2(pair[0], pair[1])
 
+func _before_growth(_from: String, _to: String) -> void:
+    if is_instance_valid(actor) and actor.is_reserved() and actor.interaction_owner.get_ref() == self:
+        interrupt()
+
+func _stop_watching() -> void:
+    for record in _watching:
+        if record.stage_will_change.is_connected(_before_growth):
+            record.stage_will_change.disconnect(_before_growth)
+    _watching.clear()
+
 func interrupt() -> void:
+    _stop_watching()
     if not is_instance_valid(actor):
         return
     if actor.interaction_owner != null and actor.interaction_owner.get_ref() == self:

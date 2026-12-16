@@ -8,6 +8,17 @@ The game combines everyday household life with an original fantasy setting, dist
 
 **Development status:** Early development / experimental test rooms. PC is the first release target. There is no announced release date.
 
+## WorldCalendar and birthdays · v37
+
+On October 31, Mira turns ten. Halloween, the Festival of Spirits and a wedding reception also fall on that Saturday. Select the date to see all four entries. The grid shows two icons and a **+2** so the other events are easy to find.
+
+- **Browser** — Open [Dubyuchi-WorldCalendar-UI-Review.html](docs/Dubyuchi-WorldCalendar-UI-Review.html) on GitHub, choose **Download raw file**, then open the saved file in a browser. It works offline.
+- **Godot** — Open [world_calendar.tscn](scenes/test_rooms/world_calendar.tscn) in Godot 4.7, press **F6** and click the paper under the year. Press **M** twice to move from 23:58 to November 1.
+
+Both previews use a sample household and run without the asset archive. The project now calculates birthdays and life stages from one world date. The calendar interface stays in a separate review scene while its design is under review.
+
+[Read the update notes, controls and test instructions](docs/WorldCalendar.md)
+
 ## Current development
 
 The repository contains gameplay foundations and experimental systems, including:
@@ -15,6 +26,7 @@ The repository contains gameplay foundations and experimental systems, including
 - Layered pixel-art character bases, body variants, facial customization, hairstyles, clothing, footwear and accessories.
 - Baby sitting and crawling prototypes, including pose changes and directional movement ([sitting baby](SITTING_BABY_INTEGRATION.md), [crawling baby](BABY_CRAWLING.md)).
 - Toddler and child movement and age-stage character previews.
+- A shared world date, birthday aging, annual events, school calendars and personal schedules.
 - Character data, needs, inventory, clothing equipment, object pickup and storage foundations.
 - Household interaction and furniture systems, toddler toys and minigames.
 - Save/load foundations, test rooms and development tests.
@@ -28,8 +40,8 @@ The internal master roadmap contains 39 phases and 82 major development tasks. T
 
 | Stage | Planned work |
 | --- | --- |
-| Current foundations | Expand life-stage artwork and animations, including baby sleeping, lying and waking transitions; refine movement, clothing and household interactions. |
-| Next systems | Age system, world calendar, birthdays, life-stage transitions, skills, hobbies and cooking. |
+| Current foundations | Test calendar events, birthday aging and save compatibility. Refine life-stage artwork, movement, clothing and household interactions. |
+| Next systems | Connect the calendar interface and game clock to everyday play. Expand life-stage transitions, skills, hobbies and cooking. |
 | Social simulation | Relationships, memories, family formation, households, autonomous NPC behavior and off-screen simulation. |
 | Everyday life | Education, careers, money, shopping, housing, transportation and health. |
 | Fantasy world | Nine nations, thirteen supernatural clans, cultures, languages, neighborhoods, cities and migration. |
@@ -91,7 +103,7 @@ Feedback, reproducible bug reports and suggestions are welcome. Use [GitHub Issu
 2. Close Godot. Double-click **Install-assets.cmd** on Windows or run **sh Install-assets.sh** in the project directory on macOS or Linux. The installer checks all 17 parts of the game archive and leaves existing files alone.
 3. Import the root **project.godot** into Godot 4.7. Wait for the initial import to finish and press **F5**.
 
-The title, New Life menu and [Baby Movement Test](BABY_CRAWLING.md) can run before asset installation. Install the archive for Hospital Preview, Mouth Test Room, Interaction Test Room, Character Base Test Room and Child Movement Test Room.
+The title, New Life menu, [Baby Movement Test](BABY_CRAWLING.md) and [WorldCalendar preview](docs/WorldCalendar.md) can run before asset installation. Install the archive for Hospital Preview, Mouth Test Room, Interaction Test Room, Character Base Test Room and Child Movement Test Room.
 
 The public project excludes the LimeZu Modern Interiors pack. Home Bedroom and loading its saves are unavailable. The Child Movement Test Room retains movement and age switching with its furniture layout turned off. The separate toddler interaction room retains Dubyuchi toys and toddler items.
 
