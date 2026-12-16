@@ -97,6 +97,12 @@ The public source offers a work-in-progress reference for Godot developers inter
 
 Feedback, reproducible bug reports and suggestions are welcome. Use [GitHub Issues](https://github.com/Emabis/Dubyuchi/issues) to report a problem, including the Godot version, steps to reproduce it and relevant errors or screenshots. Contributions to the code are welcome; please discuss substantial changes before submitting a pull request and do not include assets that cannot legally be redistributed.
 
+## Support Dubyuchi
+
+Help sustain the development of Dubyuchi through [GitHub Sponsors](https://github.com/sponsors/Emabis). Contributions support development tools, AI-assisted programming, testing, documentation and ongoing maintenance. The initial funding goal is $100 per month.
+
+Sponsorship is optional and does not grant ownership of the game or guarantee release dates or specific features. Feedback, bug reports and code contributions are also welcome.
+
 ## First launch
 
 1. [Download the current ZIP](https://github.com/Emabis/Dubyuchi/archive/refs/heads/main.zip) and extract it to a new folder. Use a short path such as `C:\Games\Dubyuchi` on Windows.
