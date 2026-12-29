@@ -10,7 +10,7 @@ Thank you to everyone helping develop this independent fantasy life simulator.
 
 Confirmed sponsors at any contribution level may opt in to a public name or GitHub username in this file. Use the public [issue tracker](https://github.com/Emabis/Dubyuchi/issues) or your GitHub Sponsors message to request recognition with your preferred display name. Do not post payment information, receipts or private contact details publicly. Recognition is added after sponsorship is verified.
 
-Higher tiers may qualify for the additional placements below once that tier is available on the checkout page. Sponsor names and logos are published only with permission.
+Confirmed recurring sponsors at the listed contribution amounts (including custom amounts) may request the corresponding placements below. Sponsor names and logos are published only with permission.
 
 | Recognition | Monthly contribution | Public placement |
 | --- | ---: | --- |
@@ -22,7 +22,7 @@ Higher tiers may qualify for the additional placements below once that tier is a
 | Studio Sponsor | $50+ | Optional small approved logo with link in README and here during active sponsorship |
 | Lead Sponsor | $100+ | Featured approved logo and link during active sponsorship; eligible for lead sponsor game credits when implemented |
 
-Check the [GitHub Sponsors page](https://github.com/sponsors/Emabis) for the contribution amounts currently offered. This table describes the intended tier structure; a listed amount is not proof that a paid tier is live.
+The [GitHub Sponsors page](https://github.com/sponsors/Emabis) currently offers $1, $3, $5 and $10 named monthly tiers and a custom monthly amount. The $25, $50 and $100 named checkout tiers are proposed; use a custom monthly amount to qualify for the corresponding recognition in the meantime.
 
 ## Supporter listings
 

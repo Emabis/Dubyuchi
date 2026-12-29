@@ -37,7 +37,11 @@ Confirmed sponsors can opt in to public recognition in [SPONSORS.md](SPONSORS.md
 | $50 | Studio Sponsor — optional approved logo and link |
 | $100 | Lead Sponsor — featured logo and link |
 
-See the [checkout page](https://github.com/sponsors/Emabis) for available amounts. Higher tiers are part of the proposed expanded tier structure until activated there. Future game-credit and early-access benefits depend on development progress. No sponsorship is required to access the public source.
+The [checkout page](https://github.com/sponsors/Emabis) has $1, $3, $5 and $10 monthly tiers, plus a custom monthly amount. The $25, $50 and $100 named tiers are proposed; sponsors can use a custom amount today and request the corresponding recognition after verification.
+
+### Fair sponsorship policies
+
+Sponsorship is voluntary; source code remains public, and sponsorship does not buy gameplay advantages, ownership, creative control, guaranteed features or release dates. Future game-credit and early-access benefits depend on development progress. Read the full [fair sponsorship policies](SPONSORS.md#fair-sponsorship-policies).
 
 ## What exists today
 
