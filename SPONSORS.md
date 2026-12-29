@@ -22,7 +22,7 @@ Confirmed recurring sponsors at the listed contribution amounts (including custo
 | Studio Sponsor | $50+ | Optional small approved logo with link in README and here during active sponsorship |
 | Lead Sponsor | $100+ | Featured approved logo and link during active sponsorship; eligible for lead sponsor game credits when implemented |
 
-The [GitHub Sponsors page](https://github.com/sponsors/Emabis) currently offers $1, $3, $5 and $10 named monthly tiers and a custom monthly amount. The $25, $50 and $100 named checkout tiers are proposed; use a custom monthly amount to qualify for the corresponding recognition in the meantime.
+All seven monthly tiers are live on [GitHub Sponsors](https://github.com/sponsors/Emabis). You can also choose a custom monthly amount.
 
 ## Supporter listings
 
