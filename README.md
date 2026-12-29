@@ -37,7 +37,7 @@ Confirmed sponsors can opt in to public recognition in [SPONSORS.md](SPONSORS.md
 | $50 | Studio Sponsor — optional approved logo and link |
 | $100 | Lead Sponsor — featured logo and link |
 
-The [checkout page](https://github.com/sponsors/Emabis) has $1, $3, $5 and $10 monthly tiers, plus a custom monthly amount. The $25, $50 and $100 named tiers are proposed; sponsors can use a custom amount today and request the corresponding recognition after verification.
+All seven monthly tiers are live on [GitHub Sponsors](https://github.com/sponsors/Emabis). You can also choose a custom monthly amount.
 
 ### Fair sponsorship policies
 
