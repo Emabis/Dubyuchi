@@ -1,14 +1,12 @@
 # Dubyuchi
 
-| Character customization | Baby sitting and crawling |
+| Character customization preview | Baby sitting and crawling preview |
 | :---: | :---: |
 | ![Original character layers with four combinations of age, skin tone and hair](docs/media/character-appearance-review.gif) | ![Original baby sprite layers showing sitting and crawling animation](docs/media/baby-sprite-review.gif) |
 
-| WorldCalendar | Day and night lighting concept |
+| WorldCalendar browser preview | Day and night lighting concept |
 | :---: | :---: |
 | ![Interactive WorldCalendar preview showing October 31 and its events](docs/media/worldcalendar-review.gif) | ![Lighting concept preview showing daylight, sunset, nighttime and a warm local light in the baby test room](docs/media/lighting-test-room-preview.gif) |
-
-*Development previews — not runtime recordings.*
 
 [Baby test room controls](BABY_CRAWLING.md) · [WorldCalendar preview instructions](docs/WorldCalendar.md) · [Original title screen artwork](assets/dubyuchi_intro.png)
 
