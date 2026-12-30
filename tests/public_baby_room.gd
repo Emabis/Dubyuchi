@@ -17,9 +17,23 @@ func run() -> void:
     current_scene._start_game()
     await scene_changed
     var menu_buttons := current_scene.find_children("*", "Button", true, false)
-    check(menu_buttons.size() == 2, "Demo must only offer the baby room and return to title")
+    check(menu_buttons.size() == 3, "Demo must only offer baby room, WorldCalendar and return to title")
     check(current_scene.has_node("Center/Content/ButtonRow/BabyMovementTestButton"), "Baby room is available")
     check(current_scene.has_node("Center/Content/ButtonRow/BackButton"), "Return to title is available")
+    check(current_scene.has_node("Center/Content/ButtonRow/WorldCalendarButton"), "WorldCalendar is available")
+    current_scene.get_node("Center/Content/ButtonRow/WorldCalendarButton").pressed.emit()
+    await scene_changed
+    check(current_scene.scene_file_path == "res://scenes/test_rooms/world_calendar.tscn", "WorldCalendar room")
+    var calendar = current_scene.get_node("HUD/Preview")
+    check(calendar.images.has("book/letters") and calendar.images.has("icons/note"), "Calendar art loaded")
+    calendar.click(Vector2(40, 80))
+    calendar.tick(0.5)
+    check(calendar.state == "open", "Calendar opens")
+    calendar.clock.advance_minutes(2, calendar.lab.people)
+    check(calendar.clock.current_date.month == 11 and calendar.clock.current_date.day == 1, "Calendar midnight rollover")
+    calendar.get_node("BackToMenu").pressed.emit()
+    await scene_changed
+    check(current_scene.scene_file_path == "res://scenes/new_life.tscn", "Calendar returns to demo menu")
     current_scene.get_node("Center/Content/ButtonRow/BabyMovementTestButton").pressed.emit()
     await scene_changed
     var room := current_scene

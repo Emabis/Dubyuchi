@@ -2,10 +2,12 @@ extends Control
 
 @onready var birth_info: Label = $Center/Content/BirthInfo
 @onready var baby_button: Button = $Center/Content/ButtonRow/BabyMovementTestButton
+@onready var calendar_button: Button = $Center/Content/ButtonRow/WorldCalendarButton
 @onready var back_button: Button = $Center/Content/ButtonRow/BackButton
 
 func _ready() -> void:
     baby_button.pressed.connect(_open_baby_movement_test)
+    calendar_button.pressed.connect(_open_world_calendar)
     back_button.pressed.connect(_return_to_title)
     if not GlobalData.has_current_life():
         GlobalData.start_new_life()
@@ -34,3 +36,6 @@ func _return_to_title() -> void:
 
 func _open_baby_movement_test() -> void:
     get_tree().change_scene_to_file("res://scenes/test_rooms/baby_movement_test_room.tscn")
+
+func _open_world_calendar() -> void:
+    get_tree().change_scene_to_file("res://scenes/test_rooms/world_calendar.tscn")

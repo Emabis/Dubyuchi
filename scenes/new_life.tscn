@@ -67,7 +67,7 @@ horizontal_alignment = 1
 layout_mode = 2
 theme_override_colors/font_color = Color(0.69, 0.92, 0.96, 1)
 theme_override_font_sizes/font_size = 22
-text = "This early demo includes random birth and the baby test room."
+text = "This early demo includes random birth, the baby test room and WorldCalendar."
 horizontal_alignment = 1
 autowrap_mode = 3
 
@@ -92,11 +92,26 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
 theme_override_colors/font_hover_color = Color(0.286, 0.220, 0.173, 1)
 theme_override_colors/font_pressed_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_focus_color = Color(0.286, 0.220, 0.173, 1)
 theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("style_normal")
 theme_override_styles/hover = SubResource("style_hover")
 theme_override_styles/pressed = SubResource("style_pressed")
 text = "BABY TEST ROOM"
+
+[node name="WorldCalendarButton" type="Button" parent="Center/Content/ButtonRow"]
+texture_filter = 1
+custom_minimum_size = Vector2(300, 58)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_hover_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_pressed_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_focus_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("style_normal")
+theme_override_styles/hover = SubResource("style_hover")
+theme_override_styles/pressed = SubResource("style_pressed")
+text = "WORLDCALENDAR"
 
 [node name="BackButton" type="Button" parent="Center/Content/ButtonRow"]
 custom_minimum_size = Vector2(190, 58)

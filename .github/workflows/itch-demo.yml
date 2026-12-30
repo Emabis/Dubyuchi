@@ -2,7 +2,7 @@ name: Build itch.io demo (test artifacts)
 on:
   push:
     branches: [itch-demo-build]
-    paths: ['.github/workflows/itch-demo.yml', 'scripts/new_life.gd', 'scenes/new_life.tscn', 'tests/public_baby_room.gd']
+    paths: ['.github/workflows/itch-demo.yml', 'scripts/new_life.gd', 'scenes/new_life.tscn', 'tests/public_baby_room.gd', 'scripts/calendar/review.gd', 'scenes/test_rooms/world_calendar.tscn']
 permissions:
   contents: read
 jobs:
@@ -29,7 +29,7 @@ jobs:
         run: |
           godot --headless --editor --import > /tmp/import.log 2>&1
           tail -n 50 /tmp/import.log
-      - name: Smoke test public baby room
+      - name: Smoke test both demo rooms
         run: godot --headless --fixed-fps 60 --script res://tests/public_baby_room.gd
       - name: Configure Windows and browser exports
         shell: bash
@@ -40,8 +40,8 @@ jobs:
           platform="Windows Desktop"
           runnable=true
           export_filter="all_resources"
-          include_filter="*.json,*.txt,*.csv,*.md"
-          exclude_filter="asset-pack/*,docs/*,tests/*,addons/*"
+          include_filter="*.json,*.txt,*.csv,*.md,docs/Dubyuchi-WorldCalendar-UI-Review.html"
+          exclude_filter="asset-pack/*,docs/media/*,tests/*,addons/*"
           export_path=""
           [preset.0.options]
           binary_format/embed_pck=false
@@ -53,8 +53,8 @@ jobs:
           platform="Web"
           runnable=true
           export_filter="all_resources"
-          include_filter="*.json,*.txt,*.csv,*.md"
-          exclude_filter="asset-pack/*,docs/*,tests/*,addons/*"
+          include_filter="*.json,*.txt,*.csv,*.md,docs/Dubyuchi-WorldCalendar-UI-Review.html"
+          exclude_filter="asset-pack/*,docs/media/*,tests/*,addons/*"
           export_path=""
           [preset.1.options]
           variant/extensions_support=false
@@ -74,6 +74,8 @@ jobs:
           test -s /tmp/dubyuchi/windows/Dubyuchi.pck
           test -s /tmp/dubyuchi/web/index.html
           test -s /tmp/dubyuchi/web/index.pck
+          grep -aq "Dubyuchi-WorldCalendar-UI-Review.html" /tmp/dubyuchi/web/index.pck
+          grep -aq "Dubyuchi-WorldCalendar-UI-Review.html" /tmp/dubyuchi/windows/Dubyuchi.pck
           for f in LICENSE ASSET_LICENSE.md THIRD_PARTY_NOTICES.md BABY_CRAWLING.md; do
             cp "$f" /tmp/dubyuchi/windows/
             cp "$f" /tmp/dubyuchi/web/

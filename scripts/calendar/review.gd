@@ -30,6 +30,7 @@ var hover:=0
 var ops:Array=[]
 
 func _ready():
+    $BackToMenu.pressed.connect(_back_to_menu)
     selected=clock.current_date
     if not load_art():
         push_error("Missing calendar preview artwork. Restore the offline HTML in docs.")
@@ -351,7 +352,13 @@ func click(pos:Vector2):
                 scroll=0
         queue_redraw()
 
+func _back_to_menu() -> void:
+    get_tree().change_scene_to_file("res://scenes/new_life.tscn")
+
 func _input(event):
+    # Let the demo navigation button receive normal GUI input even with the book open.
+    if event is InputEventMouse and $BackToMenu.get_global_rect().has_point(event.position):
+        return
     if event is InputEventMouseMotion:
         var d=day_at(event.position/2) if state=="open" else 0
         if hover!=d:

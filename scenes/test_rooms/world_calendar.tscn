@@ -12,3 +12,23 @@ offset_right = 1280.0
 offset_bottom = 720.0
 texture_filter = 1
 script = ExtResource("1")
+
+[node name="ControlsHint" type="Label" parent="HUD/Preview"]
+offset_left = 28.0
+offset_top = 660.0
+offset_right = 990.0
+offset_bottom = 704.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.95, 0.92, 0.82, 1)
+theme_override_font_sizes/font_size = 18
+text = "Click the calendar to open it  •  M: advance one minute  •  Space: pause / play"
+vertical_alignment = 1
+
+[node name="BackToMenu" type="Button" parent="HUD/Preview"]
+offset_left = 1030.0
+offset_top = 655.0
+offset_right = 1252.0
+offset_bottom = 705.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 20
+text = "BACK TO MENU"
