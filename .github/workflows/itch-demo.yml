@@ -1,0 +1,90 @@
+name: Build itch.io demo (private test artifact)
+on:
+  push:
+    branches: [itch-demo-build]
+    paths: ['.github/workflows/itch-demo.yml']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download official Godot 4.7 editor and export templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://github.com/godotengine/godot-builds/releases/download/4.7-stable
+          curl --fail --location --retry 2 "$base/Godot_v4.7-stable_linux.x86_64.zip" -o /tmp/godot.zip
+          curl --fail --location --retry 2 "$base/Godot_v4.7-stable_export_templates.tpz" -o /tmp/templates.tpz
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          unzip -q /tmp/templates.tpz -d /tmp/godot-templates
+          mkdir -p "$HOME/.local/share/godot/export_templates"
+          mv /tmp/godot-templates/templates "$HOME/.local/share/godot/export_templates/4.7.stable"
+          echo "/tmp/godot" >> "$GITHUB_PATH"
+          ln -s /tmp/godot/Godot_v4.7-stable_linux.x86_64 /tmp/godot/godot
+          /tmp/godot/godot --version
+      - name: Import only the existing public repository assets
+        run: |
+          godot --headless --editor --import > /tmp/import.log 2>&1
+          tail -n 50 /tmp/import.log
+      - name: Smoke test public baby room
+        run: godot --headless --fixed-fps 60 --script res://tests/public_baby_room.gd
+      - name: Configure Windows and browser exports
+        shell: bash
+        run: |
+          cat > export_presets.cfg <<'EOF'
+          [preset.0]
+          name="Windows Desktop"
+          platform="Windows Desktop"
+          runnable=true
+          export_filter="all_resources"
+          include_filter="*.json,*.txt,*.csv,*.md"
+          exclude_filter="asset-pack/*,docs/*,tests/*,addons/*"
+          export_path=""
+          [preset.0.options]
+          binary_format/embed_pck=false
+          binary_format/architecture="x86_64"
+          application/modify_resources=false
+          codesign/enable=false
+          [preset.1]
+          name="Web"
+          platform="Web"
+          runnable=true
+          export_filter="all_resources"
+          include_filter="*.json,*.txt,*.csv,*.md"
+          exclude_filter="asset-pack/*,docs/*,tests/*,addons/*"
+          export_path=""
+          [preset.1.options]
+          variant/extensions_support=false
+          variant/thread_support=false
+          vram_texture_compression/for_desktop=true
+          vram_texture_compression/for_mobile=false
+          progressive_web_app/enabled=false
+          EOF
+      - name: Export Windows and Web
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/dubyuchi/windows /tmp/dubyuchi/web
+          godot --headless --export-release "Windows Desktop" /tmp/dubyuchi/windows/Dubyuchi.exe
+          godot --headless --export-release "Web" /tmp/dubyuchi/web/index.html
+          test -s /tmp/dubyuchi/windows/Dubyuchi.exe
+          test -s /tmp/dubyuchi/windows/Dubyuchi.pck
+          test -s /tmp/dubyuchi/web/index.html
+          test -s /tmp/dubyuchi/web/index.pck
+          for f in LICENSE ASSET_LICENSE.md THIRD_PARTY_NOTICES.md BABY_CRAWLING.md; do
+            cp "$f" /tmp/dubyuchi/windows/
+            cp "$f" /tmp/dubyuchi/web/
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dubyuchi-Windows-test
+          path: /tmp/dubyuchi/windows
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dubyuchi-Web-test
+          path: /tmp/dubyuchi/web
+          if-no-files-found: error
