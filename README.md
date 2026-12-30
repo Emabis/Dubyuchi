@@ -1,6 +1,16 @@
 # Dubyuchi
 
-![Dubyuchi's original title screen artwork](assets/dubyuchi_intro.png)
+| Character customization | Baby sitting and crawling |
+| :---: | :---: |
+| ![Original character layers with four combinations of age, skin tone and hair](docs/media/character-appearance-review.gif) | ![Original baby sprite layers showing sitting and crawling animation](docs/media/baby-sprite-review.gif) |
+
+**WorldCalendar — birthdays, festivals and personal events**
+
+![Interactive WorldCalendar preview showing October 31 and its events](docs/media/worldcalendar-review.gif)
+
+*Visual previews — not Godot runtime recordings. Character customization uses the game's actual carrier and baby appearance options and sprite-layer output; baby movement uses original sprite layers and animation frames; the calendar is captured from the interactive browser review.*
+
+[Baby test room controls](BABY_CRAWLING.md) · [WorldCalendar preview instructions](docs/WorldCalendar.md) · [Original title screen artwork](assets/dubyuchi_intro.png)
 
 **Live a life in a fantasy world that doesn't revolve around you.**
 
@@ -9,15 +19,6 @@ Dubyuchi is an independent 2D pixel-art fantasy life simulator built in Godot. T
 **Status:** Early development · Experimental test rooms · PC first · No announced release date
 
 [Explore the public test rooms](#try-dubyuchi) · [Development roadmap](ROADMAP.md) · [Support Dubyuchi](https://github.com/sponsors/Emabis)
-
-## See Dubyuchi in development
-
-| Baby sitting and crawling | WorldCalendar |
-| :---: | :---: |
-| ![Original layered baby sprites showing sitting and crawling](docs/media/baby-sprite-review.gif) | ![WorldCalendar October 31 event list and selected events](docs/media/worldcalendar-review.gif) |
-| [Baby Foundation controls and test notes](BABY_CRAWLING.md) | [Calendar interface and test instructions](docs/WorldCalendar.md) |
-
-*Visual previews, not Godot runtime recordings: the baby animation uses the original public sprite layers and frame order; the calendar is rendered directly from the public interactive HTML review. The title artwork is the existing project asset.*
 
 ## Support Dubyuchi
 
