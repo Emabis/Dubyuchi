@@ -4,7 +4,7 @@ Dubyuchi v37 · Phase 6.2
 
 ## Try October 31
 
-[Download the HTML preview](Dubyuchi-WorldCalendar-UI-Review.html) with GitHub’s **Download raw file** button. Open the saved file locally with JavaScript enabled. The calendar opens on October 31, 2026 at 23:58.
+[Open the live WorldCalendar preview](https://emabis.github.io/Dubyuchi/docs/Dubyuchi-WorldCalendar-UI-Review.html). No download or Godot installation required. The calendar opens on October 31, 2026 at 23:58. [Offline HTML version](Dubyuchi-WorldCalendar-UI-Review.html).
 
 1. Select Mira to see her tenth birthday. Return to the list and open Festival of Spirits. Halloween has its own entry on the same date.
 2. Hide birthdays in **Filters**. This changes the list and icons. Mira still turns ten.
