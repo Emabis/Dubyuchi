@@ -2,7 +2,7 @@ name: Build itch.io demo (test artifacts)
 on:
   push:
     branches: [itch-demo-build]
-    paths: ['.github/workflows/itch-demo.yml']
+    paths: ['.github/workflows/itch-demo.yml', 'scripts/new_life.gd', 'scenes/new_life.tscn', 'tests/public_baby_room.gd']
 permissions:
   contents: read
 jobs:
