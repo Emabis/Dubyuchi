@@ -4,11 +4,11 @@
 | :---: | :---: |
 | ![Original character layers with four combinations of age, skin tone and hair](docs/media/character-appearance-review.gif) | ![Original baby sprite layers showing sitting and crawling animation](docs/media/baby-sprite-review.gif) |
 
-**WorldCalendar — birthdays, festivals and personal events**
+| WorldCalendar | Day and night lighting concept |
+| :---: | :---: |
+| ![Interactive WorldCalendar preview showing October 31 and its events](docs/media/worldcalendar-review.gif) | ![Lighting concept preview showing daylight, sunset, nighttime and a warm local light in the baby test room](docs/media/lighting-test-room-preview.gif) |
 
-![Interactive WorldCalendar preview showing October 31 and its events](docs/media/worldcalendar-review.gif)
-
-*Visual previews — not Godot runtime recordings. Character customization uses the game's actual carrier and baby appearance options and sprite-layer output; baby movement uses original sprite layers and animation frames; the calendar is captured from the interactive browser review.*
+*Visual previews — not Godot runtime recordings. Character customization uses the game's actual carrier and baby appearance options and sprite-layer output; baby movement uses original sprite layers and animation frames; the calendar is captured from the interactive browser review. The lighting GIF demonstrates a proposed day/night and local-light effect using original room and character artwork; the lighting system is not implemented yet.*
 
 [Baby test room controls](BABY_CRAWLING.md) · [WorldCalendar preview instructions](docs/WorldCalendar.md) · [Original title screen artwork](assets/dubyuchi_intro.png)
 
