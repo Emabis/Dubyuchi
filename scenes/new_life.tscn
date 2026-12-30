@@ -48,7 +48,7 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Content" type="VBoxContainer" parent="Center"]
-custom_minimum_size = Vector2(1080, 0)
+custom_minimum_size = Vector2(1060, 0)
 layout_mode = 2
 theme_override_constants/separation = 18
 alignment = 1
@@ -67,7 +67,7 @@ horizontal_alignment = 1
 layout_mode = 2
 theme_override_colors/font_color = Color(0.69, 0.92, 0.96, 1)
 theme_override_font_sizes/font_size = 22
-text = "You are born into one generated life. Parents, nation, family, wealth, genetics, and IQ cannot be rerolled."
+text = "This early demo includes random birth and the baby test room."
 horizontal_alignment = 1
 autowrap_mode = 3
 
@@ -85,32 +85,18 @@ layout_mode = 2
 theme_override_constants/separation = 22
 alignment = 1
 
-[node name="PreviewButton" type="Button" parent="Center/Content/ButtonRow"]
-custom_minimum_size = Vector2(230, 58)
+[node name="BabyMovementTestButton" type="Button" parent="Center/Content/ButtonRow"]
+texture_filter = 1
+custom_minimum_size = Vector2(300, 58)
 layout_mode = 2
-theme_override_colors/font_color = Color(0.973, 0.992, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 0.52, 0.7, 1)
-theme_override_font_sizes/font_size = 22
-text = "HOSPITAL PREVIEW"
-flat = true
-
-[node name="ToddlerButton" type="Button" parent="Center/Content/ButtonRow"]
-custom_minimum_size = Vector2(230, 58)
-layout_mode = 2
-theme_override_colors/font_color = Color(0.973, 0.992, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 0.52, 0.7, 1)
-theme_override_font_sizes/font_size = 22
-text = "MOUTH TEST ROOM"
-flat = true
-
-[node name="InteractionButton" type="Button" parent="Center/Content/ButtonRow"]
-custom_minimum_size = Vector2(250, 58)
-layout_mode = 2
-theme_override_colors/font_color = Color(0.973, 0.992, 1, 1)
-theme_override_colors/font_hover_color = Color(1, 0.52, 0.7, 1)
-theme_override_font_sizes/font_size = 18
-text = "INTERACTION TEST ROOM"
-flat = true
+theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_hover_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_colors/font_pressed_color = Color(0.286, 0.220, 0.173, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("style_normal")
+theme_override_styles/hover = SubResource("style_hover")
+theme_override_styles/pressed = SubResource("style_pressed")
+text = "BABY TEST ROOM"
 
 [node name="BackButton" type="Button" parent="Center/Content/ButtonRow"]
 custom_minimum_size = Vector2(190, 58)
@@ -121,100 +107,3 @@ theme_override_font_sizes/font_size = 22
 text = "BACK TO TITLE"
 flat = true
 
-[node name="CharacterBaseTestButton" type="Button" parent="."]
-texture_filter = 1
-layout_mode = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -312.0
-offset_top = 2.0
-offset_right = -16.0
-offset_bottom = 34.0
-grow_horizontal = 0
-theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_colors/font_hover_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_colors/font_pressed_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_font_sizes/font_size = 14
-theme_override_styles/normal = SubResource("style_normal")
-theme_override_styles/hover = SubResource("style_hover")
-theme_override_styles/pressed = SubResource("style_pressed")
-text = "CHARACTER BASE TEST ROOM"
-
-[node name="ChildMovementTestButton" type="Button" parent="."]
-texture_filter = 1
-layout_mode = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -312.0
-offset_top = 42.0
-offset_right = -16.0
-offset_bottom = 74.0
-grow_horizontal = 0
-theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_colors/font_hover_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_colors/font_pressed_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_font_sizes/font_size = 14
-theme_override_styles/normal = SubResource("style_normal")
-theme_override_styles/hover = SubResource("style_hover")
-theme_override_styles/pressed = SubResource("style_pressed")
-text = "CHILD MOVEMENT TEST ROOM"
-
-[node name="BabyMovementTestButton" type="Button" parent="."]
-texture_filter = 1
-layout_mode = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -312.0
-offset_top = 82.0
-offset_right = -16.0
-offset_bottom = 114.0
-grow_horizontal = 0
-theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_colors/font_hover_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_colors/font_pressed_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_font_sizes/font_size = 14
-theme_override_styles/normal = SubResource("style_normal")
-theme_override_styles/hover = SubResource("style_hover")
-theme_override_styles/pressed = SubResource("style_pressed")
-text = "BABY MOVEMENT TEST"
-
-[node name="BabyFoundationButton" type="Button" parent="."]
-texture_filter = 1
-layout_mode = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -312.0
-offset_top = 122.0
-offset_right = -16.0
-offset_bottom = 154.0
-grow_horizontal = 0
-theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_colors/font_hover_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_colors/font_pressed_color = Color(0.286, 0.220, 0.173, 1)
-theme_override_font_sizes/font_size = 14
-theme_override_styles/normal = SubResource("style_normal")
-theme_override_styles/hover = SubResource("style_hover")
-theme_override_styles/pressed = SubResource("style_pressed")
-text = "BABY FOUNDATION"
-
-[node name="HomeBedroomButton" type="Button" parent="."]
-texture_filter = 1
-layout_mode = 1
-offset_left = 16.0
-offset_top = 16.0
-offset_right = 296.0
-offset_bottom = 56.0
-theme_override_styles/normal = SubResource("style_normal")
-theme_override_styles/hover = SubResource("style_hover")
-theme_override_styles/pressed = SubResource("style_pressed")
-theme_override_colors/font_color = Color(0.286, 0.220, 0.173, 1)
-text = "ENTER HOME — BEDROOM"
-
-[connection signal="pressed" from="CharacterBaseTestButton" to="." method="_open_character_base_test"]
-[connection signal="pressed" from="ChildMovementTestButton" to="." method="_open_child_movement_test"]
-
-[connection signal="pressed" from="HomeBedroomButton" to="." method="_open_home_bedroom"]
-
-[connection signal="pressed" from="BabyMovementTestButton" to="." method="_open_baby_movement_test"]
-
-[connection signal="pressed" from="BabyFoundationButton" to="." method="_open_baby_foundation"]
