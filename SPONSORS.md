@@ -2,8 +2,6 @@
 
 Thank you to everyone helping develop this independent fantasy life simulator.
 
-**First monthly funding goal: $100 USD.** This is a goal, not a claim about current revenue. Contributions help cover development tools, testing and documentation.
-
 [Support Dubyuchi on GitHub Sponsors](https://github.com/sponsors/Emabis)
 
 ## Recognition available now
