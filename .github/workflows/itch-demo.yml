@@ -1,4 +1,4 @@
-name: Build itch.io demo (private test artifact)
+name: Build itch.io demo (test artifacts)
 on:
   push:
     branches: [itch-demo-build]
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Download official Godot 4.7 editor and export templates
         shell: bash
         run: |
@@ -78,12 +78,12 @@ jobs:
             cp "$f" /tmp/dubyuchi/windows/
             cp "$f" /tmp/dubyuchi/web/
           done
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: Dubyuchi-Windows-test
           path: /tmp/dubyuchi/windows
           if-no-files-found: error
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: Dubyuchi-Web-test
           path: /tmp/dubyuchi/web
