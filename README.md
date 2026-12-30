@@ -20,8 +20,6 @@ Dubyuchi is an independent 2D pixel-art fantasy life simulator built in Godot. T
 
 ## Support Dubyuchi
 
-**First funding goal: $100/month.** Help cover development tools, AI-assisted programming, testing and documentation as Dubyuchi grows.
-
 [Become a sponsor](https://github.com/sponsors/Emabis) · [Sponsor recognition and policies](SPONSORS.md)
 
 Confirmed sponsors can opt in to public recognition in [SPONSORS.md](SPONSORS.md) now. You can also support the game for free by starring the repository, sharing it, or reporting a bug.
