@@ -16,8 +16,11 @@ func run() -> void:
     check(current_scene.scene_file_path == "res://scenes/title_screen.tscn", "Title screen")
     current_scene._start_game()
     await scene_changed
-    check(current_scene.get_node("HomeBedroomButton").disabled, "Bedroom must stay closed")
-    current_scene.get_node("BabyMovementTestButton").pressed.emit()
+    var menu_buttons := current_scene.find_children("*", "Button", true, false)
+    check(menu_buttons.size() == 2, "Demo must only offer the baby room and return to title")
+    check(current_scene.has_node("Center/Content/ButtonRow/BabyMovementTestButton"), "Baby room is available")
+    check(current_scene.has_node("Center/Content/ButtonRow/BackButton"), "Return to title is available")
+    current_scene.get_node("Center/Content/ButtonRow/BabyMovementTestButton").pressed.emit()
     await scene_changed
     var room := current_scene
     var baby = room.actor
