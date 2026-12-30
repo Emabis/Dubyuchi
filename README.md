@@ -8,7 +8,7 @@
 | :---: | :---: |
 | ![Interactive WorldCalendar preview showing October 31 and its events](docs/media/worldcalendar-review.gif) | ![Lighting concept preview showing daylight, sunset, nighttime and a warm local light in the baby test room](docs/media/lighting-test-room-preview.gif) |
 
-[Baby test room controls](BABY_CRAWLING.md) · [WorldCalendar preview instructions](docs/WorldCalendar.md) · [Original title screen artwork](assets/dubyuchi_intro.png)
+[Baby test room controls](BABY_CRAWLING.md) · [Play WorldCalendar](https://emabis.github.io/Dubyuchi/docs/Dubyuchi-WorldCalendar-UI-Review.html) · [Original title screen artwork](assets/dubyuchi_intro.png)
 
 **Live a life in a fantasy world that doesn't revolve around you.**
 
@@ -53,7 +53,7 @@ These are experimental systems at different stages of development, not a finishe
 
 ## Try Dubyuchi
 
-**Calendar browser preview (no Godot required):** [Download the HTML review](https://github.com/Emabis/Dubyuchi/raw/refs/heads/main/docs/Dubyuchi-WorldCalendar-UI-Review.html), then open it in a browser. It works offline. On October 31, Mira turns ten, alongside Halloween, the Festival of Spirits and a wedding reception. Select the day to see all four entries.
+**[Try WorldCalendar in your browser](https://emabis.github.io/Dubyuchi/docs/Dubyuchi-WorldCalendar-UI-Review.html)** — no download or Godot required. Select October 31 to explore Mira's birthday, Halloween, the Festival of Spirits and a wedding reception.
 
 **Godot test rooms:** Follow the [first-launch instructions](#first-launch). The title, New Life menu, Baby Movement Test and WorldCalendar preview can run before asset installation.
 
